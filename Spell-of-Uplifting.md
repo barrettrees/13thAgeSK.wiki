@@ -1,0 +1,1 @@
+This ancient and forbidden magic imbued sentience, sapience, and life into the [[Things that Live in Vats]] and the [[Living Dungeons]]. 
