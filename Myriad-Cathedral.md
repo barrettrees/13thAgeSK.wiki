@@ -1,0 +1,1 @@
+The temple of the [[Priestess]], created with ancient techniques by repentant [[Imperial Architects]]. It houses ever-changing chambers and passageways that can adapt to meet the needs of the faithful and the divine. It is definitely not a [[Living Dungeon]].
