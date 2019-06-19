@@ -25,7 +25,7 @@
 [[Sea Druids]] *
 [[The Things that Live in Vats]] *
 [[The Undying Peerage]] *
-[[Tieflings]]
+Tiefling: [[Time Wizards]], [[Inquisitors]], [[Paladins]]
 
 [[People|<b>People<b>]]:
 [[The Alchemist]] * 
@@ -42,14 +42,19 @@
 [[The Three]] 
 
 [[Places|<b>Places<b>]]:
-[[The Hell Dungeon]] *
-[[The Imperial Capitol]] *
-[[The Living Dungeon of the Ancient Ghosts]] *
-[[The Shattered Pillar]] *
-[[The Splinter Kingdom]] *
+Underworld:
+[[Hell Dungeon]],
 [[The Stone Thief]] *
-[[The Temple of the Priestess]]
+Surface:
+[[Ruihe]],
+[[Imperial Capitol]],
+[[Splinter Kingdom]],
+[[Myriad Cathedral]] *
+Overworld:
+[[TLDR|The Living Dungeon of the Ancient Ghosts]],
+[[Shattered Pillar]]
 
 [[Things|<b>Things<b>]]:
 [[The Rites of the Fishermen]] *
-[[Spell of Uplifting]]
+[[Spell of Uplifting]] *
+[[Dwarven Zoos]]
