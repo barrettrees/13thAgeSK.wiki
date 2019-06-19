@@ -13,19 +13,10 @@
 12th: [[Age of the Burning Sky|Burning Sky]]
 
 [[Factions|<b>Factions<b>]]:
-[[Ancient Ghosts]] *
-[[Elves]] *
-[[Druids]] *
-[[Dwarves]] *
-[[Fishermen]] *
-[[Imperial Architects]] *
-[[The Imperial Legion]] *
-[[Living Dungeons]] *
-[[The Qwarum]] *
-[[Sea Druids]] *
-[[The Things that Live in Vats]] *
-[[The Undying Peerage]] *
-Tiefling: [[Time Wizards]], [[Inquisitors]], [[Paladins]]
+Conspiracies: [[Ancient Ghosts]], [[Fishermen]], [[Imperial Architects]], [[The Imperial Legion| Imperial Cult]], [[Druids]], [[Sea Druids]] *
+Nations: [[Elven Grove]],[[Dwarven Hall]], [[The Qwarum]], [[The Undying Peerage]], [[Splinter Kingdom]] *
+Monsters: [[Living Dungeons]], [[The Things that Live in Vats]] *
+Tieflings: [[Time Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins]]
 
 [[Icons|<b>Icons<b>]]:
 [[The Alchemist]] *
@@ -56,7 +47,7 @@ Overworld:
 [[TLDR|The Living Dungeon of the Ancient Ghosts]],
 [[Shattered Pillar]]
 
-[[Things|<b>Things<b>]]:
+[[Arcana|<b>Arcana<b>]]:
 [[The Rites of the Fishermen]] *
 [[Spell of Uplifting]] *
 [[Dwarven Zoos]]
