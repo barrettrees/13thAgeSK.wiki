@@ -12,37 +12,44 @@
 11th: [[Age of Death Triumphant|Death Triumphant]] *
 12th: [[Age of the Burning Sky|Burning Sky]]
 
-[[Important People and Organizations|<b>Important People<b>]]:
+[[Factions|<b>Factions<b>]]:
+[[Ancient Ghosts]] *
+[[Elves]] *
+[[Druids]] *
+[[Dwarves]] *
+[[Fishermen]] *
+[[Imperial Architects]] *
+[[The Imperial Legion]] *
+[[Living Dungeons]] *
+[[The Qwarum]] *
+[[Sea Druids]] *
+[[The Things that Live in Vats]] *
+[[The Undying Peerage]] *
+[[Tieflings]]
+
+[[People|<b>People<b>]]:
 [[The Alchemist]] * 
-[[Ancient Ghosts]]
 [[The Crusader]] *
 [[The Dwarf King]] * 
 [[The Elf Queen]] * 
 [[The Emperor]] *
-[[Fishermen]] *
 [[The Great Gold Wyrm]] *
 [[The High Druid]] *
-[[Imperial Architects]] *
-[[The Imperial Legion]] *
 [[The Lich King]] *
-[[Living Dungeons]]
 [[The Orc Lord]] *
 [[The Priestess]] *
-[[The Qwarum]] *
-[[Sea Druids]] *
-[[The Things that Live in Vats]] *
-[[The Three]] *
-[[The Undying Peerage]] *
-[[Tieflings]]
+[[The Prince of Shadows]] *
+[[The Three]] 
 
-[[Important Places|<b>Important Places<b>]]:
+[[Places|<b>Places<b>]]:
 [[The Hell Dungeon]] *
 [[The Imperial Capitol]] *
 [[The Living Dungeon of the Ancient Ghosts]] *
-[[The Splinter Kingdom]] *
 [[The Shattered Pillar]] *
+[[The Splinter Kingdom]] *
+[[The Stone Thief]] *
 [[The Temple of the Priestess]]
 
-[[Important Things|<b>Important Things<b>]]:
+[[Things|<b>Things<b>]]:
 [[The Rites of the Fishermen]] *
 [[Spell of Uplifting]]
