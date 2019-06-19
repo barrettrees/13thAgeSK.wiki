@@ -1,0 +1,1 @@
+An ancient order of fishermen. They ensure all members have the skills that fishermen need, such as survival, disguise, infiltration, butchery, and acrobatics. Totally not a thieves guild.
