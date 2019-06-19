@@ -34,7 +34,7 @@ Tieflings: [[Time Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins]]
 [[The Prince of Shadows]] *
 [[The Three]] 
 
-[[Locations|<b>Locations<b>]]:
+[[Sites of Power|<b>Locations<b>]]:
 Underworld:
 [[Hell Dungeon]],
 [[The Stone Thief]] *
