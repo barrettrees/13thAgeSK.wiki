@@ -1,4 +1,4 @@
-Ages:
+<b>Ages</b>:
 1st: [[Age of the Wizard King]]
 2nd: [[The Lost Age]]
 3rd: [[Age of Vat Born Monsters]]
