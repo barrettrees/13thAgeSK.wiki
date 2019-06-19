@@ -13,4 +13,5 @@ Icons are powerful figures who have shape the world, today and in [[Ages|Ages of
 [[The Orc Lord]] *
 [[The Priestess]] *
 [[The Prince of Shadows]] *
-[[The Three]] 
+[[The Three]] *
+[[The Wizard King]]
