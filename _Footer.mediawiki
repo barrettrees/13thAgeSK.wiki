@@ -32,7 +32,8 @@ Tieflings: [[Time Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins]]
 [[The Orc Lord]] *
 [[The Priestess]] *
 [[The Prince of Shadows]] *
-[[The Three]] 
+[[The Three]] *
+[[The Wizard King]]
 
 [[Sites of Power|<b>Locations<b>]]:
 Underworld:
