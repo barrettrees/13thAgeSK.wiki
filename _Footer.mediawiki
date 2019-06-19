@@ -27,9 +27,11 @@
 [[The Undying Peerage]] *
 Tiefling: [[Time Wizards]], [[Inquisitors]], [[Paladins]]
 
-[[People|<b>People<b>]]:
-[[The Alchemist]] * 
+[[Icons|<b>Icons<b>]]:
+[[The Alchemist]] *
+[[The Archmage]] * 
 [[The Crusader]] *
+[[The Diabolist]] *
 [[The Dwarf King]] * 
 [[The Elf Queen]] * 
 [[The Emperor]] *
