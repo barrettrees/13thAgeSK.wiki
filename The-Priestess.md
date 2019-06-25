@@ -1,6 +1,6 @@
 ## The Priestess
 
-The original Priestess and [[The Crusader|Crusader]] were the first mortals created.
+The original Priestess and [[Crusader|The Crusader]] were the first mortals created.
 
 The title gets handed down, but the rite of investiture that makes the new one "The Priestess" and connects her to the source of divine magic also gives her the perspective bestowed on her ultimate predecessor by the gods, and that tends to wash out most of her own personality. What's left of the personality imprints itself on that perspective, so it becomes a mixture of divine paradigm and all of the predecessors. Nobody can know what the original template was, because the gods don't talk about it.
 
