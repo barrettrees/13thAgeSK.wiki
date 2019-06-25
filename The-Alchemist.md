@@ -1,1 +1,1 @@
-The mysterious alchemist briefly ruled over [[Things that Live in Vats]] in the [[Age of the Wizard King]], before being cast into hell.
+The mysterious Alchemist briefly ruled over [[Things that Live in Vats]] in the [[Age of the Wizard King]], before being cast into hell.
