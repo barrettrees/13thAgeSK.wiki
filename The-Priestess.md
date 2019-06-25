@@ -1,4 +1,4 @@
-## The Priestess
+## Priestess
 
 The original Priestess and [[Crusader|The Crusader]] were the first mortals created.
 
