@@ -1,0 +1,1 @@
+Druids predate the [[Age of the Wizard King]], when they created the forbidden [[Spell of Uplifting]]. Druids forsake all ties that predate their membership in the cult and are in constant conflict with each other in a struggle for dominance. [[The High Druid]] is their current leader, but uneasy lies the head that wears the Oaken Crown.
