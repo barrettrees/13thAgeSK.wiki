@@ -1,0 +1,1 @@
+The Archmage is the leader of the Tiefling [[Time Wizards]]. She also administers a university, distractedly and possibly begrudgingly.
