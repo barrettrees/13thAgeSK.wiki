@@ -1,5 +1,3 @@
-[[https://github.com/barrettrees/13thAgeSK/blob/master/13AgeSK_faction_board.jpg]]
-
 | Faction                    | Might | Treasure | Influence | Territory | Sovereignty | Goal                  |
 |----------------------------|-------|----------|-----------|-----------|-------------|-----------------------|
 | [[Ancient Ghosts]]         | 3     | 3        | 5         | 2         | 4           | Share Memories        |
@@ -15,3 +13,6 @@
 | [[Imperial Architects]]    | 1     | 2        | 4         | 3         | 3           | Create Beauty         |
 | [[Qwarum]]                 | 5     | 3        | 2         | 1++       | 5           | Conquer the World     |
 | [[Dwarves]]                | 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
+
+
+[[https://github.com/barrettrees/13thAgeSK/blob/master/13AgeSK_faction_board.jpg]]
