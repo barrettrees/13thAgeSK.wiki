@@ -1,0 +1,1 @@
+The southern Orcs have recently come to the consensus that the world would benefit from their leadership. Existing national governments disagree. The charismatic [[Orc Lord]] is their first among equals.
