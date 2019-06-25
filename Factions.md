@@ -11,7 +11,7 @@
 | [[Druids]]                 | 3     | 1        | 3         | 2         | 5           | Last Ones Standing    |
 | [[Undying Peerage]]        | 3(5)  | 4        | 4(6)      | 3         | 2           | Control Memories      |
 | [[Imperial Architects]]    | 1     | 2        | 4         | 3         | 3           | Create Beauty         |
-| [[Qwarum]]                 | 5     | 3        | 2         | 1++       | 5           | Conquer the World     |
+| [[The Qwarum]]                 | 5     | 3        | 2         | 1++       | 5           | Conquer the World     |
 | [[Dwarves]]                | 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
 
 
