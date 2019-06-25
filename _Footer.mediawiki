@@ -15,7 +15,7 @@
 [[Factions|<b>Factions<b>]]:
 Conspiracies: [[Ancient Ghosts]], [[Fishermen]], [[The Imperial Legion| Imperial Cult]], [[Druids]], [[Sea Druids]] *
 Nations: [[Elven Grove]],[[Dwarven Hall]], [[The Qwarum]], [[The Undying Peerage]], [[Splinter Kingdom]] *
-Monsters: [[Living Dungeons]], [[The Things that Live in Vats]] *
+Monsters: [[Living Dungeons]], [[Things that Live in Vats]] *
 Tieflings: [[Time Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins]]
 
 [[Icons|<b>Icons<b>]]:
