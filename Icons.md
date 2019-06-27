@@ -1,10 +1,18 @@
 Icons are powerful figures who have shape the world, today and in [[Ages|Ages of the World]] past.
 
+| Faction                    | Might | Treasure | Influence | Territory | Sovereignty | Goal                  |
+|----------------------------|-------|----------|-----------|-----------|-------------|-----------------------|
+
 The latest prophets, incarnations of divine power:
 
 * [[The Crusader Who Reigns]]
 * [[The Crusader Who Serves]]
 * [[The Priestess]]
+
+||||||||
+|-|-|-|-|-|-|-|
+| [[Splinter Kingdom]]       | 5     | 5        | 3         | 5         | 4           | Eradicate All Magic   |
+| [[Imperial Architects]]    | 1     | 2        | 4         | 3         | 3           | Create Beauty         |
 
 Various Emperors, incarnations of mortal power:
 
@@ -12,25 +20,53 @@ Various Emperors, incarnations of mortal power:
 * [[The Emperor in Exile]], who inherits a divine mandate and various super-weapons (to be used in the fulfillment of said mandate).
 * [[The Orc Lord]], an experienced administrator with sterling letters of recommendation.
 
+||||||||
+|-|-|-|-|-|-|-|
+| [[Imperial Cult]]          | 3     | 2        | 3         | 2         | 5           | Restore the Empire    |
+| [[The Qwarum]]             | 5     | 3        | 2         | 1++       | 5           | Memes?    |
+
 Draconic leaders, the raw incarnations of arcane power:
 
 * There has only ever been one [[Great Gold Wyrm]]. It's as if no one else wants the job.
 * [[The Three]] were once the Five, and each fears the other Two. Thus the number remains subject to change.
 
+||||||||
+|-|-|-|-|-|-|-|
+| [[Wyrm-Touched Paladins]] | 4     | 1        | 2         | 1         | 6           | Good for the Good God |
+| [[Living Dungeons]]        | 4     | 1        | 0         | 0         | 2           | Perpetuate Dungeons   |
+
 Incarnations of [[the Archmage]], who invests in the future:
 
-* [[The Wizard King]], prior to his long decline still ongoing.
+* [[The Wizard King]], prior to his very long decline.
 * [[The Alchemist]], who used monsters to [[rule the world|The Lost Age]], but was certainly dead by the end of it.
 * The present Archmage of the [[Instrumental University]], the very first of the tiefling [[Time Wizards]].
 
-Incarnations of the Archivist (an obscure icon), who preserves what would be forgotten:
+||||||||
+|-|-|-|-|-|-|-|
+
+Incarnations of the Archivist (an obscure icon), who preserves what must not be forgotten:
 
 * [[The Dwarf King]], thirteenth of his name, who continues to press the kingdom's claim to many or all (given that the intellectual property rights were never properly acquired) surface artifacts and weapons.
 * [[The Prince of Shadows]], who notoriously redistributes things to the people who value them most highly.
 * [[The Lich King]], whose malice is rarely productive, but whose lackeys are many and eager to please.
+
+||||||||
+|-|-|-|-|-|-|-|
+| [[Ancient Ghosts]]         | 3     | 3        | 5         | 2         | 4           | Share Memories        |
+| [[Fishermen]]              | 2     | 4        | 5         | 4         | 5           | Know Everyone         |
+| [[Undying Peerage]]        | 3(5)  | 4        | 4(6)      | 3         | 2           | Control Memories      |
+| [[Dwarves]]                | 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
 
 Incarnations of the Archon, who reaps the harvest (sometimes known as [[the High Druid]]):
 
 * [[The Elf Queen]], a fair and just lady whose benevolence is simply unquestionable. Widely considered a greener alternative to the Priestess, but traditionally reliant on a niche of mediation amongst elves whose interests were actively at odds.
 * [[The Diabolist]], who especially enjoys the pride before a fall, as well as general lament. Generally suffers an oversupply of cultists, ergo the whole murder-means-promotion system.
 * [[The Broken One]], who arose from the memories of monsters, or the monsters of memory. Did your ancestors do bad things? It resents you for that.
+
+||||||||
+|-|-|-|-|-|-|-|
+| [[Elves]]                  | 3     | 3        | 3         | 4--       | 6           | National Defense      |
+| [[The PCs]]                | 1++   | 0++      | 1         | 0         | 1           | Hunt the Stone Thief  |
+| [[Druids]]                 | 3     | 1        | 3         | 2         | 5           | Last Ones Standing    |
+
+[[https://github.com/barrettrees/13thAgeSK/blob/master/13AgeSK_faction_board.jpg]]
