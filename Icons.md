@@ -25,7 +25,7 @@ Incarnations of [[the Archmage]], who invests in the future:
 
 Incarnations of the Archivist (an obscure icon), who preserves what would be forgotten:
 
-* [[The Dwarf King]], thirteenth of his name, who enjoys the support of an isolationist populace primarily interested in stories about themselves, especially as conveyed through the form of furniture and sundries with improbable historical references and craftdwarfship of the highest quality. The throne of bone menaces with spikes of obsidian.
+* [[The Dwarf King]], thirteenth of his name, who continues to press the kingdom's claim to many or all (given that the intellectual property rights were never properly acquired) surface artifacts and weapons.
 * [[The Prince of Shadows]], who notoriously redistributes things to the people who value them most highly.
 * [[The Lich King]], whose malice is rarely productive, but whose lackeys are many and eager to please.
 
