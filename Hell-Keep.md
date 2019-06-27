@@ -8,7 +8,7 @@ Some hotshot Wizardly Apprentice (3) who got possessed by the dungeon's spectral
 
 Served by two skeletal creatures, a Good Dog and a Bad Dog. Whereas Good Dog is the subject of constant tinkering, Bad Dog is thrown carelessly at problems. This inevitably creates the opportunity to build a new Good Dog, which receives all future improvements, and so on.
 
-They're going to use the Hell Keep to assault the [[Halls of Time Experimentation]] from beneath. They allege that special access is necessary to foil the Three, who plot to expand the past extent of their draconic empire to their advantage in this future. Yes, they've put in a request, but it's unclear if anyone has seen it yet.
+They're going to use the Hell Keep to assault the [[Halls of Time Experimentation]] from beneath. They allege that special access is necessary to foil the Three, who plot to expand the past extent of their draconic empire to their advantage in this future. Yes, they've put in a request. Has it gone through yet?
 
 1<sub>st</sub> level encounter:
 
