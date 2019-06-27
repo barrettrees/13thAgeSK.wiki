@@ -4,7 +4,7 @@ __Hell Keep__
 Animal Companion (Druid) / Skeletal Minion (Necromancer)
 
 ~2 [[The Three]] / +1 [[The Diabolist]]  
-Some hotshot Wizardly Apprentice (3) who got possessed by the dungeon's spectral Dragon High Priest (5) while crashing around a ruined burial site looking for a staff someone lost, i.e. left there to seal the priest in and never told anyone. Named something like Splendor, Argentum, Mirai.
+Someone's long-forgotten Wizardly Apprentice (3) who got possessed by the dungeon's spectral High Priest (5) while crashing around a draconic ruin looking for a staff that someone lost, i.e. left to seal the priest in and never told anyone. Named something like Splendor, Argentum, Mirai.
 
 Served by two skeletal creatures, a Good Dog and a Bad Dog. Whereas Good Dog is the subject of constant tinkering, Bad Dog is thrown carelessly at problems. This inevitably creates the opportunity to build a new Good Dog, which receives all future improvements, and so on.
 
