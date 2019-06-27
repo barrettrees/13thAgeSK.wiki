@@ -4,4 +4,4 @@
 
 [[Sites of Power]]
 
-[[Factions]]
+[[Iconic Factions|Icons]]
