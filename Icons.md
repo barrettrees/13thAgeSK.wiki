@@ -1,20 +1,20 @@
-Icons are powerful figures who have shape the world, today and in [[Ages|Ages of the World]] past.
+Icons are powerful figures who reshaped the world, whether today or in [[ages past|Ages of the World]]. Most are associated with Factions that carry out their will, more or less.
 
 | Faction                    | Might | Treasure | Influence | Territory | Sovereignty | Goal                  |
 |----------------------------|-------|----------|-----------|-----------|-------------|-----------------------|
 
-The latest prophets, incarnations of divine power:
+The first mortals, incarnations of divine power:
 
+* [[The Priestess]]
 * [[The Crusader Who Reigns]]
 * [[The Crusader Who Serves]]
-* [[The Priestess]]
 
 ||||||||
 |-|-|-|-|-|-|-|
 | [[Splinter Kingdom]]       | 5     | 5        | 3         | 5         | 4           | Eradicate All Magic   |
 | [[Imperial Architects]]    | 1     | 2        | 4         | 3         | 3           | Create Beauty         |
 
-Various Emperors, incarnations of mortal power:
+Various Emperors, the incarnations of mortal power to reshape reality:
 
 * [[The First Emperor]], a great liberator from ancient times, whose successors did a big oppression and moreover broke the world.
 * [[The Emperor in Exile]], who inherits a divine mandate and various super-weapons (to be used in the fulfillment of said mandate).
@@ -33,7 +33,6 @@ Draconic leaders, the raw incarnations of arcane power:
 ||||||||
 |-|-|-|-|-|-|-|
 | [[Wyrm-Touched Paladins]] | 4     | 1        | 2         | 1         | 6           | Good for the Good God |
-| [[Living Dungeons]]        | 4     | 1        | 0         | 0         | 2           | Perpetuate Dungeons   |
 
 Incarnations of [[the Archmage]], who invests in the future:
 
@@ -43,6 +42,7 @@ Incarnations of [[the Archmage]], who invests in the future:
 
 ||||||||
 |-|-|-|-|-|-|-|
+| [[Living Dungeons]]        | 4     | 1        | 0         | 0         | 2           | Perpetuate Dungeons   |
 
 Incarnations of the Archivist (an obscure icon), who preserves what must not be forgotten:
 
