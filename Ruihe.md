@@ -1,0 +1,16 @@
+__Ruihe (bad future)__
+
+'Locust Princess'  
+Building Frenzy (Barbarian) / Separate Existence, Whiff of Sorcery (Chaos Mage)
+
++2 [[The Broken One]] / -1 [[Great Gold Wyrm]]  
+Inveterate Japester (3), Broodmother (5)
+
+1<sub>st</sub> level spawn:
+
+attack, various  
+defense, Chaos Blessing | Warped Healing  
+iconic, various  
+melee, 1d8+STR / Lvl damage at Lvl+STR versus AC
+
+quick, Controlled Rage
