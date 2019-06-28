@@ -45,7 +45,8 @@ Surface:
 [[Splinter Kingdom]],
 [[Myriad Cathedral]] *
 Overworld:
-[[TLDR|The Living Dungeon of the Ancient Ghosts]],
+[[Ghost Library]],
+[[Terrible Fortress]],
 [[Shattered Pillar]]
 
 [[Arcana|<b>Arcana<b>]]:
