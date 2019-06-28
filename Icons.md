@@ -1,5 +1,7 @@
 Icons are powerful figures who reshaped the world, whether today or in [[ages past|Ages of the World]]. Most are associated with Factions that carry out their will, more or less.
 
+Many icons have been different people at different times, or depending who you ask. Yet most factions do reflect their respective icons, and probably don't require their own pages.
+
 | Faction                    | Might | Treasure | Influence | Territory | Sovereignty | Goal                  |
 |----------------------------|-------|----------|-----------|-----------|-------------|-----------------------|
 
@@ -12,18 +14,18 @@ The first mortals, incarnations of divine power:
 ||||||||
 |-|-|-|-|-|-|-|
 | [[Splinter Kingdom]]       | 5     | 5        | 3         | 5         | 4           | Eradicate All Magic   |
-| [[Imperial Architects]]    | 1     | 2        | 4         | 3         | 3           | Create Beauty         |
+| Imperial Architects    | 1     | 2        | 4         | 3         | 3           | Create Beauty         |
 
 Various Emperors, the incarnations of mortal power to reshape reality:
 
 * [[The First Emperor]], a great liberator from ancient times, whose successors did a big oppression and moreover broke the world.
-* [[The Emperor-in-Exile]], who inherits a divine mandate and various super-weapons (to be used in the fulfillment of said mandate).
-* [[The Orc Lord]], an experienced administrator with sterling letters of recommendation.
+* [[The Emperor-in-Exile]], who inherits a divine mandate, various super-weapons to be used in its fulfillment, and a devoted cult that mostly remembers what went wrong with each one the last time.
+* [[The Orc Lord]], an seasoned leader selected by quorum. This particular quorum has chosen war, on account of the deep-rooted barbarism in that northern land of gods and dragons.
 
 ||||||||
 |-|-|-|-|-|-|-|
-| [[Imperial Cult]]          | 3     | 2        | 3         | 2         | 5           | Restore the Empire    |
-| [[The Qwarum]]             | 5     | 3        | 2         | 1++       | 5           | Memes?    |
+| Imperial Cult | 3     | 2        | 3         | 2         | 5           | Restore the Empire    |
+| Q'Warum       | 5     | 3        | 2         | 1++       | 5           | Memes?    |
 
 Draconic leaders, the raw incarnations of arcane power:
 
@@ -34,30 +36,30 @@ Draconic leaders, the raw incarnations of arcane power:
 |-|-|-|-|-|-|-|
 | [[Wyrm-Touched Paladins]] | 4     | 1        | 2         | 1         | 6           | Good for the Good God |
 
-Incarnations of [[the Archmage]], who invests in the future:
+Incarnations of the Archmage, who invests in the future:
 
-* [[The Wizard King]], prior to his very long decline.
 * [[The Alchemist]], who used monsters to [[rule the world|The Lost Age]], but was certainly dead by the end of it.
-* The present Archmage of the [[Instrumental University]], the very first of the tiefling [[Time Wizards]].
+* The [[Living Dungeons]], which represent one or more new forms of life.
+* The [[present Archmage|The Archmage]] of the [[Instrumental University]], the very first of the tiefling [[Time Wizards]].
 
 ||||||||
 |-|-|-|-|-|-|-|
-| [[Living Dungeons]]        | 4     | 1        | 0         | 0         | 2           | Perpetuate Dungeons   |
+| Living Dungeons        | 4     | 1        | 0         | 0         | 2           | Perpetuate Dungeons   |
 
 Incarnations of the Archivist (an obscure icon), who preserves what must not be forgotten:
 
 * [[The Dwarf King]], thirteenth of his name, who continues to press the kingdom's claim to many or all (given that the intellectual property rights were never properly acquired) surface artifacts and weapons.
 * [[The Prince of Shadows]], who notoriously redistributes things to the people who value them most highly.
-* [[The Lich King]], whose malice is rarely productive, but whose lackeys are many and eager to please.
+* [[The Wizard King]], who did not survive the [[first age|Age of the Wizard King]], beginning a long and ongoing decline. As [[the Lich King]], his malice is rarely productive (exceptional historical moments are parenthesized), but his lackeys are many and eager to please.
 
 ||||||||
 |-|-|-|-|-|-|-|
 | [[Ancient Ghosts]]         | 3     | 3        | 5         | 2         | 4           | Share Memories        |
 | [[Fishermen]]              | 2     | 4        | 5         | 4         | 5           | Know Everyone         |
 | [[Undying Peerage]]        | 3(5)  | 4        | 4(6)      | 3         | 2           | Control Memories      |
-| [[Dwarves]]                | 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
+| Dwarven Fortress-Home  | 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
 
-Incarnations of the Archon, who reaps the harvest (sometimes known as [[the High Druid]]):
+Incarnations of the Archon, who reaps the harvest (sometimes known as the High Druid):
 
 * [[The Elf Queen]], a fair and just lady whose benevolence is simply unquestionable. Widely considered a greener alternative to the Priestess, but traditionally reliant on a niche of mediation amongst elves whose interests were actively at odds.
 * [[The Diabolist]], who especially enjoys the pride before a fall, as well as general lament. Generally suffers an oversupply of cultists, ergo the whole murder-means-promotion system.
@@ -65,8 +67,8 @@ Incarnations of the Archon, who reaps the harvest (sometimes known as [[the High
 
 ||||||||
 |-|-|-|-|-|-|-|
-| [[Elves]]                  | 3     | 3        | 3         | 4--       | 6           | National Defense      |
+| Elven Court      | 3     | 3        | 3         | 4--       | 6           | National Defense      |
 | [[The PCs]]                | 1++   | 0++      | 1         | 0         | 1           | Hunt the Stone Thief  |
-| [[Druids]]                 | 3     | 1        | 3         | 2         | 5           | Last Ones Standing    |
+| Druids                 | 3     | 1        | 3         | 2         | 5           | Last Ones Standing    |
 
 [[https://github.com/barrettrees/13thAgeSK/blob/master/13AgeSK_faction_board.jpg]]
