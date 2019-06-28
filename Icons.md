@@ -17,7 +17,7 @@ The first mortals, incarnations of divine power:
 Various Emperors, the incarnations of mortal power to reshape reality:
 
 * [[The First Emperor]], a great liberator from ancient times, whose successors did a big oppression and moreover broke the world.
-* [[The Emperor in Exile]], who inherits a divine mandate and various super-weapons (to be used in the fulfillment of said mandate).
+* [[The Emperor-in-Exile]], who inherits a divine mandate and various super-weapons (to be used in the fulfillment of said mandate).
 * [[The Orc Lord]], an experienced administrator with sterling letters of recommendation.
 
 ||||||||
