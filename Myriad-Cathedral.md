@@ -2,7 +2,7 @@ The temple of the [[Priestess]], created with ancient techniques by repentant [[
 
 __Reception Chamber__
 
-'Revenant Mage'  
+Ida, Revenant Mage  
 Jack of Spells, Loremaster (Bard) / Sorta Dead (Necromancer)
 
 +2 [[The Lich King]] / ~1 [[The Diabolist]] / -1 [[Prince of Shadows]]  
