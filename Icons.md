@@ -55,8 +55,8 @@ Incarnations of the Archivist (an obscure icon), who preserves what must not be 
 ||||||||
 |-|-|-|-|-|-|-|
 | [[Ancient Ghosts]]         | 3     | 3        | 5         | 2         | 4           | Share Memories        |
-| [[Fishermen]]              | 2     | 4        | 5         | 4         | 5           | Know Everyone         |
-| [[Undying Peerage]]        | 3(5)  | 4        | 4(6)      | 3         | 2           | Control Memories      |
+| Fishermen              | 2     | 4        | 5         | 4         | 5           | Know Everyone         |
+| Undying Peerage        | 3(5)  | 4        | 4(6)      | 3         | 2           | Control Memories      |
 | Dwarven Fortress-Home  | 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
 
 Incarnations of the Archon, who reaps the harvest (sometimes known as the High Druid):
@@ -68,7 +68,7 @@ Incarnations of the Archon, who reaps the harvest (sometimes known as the High D
 ||||||||
 |-|-|-|-|-|-|-|
 | Elven Court      | 3     | 3        | 3         | 4--       | 6           | National Defense      |
-| [[The PCs]]                | 1++   | 0++      | 1         | 0         | 1           | Hunt the Stone Thief  |
+| [[The PCs]]                | 1++   | 0++      | 1         | 0         | 1         | Hunt the [[Stone Thief]]  |
 | Druids                 | 3     | 1        | 3         | 2         | 5           | Last Ones Standing    |
 
 [[https://github.com/barrettrees/13thAgeSK/blob/master/13AgeSK_faction_board.jpg]]
