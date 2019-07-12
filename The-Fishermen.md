@@ -1,1 +1,5 @@
-An ancient order of fishermen. They ensure all members have the skills that fishermen need, such as survival, disguise, infiltration, butchery, and acrobatics. Totally not a thieves guild.
+An ancient order entrusted with the secret knowledge of how to reap the sea's bounty, without losing too much of themselves to it in return. They've survived ages when the surface world was uninhabitable, yet now they prosper as perhaps the only large organization to evade the fragmentation of Imperial authority.
+
+Strict training ensures all members have the skills that Fishermen need, such as survival, disguise, infiltration, butchery, and acrobatics. Although these skills are frequently in demand from various governments, publicly calling upon the Fishermen is a bit of a faux pas, not least considering the expense such a call doubtless incurs.
+
+Conventionally, the guild's leader is styled [[The Prince of Shadows]].
