@@ -9,8 +9,7 @@ Many icons have been different people at different times, or depending who you a
 The first mortals, incarnations of divine power:
 
 * [[The Priestess]]
-* [[The Crusader Who Reigns]]
-* [[The Crusader Who Serves]]
+* [[The Crusader ]]
 
 | Faction                    | ✊ | 💎 | 🔮 | 🏰 | 👑 | Goal                  |
 |----------------------------|----|----|---|----|----|-----------------------|
