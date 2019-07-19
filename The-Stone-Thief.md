@@ -1,0 +1,1 @@
+Possibly one of the oldest of [[the Living Dungeons]]. The Stone Thief has been active recently, collecting all sorts of places of power. Those who pledge themselves to the Stone Thief's service are known as the Cult of the Devourer.
