@@ -1,0 +1,1 @@
+A faction of former [[Fishermen]] who drowned and returned with a newfound devotion to the depths. As a group, they have a terrifying combination of fishermen skills, [[druidic|Druids]] sea magic. Perhaps worst of all, they have an ethos that combines pragmatism and ruthlessness with an unpredictable streak of zealotry. 
