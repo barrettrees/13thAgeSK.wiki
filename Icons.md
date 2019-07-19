@@ -72,10 +72,10 @@ Incarnations of the Archon, who reaps the harvest (sometimes known as [[the High
 | [[The PCs]]                | 1++   | 0++      | 1         | 0         | 1         | Hunt the [[Stone Thief]]  |
 | Druids                 | 3     | 1        | 3         | 2         | 5           | Last Ones Standing    |
 
-Incarnations of the Dreamer, who creates what cannot be known:
+Incarnations of the Dreamer, who creates [[truth what cannot be known]]:
 
 * Nothing, as there are no known incarnations of the Dreamer, who is defined by her creation of the unknowable.
-* Everything, as there are aspects of each thing that cannot be known, which are manifestations of the Dreamer.
+* Everything, as there are aspects of each thing that cannot be known, which are each manifestations of the Dreamer.
 * [[O]], who lives in solitude in the [[Quincunx]], whose undisturbed sleep allows for the continued existence of unknowable truths.
 
 [[https://github.com/barrettrees/13thAgeSK/blob/master/13AgeSK_faction_board.jpg]]
