@@ -43,7 +43,8 @@ Surface:
 [[Ruihe]],
 [[Imperial Capitol]],
 [[Splinter Kingdom]],
-[[Myriad Cathedral]] *
+[[Myriad Cathedral]],
+[[Frost Plain]] *
 Overworld:
 [[Ghost Library]],
 [[Terrible Fortress]],
