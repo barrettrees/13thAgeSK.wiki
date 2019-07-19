@@ -8,4 +8,4 @@ The Philosopher Poet is a thinker of some minor reputation in the 13th Age. Her 
 and
 "Shuah shuah shuah."
 
-Responses have been mixed. Her first name is Jan.
+Responses have been mixed. She prefers you call her Jan.
