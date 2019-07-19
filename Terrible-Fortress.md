@@ -1,1 +1,1 @@
-[[The Lich Kings]]'s floating fortress. It's terrible.
+[[The Lich King]]'s ancient and macabre floating fortress. It appears to be falling apart (and has for the last several Ages), but it is still very much full of venerable undead monsters and potent arcane traps. It's pretty terrible.
