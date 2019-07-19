@@ -1,0 +1,1 @@
+You wouldn't call them an ancient order of spies and assassins posing as simple fishermen. That sort of talk is dangerous.
