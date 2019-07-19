@@ -1,1 +1,1 @@
-The southern Orcs have recently come to the consensus that the world would benefit from their leadership. Existing national governments disagree. The charismatic Orc Lord is their first among equals.
+The southern Orcs have recently come to the consensus that the world would benefit from their leadership. Existing national governments disagree. The assembled body of these orcs is known as the Q'Warum The charismatic Orc Lord is their first among equals.
