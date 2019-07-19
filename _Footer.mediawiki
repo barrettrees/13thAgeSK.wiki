@@ -14,7 +14,7 @@
 
 [[Factions|<b>Factions<b>]]:
 Conspiracies: [[Ancient Ghosts]], [[Fishermen]], [[Imperial Cult]], [[Druids]], [[Sea Druids]] *
-Nations: [[Elves|Court of Stars]], [[Dwarves|Dwarven Fortress-Home]], [[Q'Warum]], [[Undying Peerage]], [[Splinter Kingdom]] *
+Nations: [[Elves|Court of Stars]], [[Dwarves|Heart of Gold]], [[Q'Warum]], [[Undying Peerage]], [[Splinter Kingdom]] *
 Monsters: [[Living Dungeons]], [[Things that Live in Vats]] *
 Tieflings: [[Time Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins]]
 
