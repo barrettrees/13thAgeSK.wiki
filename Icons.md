@@ -30,7 +30,7 @@ Various Emperors, the incarnations of mortal power to reshape reality:
 
 Draconic leaders, the raw incarnations of arcane power:
 
-* There has only ever been one [[Great Gold Wyrm]]. It's as if no one else wants the job.
+* There has only ever been one [[Great Gold Wyrm|The Great Gold Wyrm]]. It's as if no one else wants the job.
 * [[The Three]] were once the Five, and each fears the other Two. Thus the number remains subject to change.
 
 | Faction                    | ✊ | 💎 | 🔮 | 🏰 | 👑 | Goal                  |
@@ -60,7 +60,7 @@ Incarnations of the Archivist (an obscure icon), who preserves what must not be 
 | Undying Peerage        | 3(5)  | 4        | 4(6)      | 3         | 2           | Control Memories      |
 | Dwarven Fortress-Home  | 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
 
-Incarnations of the Archon, who reaps the harvest (sometimes known as the High Druid):
+Incarnations of the Archon, who reaps the harvest (sometimes known as [[the High Druid]]):
 
 * [[The Elf Queen]], a fair and just lady whose benevolence is simply unquestionable. Widely considered a greener alternative to the Priestess, but traditionally reliant on a niche of mediation amongst elves whose interests were actively at odds.
 * [[The Diabolist]], who especially enjoys the pride before a fall, as well as general lament. Generally suffers an oversupply of cultists, ergo the whole murder-means-promotion system.
