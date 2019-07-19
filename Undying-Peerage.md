@@ -1,1 +1,1 @@
-The court of [[The Lich King]], the influence of these scheming undead wax and wane with his own. In a past [[age|Age of Death Triumphant]] they ruled the world.
+The court of [[The Lich King]], the influence of these scheming undead wax and wane with his own. In a past [[age|Age of Death Triumphant]] they ruled most of the world, and they continue to govern a small fraction of it.
