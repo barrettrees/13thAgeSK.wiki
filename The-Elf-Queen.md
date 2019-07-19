@@ -1,0 +1,3 @@
+Ancient, conniving and regal. The elf queen is recognized as an authority by every organized group of elves, and the stones and sinew of every tree, cave, and castle that the elves inhabit. Her innate power has even led to her veneration by a Druid cult, and she has done little to dissuade those murderous schemers.
+
+Currently the Elf Queen's grove is the first substantial seat of power directly in the path of [[the Orc Lord]]'s Qwarum.
