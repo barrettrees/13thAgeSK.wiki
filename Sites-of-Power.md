@@ -83,4 +83,4 @@ The southern plains, sundered by magical disasters.
 
 ### Other
 
-* The [[Frozen Plain|Frozen Plain]], may constitute a Site of Power for the [[Ice Lord|Ice Lord]], but the inconsistent location and possibly inconsistent existence of the plain makes that status hard to evaluate. It has been included in this scholarship as erring on the side of completion seems preferable to the alternative.
+* The [[Frost Plain]], may constitute a Site of Power for the [[Ice Lord|Ice Lord]], but the inconsistent location and possibly inconsistent existence of the plain makes that status hard to evaluate. It has been included in this scholarship as erring on the side of completion seems preferable to the alternative.
