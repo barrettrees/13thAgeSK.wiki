@@ -1,1 +1,3 @@
-A propaganda figure invented by [[the Fishermen]], there is no actual "Prince of Shadows" Far too many contradictory stories are attributed to the Prince of Shadows for her to be real person.
+Propaganda invented by [[the Fishermen]], there is no actual "Prince of Shadows" Far too many contradictory stories are attributed to this figure for her to be real person.
+
+There's simply no way.
