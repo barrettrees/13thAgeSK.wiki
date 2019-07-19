@@ -1,0 +1,3 @@
+They're a cult! Druids are ruthless and competitive.  When two Druids meet they almost always fight, or at least find some way to establish dominance between them. Druids abandon all former ties in their lives, eschewing any previous loyalties or identities. 
+
+Druids are drawn to power, and different Druid factions currently venerate [[The Elf Queen]], [[The Diabolist]], and The Broken One as the real [[High Druid|The High Druid]]. 
