@@ -51,6 +51,7 @@ Incarnations of the Archivist (an obscure icon), who preserves what must not be 
 * [[The Dwarf King]], thirteenth of his name, who continues to press the kingdom's claim to many or all (given that the intellectual property rights were never properly acquired) surface artifacts and weapons.
 * [[The Prince of Shadows]], who notoriously redistributes things to the people who value them most highly.
 * [[The Wizard King]], who did not survive the [[first age|Age of the Wizard King]], beginning a long and ongoing decline. As [[the Lich King]], his malice is rarely productive (exceptional historical moments are parenthesized), but his lackeys are many and eager to please.
+* [[The Antearchivist]], who preserves what must be forgotten, who is thought not to have survived to the [[first age|Age of the Wizard King]].
 
 | Faction                    | ✊ | 💎 | 🔮 | 🏰 | 👑 | Goal                  |
 |----------------------------|----|----|---|----|----|-----------------------|
