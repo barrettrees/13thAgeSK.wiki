@@ -80,3 +80,7 @@ The southern plains, sundered by magical disasters.
 
 * The [[Dwarven Zoological Gardens|Dwarven Zoos]], kept by a hundred generations of [[Dwarven royalty|the Dwarf King]].
 <img align=right height="200px" src="https://github.com/barrettrees/13thAgeSK/blob/master/map/dwarves.png">
+
+### Other
+
+* The [[Frozen Plain|Frozen Plain]], may constitute a Site of Power for the [[Ice Lord|Ice Lord]], but the inconsistent location and possibly inconsistent existence of the plain makes that status hard to evaluate. It has been included in this scholarship as erring on the side of completion seems preferable to the alternative.
