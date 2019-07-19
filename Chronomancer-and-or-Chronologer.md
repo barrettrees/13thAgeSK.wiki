@@ -1,6 +1,6 @@
 It is recorded that a man named Eswin Zighe was born in the [[Splinter Kingdom]] in the final hours of the [[9th Age|Age of the Crusader]]. He was diligent, rising to become one of the foremost thinkers in the Kingdom, as well as a prominent artist.
 
-As a scholar, he studied the science of time, and became known by the sobriquets "the Chronologer," and later "The Royal Chronologer," though records indicate that no such title was officially bestowed.
+As a scholar, he studied the science--but not the magic--of time. He became known by the sobriquets "the Chronologer," and later "The Royal Chronologer," though records indicate that no such title was officially bestowed.
 
 As a painter, he pioneered the method of six-dimensional perspective, representing the three typical dimensions, the two magical ones, and time, in media with many fewer. This work earned him fame, many admirers, and many more critics, as the practice of artistically engaging with magical dimensions was not well received or understood. Until his death, he maintained that artistic depiction of magic dimensions does not involve magic, but merely the illusion of magic.
 
