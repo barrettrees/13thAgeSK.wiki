@@ -1,3 +1,5 @@
 The Diabolist enjoys elaborate and often fatal "pranks." Her sense of humor includes murderous slapstick, petard-hoists, and the most violent kinds of ironic tragedy. She can put on a good show, though given how few who see it will survive its not clear who her audience is meant to be. She commands the loyalty of a small army of demons, which are occasionally loaned out to her followers. In addition to her own cult, she is venerated by a faction of [[Druids]] with an affinity for the dramatic. 
 
 Given her mercurial temperament, it is difficult to know if she has any grand schemes beyond her own perpetual amusement. Some of the things she pulls off seem to require incredibly elaborate setups for purely symbolic gains.
+
+The Diabolist often makes lavish promises to her followers, to be granted in exchange for recruiting more followers. She generally despises people who are willing to go along with this, so her promised honors are only ever granted in horrifically ironic ways.
