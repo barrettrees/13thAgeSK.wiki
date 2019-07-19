@@ -1,0 +1,3 @@
+A very large faction of Orcs. They're argumentative, philosophical, industrious, and governed by consensus. The charismatic [[Orc Lord|The Orc Lord]] is currently their first among equals. They generally agree that rule by Orcs is preferable to rule by non-Orcs, and have decided to explore extending this benefit to various ungrateful nations.
+
+Currently they're moving toward the [[Court of Stars]], and [[The Elf Queen]] is considering her options.
