@@ -3,7 +3,7 @@ The Philosopher Poet is a thinker of some minor reputation in the 13th Age. Her 
 "Knowing more requires knowing less,"
 "Nothing can be known,"
 "Nothing cannot be known,"
-"All unknowable truths can be known,"
+"Each unknowable truth can be known,"
 "One cannot know all truth simultaneously,"
 and
 "Shuah shuah shuah."
