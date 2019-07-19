@@ -44,7 +44,7 @@ Surface:
 [[Imperial Capitol]],
 [[Splinter Kingdom]],
 [[Myriad Cathedral]],
-[[Frost Plain|The Frost Plain]] *
+[[The Frost Plain]] *
 Overworld:
 [[Ghost Library]],
 [[Terrible Fortress]],
