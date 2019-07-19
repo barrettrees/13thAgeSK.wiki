@@ -1,0 +1,1 @@
+These are the initiation rites the new Fishermen must undergo. They involve navigating with a broken compass. Depending on who you ask, the [[Sea Druids]] may have emerged from those Fishermen who drowned during these rites. 
