@@ -1,0 +1,1 @@
+Once the most important location in the Empire, in a past apocalypse it fell into a great ravine, and parts of the city rest sideways along the ravine's walls. The [[Myriad Cathedral]] floats above the site. 
