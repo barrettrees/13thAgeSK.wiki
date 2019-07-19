@@ -1,4 +1,4 @@
-The Philosopher Poet is a scholar of some note in the 13th Age. Her principle concerns are with the meta-consequences of knowing and not knowing. Her conclusions include such enigmatic statements as:
+The Philosopher Poet is a thinker of some minor reputation in the 13th Age. Her principle concerns are with the meta-consequences of knowing and not knowing. Her conclusions include such enigmatic statements as:
 
 "Knowing more requires knowing less,"
 "Nothing can be known,"
@@ -8,4 +8,4 @@ The Philosopher Poet is a scholar of some note in the 13th Age. Her principle co
 and
 "Shuah shuah shuah."
 
-Responses have been mixed.
+Responses have been mixed. Her first name is Jan.
