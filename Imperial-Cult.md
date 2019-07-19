@@ -1,0 +1,1 @@
+The Imperial Cult is a collection of senile old fools and misguided naive youths who think the world would be a better place if governed by some bloody-handed [[Emperor|The Emperor]]. 

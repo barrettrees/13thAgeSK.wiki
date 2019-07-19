@@ -1,1 +1,0 @@
-Senile old fools and misguided youths who think the world would be a better place if governed by some bloody-handed [[Emperor|The Emperor]]. 
