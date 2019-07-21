@@ -20,6 +20,10 @@ DARK: The polity has - relationship with this icon. If they have not been its vi
 * 11: CRUSADER
 * 12: BLUE
 
+Finally, pick Might, Treasure, Influence, or Territory. The polity is rank 2 in that, and rank 1 in everything else. (Sovereignty is always 1, and can't be bought down.) Ranks can be transferred to other stats, but it takes two 1s to increase from rank 2 to 3; two 3s to make a 4; and so on.
+
+Unlike towns, cities start at rank 2 in everything. And so on upwards.
+
 #### Examples
 
-4/8 - This town was founded by retired members of the Imperial Legion. Their descendants have resisted worship of the true gods, citing the [[Lost Age]] as a time they were forsaken.
+[4][8] - This town was founded by retired members of the Imperial Legion. Their descendants have resisted worship of the true gods, citing the [[Lost Age]] as a time they were forsaken. Its stats are 0/2/2/1/1, because their fighters were killed by the undying lords.
