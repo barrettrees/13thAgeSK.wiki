@@ -1,18 +1,25 @@
-| Faction                    | Might | Treasure | Influence | Territory | Sovereignty | Goal                  |
-|----------------------------|-------|----------|-----------|-----------|-------------|-----------------------|
-| [[Ancient Ghosts]]         | 3     | 3        | 5         | 2         | 4           | Share Memories        |
-| [[Wyrm-Touched Tieflings]] | 4     | 1        | 2         | 1         | 6           | Good for the Good God |
-| [[Fishermen]]              | 2     | 4        | 5         | 4         | 5           | Know Everyone         |
-| [[Court of Stars]] (Elves) | 3     | 3        | 3         | 4--       | 6           | National Defense      |
-| [[The PCs]]                | 1++   | 0++      | 1         | 0         | 1           | Hunt the Stone Thief  |
-| [[Imperial Cult]]          | 3     | 2        | 3         | 2         | 5           | Restore the Empire    |
-| [[Splinter Kingdom]]       | 5     | 5        | 3         | 5         | 4           | Eradicate All Magic   |
-| [[Living Dungeons]]        | 4     | 1        | 0         | 0         | 2           | Perpetuate Dungeons   |
-| [[Druids]]                 | 3     | 1        | 3         | 2         | 5           | Last Ones Standing    |
-| [[Undying Peerage]]        | 3(5)  | 4        | 4(6)      | 3         | 2           | Control Memories      |
-| [[Imperial Architects]]    | 1     | 2        | 4         | 3         | 3           | Create Beauty         |
-| [[The Qwarum]] (Orcs)      | 5     | 3        | 2         | 1++       | 5           | Memes?    |
-| [[Heart of Gold]] (Dwarves)| 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
+Merged with [[Icons]].
 
+### Generate a polity:
+Roll 2d12 of different colors to determine which icons have an unusual connection to the given place.
 
-[[https://github.com/barrettrees/13thAgeSK/blob/master/13AgeSK_faction_board.jpg]]
+LIGHT: The polity has + relationship with this icon. If they are not its subjects (especially of a heroic icon), then perhaps a great favor was done at some point.  
+
+DARK: The polity has - relationship with this icon. If they have not been its victim (esp. of a villainous icon), then perhaps they resist for some other reason.  
+
+* 1: ARCHMAGE
+* 2: ORC-LORD
+* 3: DIABOLIST
+* 4: EMPEROR
+* 5: ELF-QUEEN
+* 6: WYRM
+* 7: LICH-KING
+* 8: PRIESTESS
+* 9: RED
+* 10: SHADOW-PRINCE
+* 11: CRUSADER
+* 12: BLUE
+
+#### Examples
+
+4/8 - This town was founded by retired members of the Imperial Legion. Their descendants have resisted worship of the true gods, citing the [[Lost Age]] as a time they were forsaken.
