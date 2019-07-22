@@ -1,3 +1,5 @@
-Ever since they broke free from the control of [[The Diabolist]], young tieflings from all parts of the world have gone on pilgrimages the the [[Shattered Pillar]] as part of their coming-of-age.
+In the [[Age of the Burning Sky]], when the world was ruled in tyranny by the [[Undying Peerage]], the [[Great Gold Wyrm|the Great Gold Wyrm]] caused the [[Shattered Pillar]] to fill with seams of gold, and anointed its tiefling onlookers with holy fire.
 
-In the [[Age of the Burning Sky]], the [[Great Gold Wyrm|the Great Gold Wyrm]] caused the pillars cracks to fill with seams of gold and anointed some of these pilgrims with holy fire. These Wyrm-Touched Paladins were initially recruited to save the world from rule by the [[Undying Peerage]], but even with this crisis averted some percentage of pilgrims are still given a holy charge.
+Young tieflings from all parts of the world take pilgrimage to the floating island, chained in place, for their coming-of-age. The monument was raised here in the [[Fourth Age|Age of the Sky Empire]], when they turned against [[the Diabolist]]. An intervening calamity did shatter it. Yet the pilgrims came.
+
+The worthy pilgrims became Paladins, and were honored by their fellows, going on to save the world. Even now, some part of the pilgrims each year are given a holy charge. Some are not expecting it; some seek it out (or to avoid it), and fail. Yet none are given a job they would not prefer to carry out... in ideal circumstances.
