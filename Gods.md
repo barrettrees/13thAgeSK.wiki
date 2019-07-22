@@ -1,6 +1,6 @@
 ## What is a God?
 
-For the purposes of this scholarship, we base the bounds of divinity on the Fishermen's proverb "Gods live in the god place." This [[God Place]], or home to all divine, is an almost ubiquitous concept among mortals of this realm. It has been given many names by various groups, but we will here refer to it as The Albued Almantique or the [[Eloquent Plane]]. It is this place which the [[Braecian]] mystical [[Order of Impatiens]] sought, and which that order's most infamous character, [[Jenoh Riess]], claims to have visited on three separate occasions. According to his manuscript, "The inhabitants of the Albued are are in number and nature beyond any mortal's imagining, comprehension, or description. I will recount them now."
+For the purposes of this scholarship, we base the bounds of divinity on the Fishermen's proverb "Gods live in the god place." Such a [[God Place]], a home to all divine, is an ubiquitous concept among mortal cultures of the realm. The place has been given many names by various groups, but we will here refer to it as The Albued Almantique or the [[Eloquent Plane]]. The gods here described are those beings who both reside in the Eloquent Plane and who concern themselves with the events of our world.
 
 ## Major Gods
 
