@@ -11,7 +11,7 @@ Cunning, Shadow Walk (Rogue) / Tracker (Ranger)
 
 ~2 Archmage / +1 Crusader  
 Tracker (5), Street Rat (4), Cartographer (4)  
-Her maps still work when the land moves around. They're just a little hard to read.
+Her maps still work when the land moves around. They're just a bit harder to read than usual. Representing higher dimensions on paper isn't easy, but she sees it plain, and moves through the world accordingly.
 
 1st level encounter:
 
