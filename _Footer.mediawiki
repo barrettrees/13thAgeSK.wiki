@@ -15,8 +15,8 @@
 [[Factions|<b>Factions<b>]]:
 Conspiracies: [[Ancient Ghosts]], [[Fishermen]], [[Imperial Cult]], [[Druids]], [[Sea Druids]] *
 Nations: [[Court of Stars]], [[Heart of Gold]], [[Q'Warum]], [[Undying Peerage]], [[Splinter Kingdom]] *
-Monsters: [[Living Dungeons]], [[Things that Live in Vats]] *
-Tieflings: [[Time Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins]]
+Monsters: [[Living Dungeons]], [[Vatborn]] *
+Tieflings: [[Time Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins|Golden Order]]
 
 [[Icons|<b>Icons<b>]]:
 [[The Alchemist]] *
@@ -41,11 +41,12 @@ Underworld:
 [[Hell Keep]],
 [[The Stone Thief]] *
 Surface:
-[[Ruihe]],
 [[Imperial Capitol]],
 [[Splinter Kingdom]],
 [[Myriad Cathedral]],
-[[The Frost Plain]] *
+[[The Frost Plain]],
+[[Ruihe|City Claimed by Forest]],
+[[Boneyard of the Vatborn|The Bones of Monsters]] *
 Overworld:
 [[Ghost Library]],
 [[Terrible Fortress]],
