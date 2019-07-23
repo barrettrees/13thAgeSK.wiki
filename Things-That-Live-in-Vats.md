@@ -1,1 +1,0 @@
-Monsters created by the [[High Druid]] in the first age, with the [[Spell of Uplifting]], but rejected by her. In a past age, they [[ruled the world|Age of Vat Born Monsters]]. 
