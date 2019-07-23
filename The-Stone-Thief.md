@@ -1,1 +1,3 @@
 Possibly one of the oldest of [[the Living Dungeons]]. The Stone Thief has been active recently, collecting all sorts of places of power. Those who pledge themselves to the Stone Thief's service are known as the Cult of the Devourer.
+
+Refugees from a destroyed crossroads city of [[the Priestess]], sheltering in [[the Elf Queen]]'s domain, have claimed that the Devourer's arrival was presaged by trollish siege. Whether these beasts were working for [[the Orc Lord]] is uncertain, but [[the Three]] deny involvement.
