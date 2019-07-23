@@ -10,4 +10,4 @@ The Order of Impatiens are mystics, dedicated to the direct experience of the di
 
 The Order of Amaranth are calligraphers, dedicated to preserving spiritual knowledge.
 
-The Order of Begonia are dedicated to eradicating magic from the Kingdom, and are more commonly known as the [[Zealous Inquisitors]].
+The Order of Begonia are dedicated to eradicating magic from the Kingdom, and are more commonly known as the [[Zealot Inquisitors]].
