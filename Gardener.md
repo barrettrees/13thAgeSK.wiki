@@ -2,9 +2,9 @@ The Gardener is the nickname of a [[Crusader of the South|The Crusader]] who rei
 
 * The Order of Rose are theologians, dedicated to replicating in the mortal world the order believed inherent in the [[God Place|Eloquent Plane]]. "As above, so below."
 
-* The Order of Violets are warriors, dedicated to the development of martial skills for the defense of the Kingdom's religious ideals.
+* The Order of Violets are skilled warriors, dedicated to the development of martial skills for the defense of the Kingdom's religious ideals. "Glory unto the gods."
 
-* The Order of Chrysanthemums are ascetic contemplatives, who live simple lives and observe silence, even now.
+* The Order of Chrysanthemums are ascetic contemplatives, who live simple lives and observe silence, even now. "..."
 
 * The Order of Impatiens are mystics, dedicated to the pursuit of direct experiences of the divine during this life, and spiritual travel to the [[God Place|Eloquent Plane]].
 
