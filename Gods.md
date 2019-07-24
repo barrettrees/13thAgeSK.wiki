@@ -10,14 +10,13 @@ The Balance wants to destroy Death so a new one can be raised, but Life refuses 
 
 ## Minor Gods
 
-The barbarians also worship animal spirits, but these are not true gods. They make themselves manifest to the tribes that follow them, and have guided those tribes for centuries. These spirits are probably not long-lost [[Vat-Born Monsters|Vatborn]], nor indeed their restless ghosts.
-
-Far to the west, it is said people worship great spirits of the elements. Nobody knows if they are true gods; they claim to be, and the gods haven't explicitly refuted that.
-
 ## Demigods
 
 ## Household Gods
 
 ## Local Gods
 
+The barbarians also worship animal spirits, but these are not true gods. They make themselves manifest to the tribes that follow them, and have guided those tribes for centuries. These spirits are probably not long-lost [[Vat-Born Monsters|Vatborn]], nor indeed their restless ghosts.
+
+Far to the west, it is said people worship great spirits of the elements. Nobody knows if they are true gods; they claim to be, and the gods haven't explicitly refuted that.
 
