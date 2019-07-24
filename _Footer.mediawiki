@@ -44,6 +44,7 @@ Surface:
 [[Imperial Capitol]],
 [[Splinter Kingdom]],
 [[Myriad Cathedral]],
+[[Instrumental University]]
 [[The Frost Plain]],
 [[Ruihe|City Claimed by Forest]],
 [[Boneyard of the Vatborn|The Bones of Monsters]] *
