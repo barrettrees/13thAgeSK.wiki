@@ -1,3 +1,7 @@
+Ruihe was a city lost to the forest in an unknown age, overgrown by particularly aggressive trees. Roots as thick as an elephant snake through moss-covered corridors, sometimes with surprising swiftness. 
+
+ ---
+
 __Ruihe (bad future)__
 
 'Locust Princess'  
