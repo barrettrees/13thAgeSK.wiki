@@ -1,4 +1,4 @@
-A university of magic administered by [[The Archmage]]. The university contains the __Halls of Time Experimentation__, which were key to a great working that saved the world, and brought an end to the [[Age of Cascading Hours]]. Most other departments at the university are less well known but are generally better funded. It's almost as if this was designed to encourage bidirectional resentments.
+A university of magic administered by [[The Archmage]]. The university contains the __Halls of Time Experimentation__, which were key to a great working that saved the world, and brought an end to the [[Age of Cascading Hours]]. Most other departments at the university are less well known but are generally better funded. 
 
  ---
 
