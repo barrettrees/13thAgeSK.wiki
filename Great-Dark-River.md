@@ -1,3 +1,3 @@
-It's the big River in this land. That's where the "great" comes from. It also erodes a good deal of volcanic stone in its upper lengths. That's where the "dark" comes from.
+It's the big River in this land. That's where the "great" comes from. It also erodes a good deal of black volcanic stone in its upper lengths. That's where the "dark" comes from.
 
 It has two main forks. The West fork flows North and drains a series of mountain lakes. The East fork flows North and eventually forms the border between the remnants of the Empire and the Elven Wood. There's also that weird fork that flows in varying directions and doesn't seem to make any sense. The [[Emperor]] and [[Imperial Cult]] have long accused the [[Fishermen]] of being the cause of this weirdness. This is incorrect. The Fishermen, in turn, have accused the [[Druids]]. This would perhaps make more sense, but is also incorrect.
