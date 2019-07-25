@@ -8,6 +8,8 @@ There are three deities worshiped everywhere. One God of the sun and beginnings,
 
 The Balance wants to destroy Death so a new one can be raised, but Life refuses to allow that (they would need to concur). Life is in love with death. Life sends death presents in the form of mortals, and death keeps them forever.
 
+The Rain god appears to have power comparable to the three listed above, but is seldom venerated on par with them.
+
 ## Minor Gods
 
 ## Demigods
