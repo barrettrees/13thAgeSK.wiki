@@ -14,6 +14,8 @@ The Balance wants to destroy Death so a new one can be raised, but Life refuses 
 
 ## Household Gods
 
+There appear to be dieties with powers limited to a specific familial group (band, clan, tribe, family, etc.). These beings often serve protective roles, but are highly varied. According to scholars familiar with divinely-inspired accounts of the [[God Place|Eloquent Plane]], such beings have an existence there and draw their limited powers from that place. This is not inconsistent with the accounts of [[Jenoh Riess]] and [[Sirah]]. As such, they have been included as gods until more conclusive evidence to the contrary.
+
 ## Local Gods
 
 Gods of place are acknowledged or revered by many cultures, most notably the [[Fishermen]], the [[Druids]], and the [[Nikim Farmers]]. The [[Living Dungeons]] also appear to accept this paradigm, though it is unclear if they are being self-referential. Some groups identify gods only for a few exceptional locations; other groups hold that every locale has one or more such gods. There is also much variety in the power ascribed to such beings, ranging from harmless prankster spirits to near-omnipotent prankster dieties. The fall of [[Ruihe]] may have been such a prank. Given the variety of beliefs, it is impossible to make blanket statements about whether these are true gods (having a presence in the [[God Place|Eloquent Plane]]). 
