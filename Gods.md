@@ -1,6 +1,6 @@
 ## What is a God?
 
-For the purposes of this scholarship, we base the bounds of divinity on the Fishermen's proverb "Gods live in the god place." Such a [[God Place|Eloquent Plane]], a home to all divine, is an ubiquitous concept among mortal cultures of the realm. This place is called various names by various groups, but we will here refer to it as The Albued Almantique or the [[Eloquent Plane]]. The gods here described are those beings who both reside in the Eloquent Plane and who concern themselves with the events of our world.
+For the purposes of this scholarship, we base the bounds of divinity on the Fishermen's proverb "Gods live in the god place." Such a [[God Place|Eloquent Plane]], a home to all divine, is an ubiquitous concept among mortal cultures of the realm. This place is called various names by various groups, but we will here refer to it as The God Place, The Albued Almantique, or the [[Eloquent Plane]]. The gods here described are those beings who both reside in the Eloquent Plane and who concern themselves with the events of our world.
 
 ## Major Gods
 
