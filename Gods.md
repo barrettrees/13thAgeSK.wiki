@@ -14,7 +14,7 @@ The Balance wants to destroy Death so a new one can be raised, but Life refuses 
 
 ## Household Gods
 
-There appear to be dieties with powers limited to a specific familial group (band, clan, tribe, family, etc.). These beings often serve protective roles, but are highly varied. According to scholars familiar with divinely-inspired accounts of the [[God Place|Eloquent Plane]], such beings have an existence there and draw their limited powers from that place. This is not inconsistent with the accounts of [[Jenoh Riess]] and [[Sirah]]. As such, they have been included as gods until more conclusive evidence to the contrary.
+There appear to be dieties with powers limited to a specific familial group (band, clan, tribe, family, etc.). These beings often serve protective roles, but are highly varied. According to scholars familiar with divinely-inspired accounts of the [[God Place|Eloquent Plane]], such beings have an existence there and draw their limited powers from that place. This is not inconsistent with the accounts of [[Jenoh Riess]] and [[Sirah]]. As such, they have been included as gods until more conclusive evidence to the contrary becomes available.
 
 ## Local Gods
 
