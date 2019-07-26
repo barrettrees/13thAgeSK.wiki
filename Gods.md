@@ -16,9 +16,7 @@ Discord, Fertility...
 
 ## Demigods
 
-While they may not be the most powerful, the [[Eidolai]] win the award for direct interference in mortal events. Each Eidolai is associated with a concept, and they intervene in support of actions coherent with these identity-concepts. With rare exceptions, they must usually be invoked, and the invocations appear to be secrets granted to--and rescinded from--the minds of mortals they favor. 
-
-Some theological traditions hold that these beings epitomize their particular ideal, standing as a divine paragon. Others maintain that these beings actually define their identity-concept, and their eternal existence renders that concept fundamental, rather than derived from more intrinsic elements or socially constructed. The implications of this distinction are clear. Neither paradigm, however, precludes the possibility of distortions between the beings' identity-concepts and the versions persistent in a society.
+While they may not be the most powerful, the [[Eidolai]] certainly provide direct interference in mortal events. Each Eidolai is associated with a concept, and they intervene in support of actions coherent with these identity-concepts. With rare exceptions, they must usually be invoked, and the invocations appear to be secrets granted to--and rescinded from--the minds of mortals they favor. 
 
 ## Household Gods
 
