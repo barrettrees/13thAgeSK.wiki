@@ -9,9 +9,10 @@ Regardless of its inconsistent geography and potentially related temporal qualit
 a little stray tiefling  
 Cunning, Shadow Walk (Rogue) / Tracker (Ranger)
 
-~2 Archmage / +1 Prince of Shadows  
-Tracker (5), Street Rat (4), Cartographer (4), Artifact Handling (2)  
-Her maps still work when the land moves around. They're just a bit harder to read than usual. Representing higher dimensions on paper isn't easy, but she sees it plain, and moves through the world accordingly.
+~2 Crusader / +1 Prince of Shadows  
+Tracker (5), Street Rat (4), Cartographer (4), Arcane Scripts (2)  
+
+Her maps still work when the land moves around. They're just a bit hard to read. You know, representing higher dimensions on flat paper isn't easy! She sees it plain, and moves through the world accordingly. The scriptorium might not even know she's gone.
 
 1st level encounter:
 
