@@ -1,13 +1,15 @@
-A university administered by [[The Archmage]]. The university contains the __Halls of Time Experimentation__, which were key to a great working that saved the world, and brought an end to the [[Age of Cascading Hours]]. Most other departments at the university are less well known but are generally better funded. 
+A university administered by [[The Archmage]]. The university contains the __Halls of Time Experimentation__, which were key to a great working that saved the world, and brought an end to the [[Age of Cascading Hours]]. Most other departments at the university are less well known... but generally better funded. 
 
  ---
 
-Ann, Exiled Guardian  
+'Exiled Guardian'  
 Double Melee Attack, Ranger ex Cathedral (Ranger) / Into the Fray (Commander)
 
-~3 [[The Crusader]]  
-War Veteran (5), Former Cleric (3)  
-Sole survivor of a gravitational rift at the end of the [[last age|Age of the Burning Sky]], which stripped her of faith and power, and skipped her ahead in time. Maybe everyone else got pushed further? But the Source knows she doesn't belong. It's like a flowing tapestry of woven metal, and this part's all jagged edges, barely grabbable and certain to cause bleeding.
+-2 Crusader / ~1 Archmage  
+Veteran of the Burning Sky (5), Forsaken Priest (3)  
+Sole present survivor of a gravitational rift during the battle which ended the [[last age|Age of the Burning Sky]], skipping her ahead in time and severely janking her divine magic.
+
+The Source, normally a flowing tapestry of woven metal, is now always jagged bleeding edges. It knows she doesn't belong. Can the mages send her back? Or do only dragons hold that power?
 
 1<sub>st</sub> level encounter:
 
@@ -15,8 +17,7 @@ Sole survivor of a gravitational rift at the end of the [[last age|Age of the Bu
 
 polearm, 1d6 + STR / Lvl damage at Lvl+STR versus AC  
 -> (even) repeat once  
-quick, Outmaneuver
+quick, Outmaneuver vs highest (engaged) MD
 
-buff, Hammer of Faith  
-quick, Basic Tactical Strike  
-interrupt, Rally Now
+hammer of faith  
+basic tactical strike | rally now
