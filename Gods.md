@@ -16,9 +16,15 @@ Discord, Fertility...
 
 ## Demigods
 
+While they may not be the most powerful, the [[Eidolai]] win the award for direct interference in mortal events. Each Eidolai is associated with a concept, and they intervene in support of actions coherent with these identity-concepts. With rare exceptions, they must usually be invoked, and the invocations appear to be secrets granted to--and rescinded from--the minds of mortals they favor. 
+
+Some theological traditions hold that these beings epitomize their particular ideal, standing as a divine paragon. Others maintain that these beings actually define their identity-concept, and their eternal existence renders that concept fundamental, rather than derived from more intrinsic elements or socially constructed. The implications of this distinction are clear. Neither paradigm, however, precludes the possibility of distortions between the beings' identity-concepts and the versions persistent in a society.
+
 ## Household Gods
 
 There appear to be dieties with powers limited to a specific familial group (band, clan, tribe, family, etc.). These beings often serve protective roles, but are highly varied. According to scholars familiar with divinely-inspired accounts of the [[God Place|Eloquent Plane]], such beings have an existence there and draw their limited powers from that place. This is not inconsistent with the accounts of [[Jenoh Riess]] and [[Sirah]]. As such, they have been included as gods until more conclusive evidence to the contrary becomes available.
+
+There also exist many cultures in the known world that venerate or worship their ancestors. The [[Nikim Farmers]] are a notable example. The ancestors' role is usually protective and limited to their own family. They are only true gods, however, if mortals experience an afterlife in the [[God Place|Eloquent Plane]], a proposition with little support.
 
 ## Local Gods
 
