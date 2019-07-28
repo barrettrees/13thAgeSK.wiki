@@ -2,7 +2,7 @@ Each of the Eidolai is associated with a concept, most often a way of being or a
 
 Known Eidolai include the following. As these represent Eidolai identified in numerous cultures, several coherent concepts may refer to the same being. As different cultures treat them differently, some are identified by word, by concept, or by name given by that culture. 
 
-# By coherence with a word or phrase:
+## By coherence with a word or phrase:
 
 Allocentricity,
 Betrayal,
