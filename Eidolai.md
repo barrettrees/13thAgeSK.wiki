@@ -13,7 +13,7 @@ Joyous sorrow,
 Receptivity: open-mindedness,
 Self-annihilation,
 
-# By coherence with a concept:
+## By coherence with a concept:
 
 Clarity-of-perception,
 Contemplation-without-destination,
@@ -25,7 +25,7 @@ Persistence-beyond-all-hope,
 Uncompromising honesty,
 Unconsidered-self-sacrifice,
 
-# By (mortal) name given:
+## By (mortal) name given:
 
 Blore: mourning without regard for appearance,
 Breedbate: instigation of quarrel,
