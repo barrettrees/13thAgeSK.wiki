@@ -3,37 +3,37 @@ Each of the Eidolai is associated with a concept, most often a way of being or a
 Known Eidolai include the following. As these represent Eidolai identified in numerous cultures, several coherent concepts may refer to the same being. As different cultures treat them differently, some are identified by word, by concept, or by name given by that culture. 
 
 By coherence with a word or phrase:
-Allocentricity
-Betrayal
-Diligence
-Empathy
-Humility
-Joyous sorrow
-Receptivity: open-mindedness
-Self-annihilation
+Allocentricity,
+Betrayal,
+Diligence,
+Empathy,
+Humility,
+Joyous sorrow,
+Receptivity: open-mindedness,
+Self-annihilation,
 
 By coherence with a concept:
-Clarity-of-perception
-Contemplation-without-destination
-Meeting darkness with lightness
-Meeting lightness with darkness
-Ongoing brokenness
-Pausing hostilities driven by acknowledgement of commonalities
-Persistence-beyond-all-hope
-Uncompromising honesty
-Unconsidered-self-sacrifice
+Clarity-of-perception,
+Contemplation-without-destination,
+Meeting darkness with lightness,
+Meeting lightness with darkness,
+Ongoing brokenness,
+Pausing hostilities driven by acknowledgement of commonalities,
+Persistence-beyond-all-hope,
+Uncompromising honesty,
+Unconsidered-self-sacrifice,
 
 By (mortal) name given:
-Blore: Mourning without regard for appearance
-Breedbate: instigation of quarrel
-Carke: fretful anxiety
-Chamfrain: meeting destruction with beauty
-Dochial: hospitality to strangers
-Fage: deception through flattery
-Fonkin: foolish simplicity
-Givel: Accumulation for its own sake
-Mally: unrequited love
-Oblivion: being forgotten
-Rixle: demonstration of dominion
-Sedulous: meticulous creation
+Blore: Mourning without regard for appearance,
+Breedbate: instigation of quarrel,
+Carke: fretful anxiety,
+Chamfrain: meeting destruction with beauty,
+Dochial: hospitality to strangers,
+Fage: deception through flattery,
+Fonkin: foolish simplicity,
+Givel: Accumulation for its own sake,
+Mally: unrequited love,
+Oblivion: being forgotten,
+Rixle: demonstration of dominion,
+Sedulous: meticulous creation,
 Woodness: insanity
