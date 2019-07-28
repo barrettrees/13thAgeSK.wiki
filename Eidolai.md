@@ -10,7 +10,7 @@ Diligence,
 Empathy,
 Humility,
 Joyous sorrow,
-Receptivity: open-mindedness,
+Receptivity (open-mindedness),
 Self-annihilation;
 
 ## By coherence with a concept:
