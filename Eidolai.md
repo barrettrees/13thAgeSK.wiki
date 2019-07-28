@@ -40,4 +40,4 @@ Mally: unrequited love,
 Oblivion: being forgotten,
 Rixle: demonstration of dominion,
 Sedulous: meticulous creation,
-Woodness: insanity.
+Woodness: energized insanity.
