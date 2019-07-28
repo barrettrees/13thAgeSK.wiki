@@ -11,7 +11,7 @@ Empathy,
 Humility,
 Joyous sorrow,
 Receptivity: open-mindedness,
-Self-annihilation,
+Self-annihilation;
 
 ## By coherence with a concept:
 
@@ -23,7 +23,7 @@ Ongoing brokenness,
 Pausing hostilities driven by acknowledgement of commonalities,
 Persistence-beyond-all-hope,
 Uncompromising honesty,
-Unconsidered-self-sacrifice,
+Unconsidered-self-sacrifice;
 
 ## By (mortal) name given:
 
@@ -39,4 +39,4 @@ Mally: unrequited love,
 Oblivion: being forgotten,
 Rixle: demonstration of dominion,
 Sedulous: meticulous creation,
-Woodness: insanity
+Woodness: insanity.
