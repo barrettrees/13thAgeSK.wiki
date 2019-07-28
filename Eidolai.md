@@ -1,6 +1,6 @@
 Each of the Eidolai is associated with a concept, most often a way of being or acting, and they appear to encourage acts consistent with that concept. Some theological traditions hold that these beings epitomize their particular ideal, standing as a divine paragon. Others maintain that these beings actually define their identity-concept, and their eternal existence renders that concept fundamental, rather than derived from more intrinsic elements or socially constructed. The implications of this distinction are clear. Neither paradigm, however, precludes the possibility of distortions between the beings' identity-concepts and the versions persistent in a society. The actual number of Eidolai is unknown. 
 
-Known Eidolai include the following. As these represent Eidolai identified in numerous cultures, several coherent concepts may refer to the same being. As different cultures treat them differently, some are identified by word, by concept, or by name given by that culture. 
+Known Eidolai are represented in the list below. As these represent Eidolai identified in numerous cultures, several coherent concepts may refer to the same being. As different cultures treat them differently, some are identified by word, by concept, or by name given by that culture. 
 
 ## By coherence with a word or phrase:
 
