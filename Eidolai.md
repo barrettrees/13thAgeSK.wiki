@@ -2,7 +2,7 @@ Each of the Eidolai is associated with a concept, most often a way of being or a
 
 Known Eidolai include the following. As these represent Eidolai identified in numerous cultures, several coherent concepts may refer to the same being. As different cultures treat them differently, some are identified by word, by concept, or by name given by that culture. 
 
-By coherence with a word or phrase:
+# By coherence with a word or phrase:
 
 Allocentricity,
 Betrayal,
@@ -13,7 +13,7 @@ Joyous sorrow,
 Receptivity: open-mindedness,
 Self-annihilation,
 
-By coherence with a concept:
+# By coherence with a concept:
 
 Clarity-of-perception,
 Contemplation-without-destination,
@@ -25,7 +25,7 @@ Persistence-beyond-all-hope,
 Uncompromising honesty,
 Unconsidered-self-sacrifice,
 
-By (mortal) name given:
+# By (mortal) name given:
 
 Blore: mourning without regard for appearance,
 Breedbate: instigation of quarrel,
