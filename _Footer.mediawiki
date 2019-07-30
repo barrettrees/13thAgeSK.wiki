@@ -47,7 +47,10 @@ Surface:
 [[Instrumental University]]
 [[The Frost Plain]],
 [[Ruihe|City Claimed by Forest]],
-[[Boneyard of the Vatborn|The Bones of Monsters]] *
+[[Boneyard of the Vatborn|The Bones of Monsters]]
+[[Great Black River]] 
+[[Eastern River]] *
+
 Overworld:
 [[Ghost Library]],
 [[Terrible Fortress]],
