@@ -1,1 +1,0 @@
-Those who long for the glory days of the Empire exist in almost every city in the known world. Most sects are groups of harmless grousers who want an excuse to complain more than they really want anything to change. Watch out for those groups who exhibit a distressing combination of devotion, delusion, and desperation.
