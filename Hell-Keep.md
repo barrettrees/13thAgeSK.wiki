@@ -5,8 +5,8 @@ __Portal Room__
 'Star Pact Druid'  
 Shifter, Terrain Caster, Wild Healer ([Variant Druid](http://13thage.org/index.php/classes/684-druid-revised) <sup>[cached](http://webcache.googleusercontent.com/search?q=cache:o9hZ3fAddywJ:13thage.org/index.php/classes/684-druid-revised)</sup>)  
 
-+1 Broken One / ~1 Priestess / -1 Orc Lord  
-Astral Harbinger (5), Grave-Robbing Deserter (3)
++1 Broken One / -2 Orc Lord  
+Astral Harbinger (3), Grave-Robbing Deserter (5)
 
 The stars conspire to free [[The Broken One]], which lies beneath the sea, for it cannot die. Improper burials are known to draw their scuttling servants, which swarm out at celestially opportune times, or when disturbed.
 
