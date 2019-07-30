@@ -48,7 +48,7 @@ Surface:
 [[The Frost Plain]],
 [[Ruihe|City Claimed by Forest]],
 [[Boneyard of the Vatborn|The Bones of Monsters]]
-[[Great Black River]] 
+[[Great Dark River]] 
 [[Eastern River]] *
 
 Overworld:
