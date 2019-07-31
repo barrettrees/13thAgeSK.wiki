@@ -50,7 +50,6 @@ Surface:
 [[Boneyard of the Vatborn|The Bones of Monsters]]
 [[Great Dark River]] 
 [[Eastern River]] *
-
 Overworld:
 [[Ghost Library]],
 [[Terrible Fortress]],
