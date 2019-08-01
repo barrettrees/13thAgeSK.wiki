@@ -19,21 +19,25 @@ Monsters: [[Living Dungeons]], [[Vatborn]] *
 Tieflings: [[Time Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins|Golden Order]]
 
 [[Icons|<b>Icons<b>]]:
-[[The Alchemist]] *
-[[The Archmage]] * 
-[[The Crusader]] *
-[[The Diabolist]] *
-[[The Dwarf King]] * 
-[[The Elf Queen]] * 
-[[The Emperor]] *
-[[The Great Gold Wyrm]] *
-[[The High Druid]] *
-[[The Lich King]] *
-[[The Orc Lord]] *
-[[The Priestess]] *
-[[The Prince of Shadows]] *
+Present:
+[[The Archmage]],
+[[The Broken One]],
+[[The Crusader]],
+[[The Diabolist]],
+[[The Dwarf King]],
+[[The Elf Queen]],
+[[The Emperor]],
+[[The Great Gold Wyrm]],
+[[The Lich King]],
+[[The Orc Lord]],
+[[The Priestess]],
+[[The Prince of Shadows]],
 [[The Three]] *
+Past:
+[[The Alchemist]],
+[[The High Druid]],
 [[The Wizard King]] *
+Possible:
 [[O]]
 
 [[Sites of Power|<b>Locations<b>]]:
@@ -47,8 +51,8 @@ Surface:
 [[Instrumental University]]
 [[The Frost Plain]],
 [[Ruihe|City Claimed by Forest]],
-[[Boneyard of the Vatborn|The Bones of Monsters]]
-[[Great Dark River]] 
+[[Boneyard of the Vatborn|The Bones of Monsters]],
+[[Great Dark River]],
 [[Eastern River]] *
 Overworld:
 [[Ghost Library]],
@@ -58,7 +62,6 @@ Overworld:
 [[Arcana|<b>Arcana<b>]]:
 [[Rites of the Fishermen]] *
 [[Spell of Uplifting]] *
-[[Dwarven Zoos]]
-
-[[Gods|<b>Gods<b>]]:
+[[Dwarven Zoos]] *
+[[Gods]] *
 [[Eidolai]]
