@@ -10,7 +10,7 @@ Any given druidic Circle venerates one of the Elf Queen, the Diabolist, or the B
 
 Therefore, druids of different Circles will at any meeting contest which of their respective masters *should really* win. Hypothetically. Wrong answers in these debates are occasionally fatal.
 
-Sea Druids maintain their own dichotomy:
+[[Sea Druids]] maintain their own dichotomy:
 * Star Druids serve [[the Broken One]] unwillingly, but are outcasts otherwise. They receive their orders through the cyclical crossings of stars, pantomiming pivotal mortals, across the [[Astral River]]. Insects monitor their progress, and offer clarifications.
 * Sky Druids serve the Broken One willingly, out of mutual hatred for draconics or the undead. Their raids are reliably confined to the overworld, perhaps because their tactics don't translate to flat ground.
 
