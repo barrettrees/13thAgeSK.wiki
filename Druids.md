@@ -1,5 +1,15 @@
-They're a cult! Druids are ruthless and competitive.  When two druids meet they almost always fight, or at least find some way to establish dominance between them. Druids abandon all former ties in their lives, eschewing any previous loyalties or identities to serve the [[High Druid|The High Druid]]. 
+They're a cult! Druids are ruthless and competitive.  When two druids meet they must fight, or find another way to establish who's dominant.
 
-Druids are drawn to power. Factions amongst them currently venerate either [[the Elf Queen]], [[the Diabolist]], or [[the Broken One]] as the real High Druid.
+Druids abandon all former ties in their lives, eschewing any previous loyalties or identities to serve the [[High Druid|The High Druid]]. As a result, many aspiring druids starve alone in the wild, or are mauled by an offended druid, which is considered proper. Others are recruited directly by a _charismatic_, typically into cults which emphasize recruitment over teaching and meditation.
 
-As none of the above icons are presently contested, nor have they yet determined which amongst themselves is the stronger, druids are known to pass the time by sorting out who *should really* win. When this prompts a philosophical crisis, a smart druid will keep their mouth shut and leave their pack before anyone notices.
+Druidic cults organize themselves into two complementary and coexistent camps:
+* Sun Druids embrace the fiery cycle of creation and destruction laid forth by their loyalty to the Archon of Life. They're simply drawn to power. Most druidic charismatics are of this kind. Most serve the Summer Court and therefore [[the Elf Queen]], but a distressing minority venerate [[the Sun Beneath the Earth|the Diabolist]] and other diabolic epithets.
+* Moon Druids are drawn to mysteries and secrets, particularly those of the grave. A number of [[Fishermen]] are initiated in these ways, perhaps to counter the pull of the [[Sea Druids]] upon the remainder of their membership. Otherwise, these druids tend to align with the Elf Queen's Winter Court.
+
+Sea Druids maintain their own dichotomy:
+* Star Druids serve [[the Broken One]] unwillingly, but are outcasts otherwise. They receive their orders through the cyclical crossings of stars, pantomiming pivotal mortals, across the [[Astral River]]. Insects monitor their progress, and offer clarifications.
+* Sky Druids serve the Broken One willingly, out of mutual hatred for draconics or the undead. Their raids are reliably confined to the overworld, perhaps because their tactics don't translate to flat ground.
+
+Any given druidic Circle venerates one of the Elf Queen, the Diabolist, or the Broken One as the real High Druid. But none of these icons is particularly feasible to challenge, nor have they yet determined amongst themselves which is the stronger.
+
+Therefore, druids of different Circles will at any meeting contest which of their respective masters *should really* win. Hypothetically. Wrong answers in these debates are occasionally fatal.
