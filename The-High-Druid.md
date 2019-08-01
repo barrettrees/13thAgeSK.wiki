@@ -1,3 +1,3 @@
-Kind of a jerk.
+Kind of a jerk. Also, kind of dead. [[Druids]] disagree vehemently on which contemporary icon succeeds her.
 
-The Druids are a horribly violent cult and the mantle of their leadership is gained by defeating the previous leader. Cultists currently follow [[the Elf Queen]], [[the Diabolist]], and [[the Broken One]]. None of them are very easy to contest against, nor have they yet determined which amongst themselves is the stronger, so the Druids have occupied themselves with sorting out who _should_ win.
+She made the [[Vatborn]] in the [[First Age|Age of the Wizard King]] and promptly disowned them. Regrettably, the [[Spell of Uplifting]] persisted thereafter.
