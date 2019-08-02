@@ -4,40 +4,40 @@ Known Eidolai are represented in the list below. As these represent Eidolai iden
 
 ## By coherence with a word or phrase:
 
-Allocentricity,
-Betrayal,
-Diligence,
-Empathy,
-Humility,
-Joyous sorrow,
-Receptivity (open-mindedness),
+Allocentricity,  
+Betrayal,  
+Diligence,  
+Empathy,  
+Humility,  
+Joyous sorrow,  
+Receptivity (open-mindedness),  
 Self-annihilation;
 
 ## By coherence with a concept:
 
-Clarity-of-perception,
-Contemplation-without-destination,
-Meeting darkness with lightness,
-Meeting lightness with darkness,
-Ongoing brokenness,
-Pausing hostilities driven by acknowledgement of commonalities,
-Persistence-beyond-all-hope,
-Uncompromising honesty,
+Clarity-of-perception,  
+Contemplation-without-destination,  
+Meeting darkness with lightness,  
+Meeting lightness with darkness,  
+Ongoing brokenness,  
+Pausing hostilities driven by acknowledgement of commonalities,  
+Persistence-beyond-all-hope,  
+Uncompromising honesty,  
 Unconsidered-self-sacrifice;
 
 ## By (mortal) name given:
 
-Blore: mourning without regard for appearance,
-Breedbate: instigation of quarrel,
-Carke: fretful anxiety,
-Chamfrain: beauty in the face of destruction,
-Cicatrix: to strengthen through defeat,
-Dochial: hospitality to strangers,
-Fage: deception through flattery,
-Fonkin: foolish simplicity,
-Givel: accumulation for its own sake,
-Mally: unrequited love,
-Oblivion: being forgotten,
-Rixle: demonstration of dominion,
-Sedulous: meticulous creation,
+Blore: mourning without regard for appearance,  
+Breedbate: instigation of quarrel,  
+Carke: fretful anxiety,  
+Chamfrain: beauty in the face of destruction,  
+Cicatrix: to strengthen through defeat,  
+Dochial: hospitality to strangers,  
+Fage: deception through flattery,  
+Fonkin: foolish simplicity,  
+Givel: accumulation for its own sake,  
+Mally: unrequited love,  
+Oblivion: being forgotten,  
+Rixle: demonstration of dominion,  
+Sedulous: meticulous creation,  
 Woodness: energized insanity.
