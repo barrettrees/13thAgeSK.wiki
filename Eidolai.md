@@ -2,7 +2,7 @@ Each of the Eidolai is associated with a concept, most often a way of being or a
 
 Known Eidolai are represented in the list below. As these represent Eidolai identified in numerous cultures, several coherent concepts may refer to the same being. As different cultures treat them differently, some are identified by word, some by concept, and some by name used in that culture. 
 
-## By coherence with a word or phrase:
+#### By coherence with a word or phrase:
 
 Allocentricity,  
 Beholden,  
@@ -16,7 +16,7 @@ Proselytization,
 Receptivity (open-mindedness),  
 Self-annihilation;
 
-## By coherence with a concept:
+#### By coherence with a concept:
 
 Clarity-of-perception,  
 Contemplation-without-destination,  
@@ -28,7 +28,7 @@ Persistence-beyond-all-hope,
 Uncompromising honesty,  
 Unconsidered-self-sacrifice;
 
-## By (mortal) name given:
+#### By (mortal) name given:
 
 Aster: unity of mind,  
 Azoth: to be poisoned by a cure-all,  
@@ -48,3 +48,32 @@ Oblivion: being forgotten,
 Rixle: demonstration of dominion,  
 Sedulous: meticulous creation,  
 Woodness: energized insanity.
+
+## By [[icon|Icons]]:
+
+
+[[The Archmage]]: Proving (_Jabr_), Craft (_Sedulous_), Greed (_Givel_)
+
+[[The Broken One]]: Betrayal, Obscurity (_Oblivion_), Unity (_Aster_)
+
+[[The Crusader]]: Mourning (_Blore_), Dominion (_Rixle_), Selection (_Cicatrix_)
+
+[[The Diabolist]]: Selection (_Cicatrix_), Flattery (_Fage_), Panacea (_Azoth_)
+
+[[The Dwarf King]]: Persistence beyond all hope, Nervousness (_Carke_)
+
+[[The Elf Queen]]: Dignity (_Chamfrain_), Lovelorn (_Mally_), Freedom
+
+[[The Emperor]]: Unconsidered self-sacrifice, Ongoing brokenness
+
+[[The Great Gold Wyrm]]: Uncompromising honesty, Joyous sorrow
+
+[[The Lich King]]: Clarity of perception, Craft (_Sedulous_), Insanity (_Woodness_)
+
+[[The Orc Lord]]: Diligence, Proselytization, Meeting lightness with darkness
+
+[[The Priestess]]: Hospitality (_Dochial_), Meeting darkness with lightness
+
+[[The Prince of Shadows]]: Foolishness (_Fonkin_), Dominion (_Rixle_), Humility
+
+[[The Three]]: Instigation (_Breedbate_), Pausing hostilities based on commonalities
