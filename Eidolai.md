@@ -4,14 +4,15 @@ Known Eidolai are represented in the list below. As these represent Eidolai iden
 
 ## By coherence with a word or phrase:
 
-Activity (proselytization),  
 Allocentricity,  
-Betrayal / Freedom,  
-Desire / Hunger,  
+Beholden,  
+Desire,  
 Diligence,  
 Empathy,  
+Freedom,  
 Humility,  
 Joyous sorrow,  
+Proselytization,  
 Receptivity (open-mindedness),  
 Self-annihilation;
 
