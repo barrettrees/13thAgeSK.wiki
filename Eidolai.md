@@ -4,8 +4,10 @@ Known Eidolai are represented in the list below. As these represent Eidolai iden
 
 ## By coherence with a word or phrase:
 
+Activity (proselytization),  
 Allocentricity,  
-Betrayal,  
+Betrayal / Freedom,  
+Desire / Hunger,  
 Diligence,  
 Empathy,  
 Humility,  
@@ -27,15 +29,19 @@ Unconsidered-self-sacrifice;
 
 ## By (mortal) name given:
 
+Aster: unity of mind,  
+Azoth: to be poisoned by a cure-all,  
 Blore: mourning without regard for appearance,  
 Breedbate: instigation of quarrel,  
 Carke: fretful anxiety,  
 Chamfrain: beauty in the face of destruction,  
 Cicatrix: to strengthen through defeat,  
 Dochial: hospitality to strangers,  
+Druige: to faithfully serve a hateful law,  
 Fage: deception through flattery,  
 Fonkin: foolish simplicity,  
 Givel: accumulation for its own sake,  
+Jabr: writing proof,  
 Mally: unrequited love,  
 Oblivion: being forgotten,  
 Rixle: demonstration of dominion,  
