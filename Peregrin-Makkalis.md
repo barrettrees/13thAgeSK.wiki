@@ -1,4 +1,4 @@
-Peregrin Makkalis is an eminent archeologist in the 13th age.  She serves as a Loremaster in the Low Council in the Hall of Loremasters.
+Peregrin Makkalis is an eminent archeologist in the 13th age.  She serves as a Loremaster in the Low Council in the Hall of Loremasters, and is the first half-Halfling ever to have done so.
 
 Makkalis's contributions to the field of archeology are vast.  Just a few of her notable contributions are described below:
 
