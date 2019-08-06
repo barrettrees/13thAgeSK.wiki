@@ -2,5 +2,5 @@ Peregrin Makkalis is an eminent archeologist in the 13th age.  She serves as a L
 
 Makkalis's contributions to the field of archeology are vast.  Just a few of her notable contributions are described below:
 
+* In her youth, Makkalis located the Tomb of [[Regemasterion]], the First Sky Emperor.  The tomb was found embedded in a large chunk of rock that Makkalis identified as a fragment of the original [[Shattered Pillar]].  To prove the veracity of her discovery, she retrieved the head of Regemasterion's funeral statue.
 * Makkalis' unearthing of the Lost Archival Temple represented a turning point in scholarly thought on the lineage of the [[Dwarf King]].   She retrieved a collection of Notary Ottomans that forced Loremasters to repudiate the Canonical Sectional of the Second Undermoot.  Ultimately, this led to the overthrow of King Forgetow.
-* In her youth, Makkalis located the Tomb of [[Regemasterion]], the First Sky Emperor.
