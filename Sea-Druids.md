@@ -1,6 +1,8 @@
-A faction of former [[Fishermen]] who drowned and returned with a newfound devotion to the depths. As a group, they have a terrifying combination of fishermen skills, [[druidic|Druids]] sea magic. Perhaps worst of all, they have an ethos that combines pragmatism and ruthlessness with an unpredictable streak of zealotry. 
+A faction of former [[Fishermen]] who drowned and returned with a newfound devotion to the depths. As a group, they have a terrifying combination of fishermen skills and [[druidic|Druids]] sea magic. Perhaps worst of all, they have an ethos that combines pragmatism and ruthlessness with an unpredictable streak of zealotry. 
 
 #### Goals
+
+<img align=right width="250px" src="https://github.com/barrettrees/13thAgeSK/blob/master/paint/archer_spec.png" />
 
 The Abyss needs a lot of brain tissue in their network for reasons, and most of it is from octopi. (They breed fast and have an unusually high yield.) Hence, their humanoid agents have to interface with an invertebrate cognitive stack, which can be facilitated with specific alchemical means.
 
