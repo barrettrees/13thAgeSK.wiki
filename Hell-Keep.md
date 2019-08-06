@@ -2,10 +2,10 @@ A mobile but not technically living dungeon created by wizards from a chunk of h
 
 __Portal Room__
 
+<img align=right width="350px" src="https://github.com/barrettrees/13thAgeSK/blob/master/paint/manus_profile.png" >
+
 'Star Pact Druid'  
 Shifter, Terrain Caster, Wild Healer ([Variant Druid](http://13thage.org/index.php/classes/684-druid-revised) <sup>[cached](http://webcache.googleusercontent.com/search?q=cache:o9hZ3fAddywJ:13thage.org/index.php/classes/684-druid-revised)</sup>)  
-
-<img align=right width="450px" src="https://github.com/barrettrees/13thAgeSK/blob/master/paint/manus_profile.png" >
 
 +1 Broken One / -2 Orc Lord  
 Astral Harbinger (3), Grave-Robbing Deserter (5)
