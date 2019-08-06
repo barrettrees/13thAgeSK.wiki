@@ -1,1 +1,1 @@
-King of the dwarves. (We don't really have a lot for this one.)
+See [[The Dwarf King]]
