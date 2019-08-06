@@ -4,4 +4,4 @@ In an Undermoot, appointees from the Low Councils of each of the Six Halls asses
 
 The Undermoot rules by consensus of all sitting High Doges.  As the Undermoot continues, dissenting Doges are displaced by increasing gluteal discomfort, expanding girth of neighboring Doges, or in some cases, by death.  Doges are required to sit on Notary Furninture that reflects their votes and political philosophy, so Doges with unpopular approaches are forced to pack themselves uncomfortably, while Doges with popular opinions may recline at leisure.   
 
-Once consensus is reached, all remaining sitting High Doges begin the construction of a new seat in the Canonical Sectional Sofa, which is then replicated and added to the replicas in caverns throughout the caverns. 
+Once consensus is reached, all remaining sitting High Doges begin the construction of a new seat in the Canonical Sectional Sofa, which is then replicated and added to the replicas in caverns throughout the caverns, and becomes the law of the land. 
