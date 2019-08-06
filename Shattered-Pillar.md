@@ -8,6 +8,8 @@ In the [[Age of the Burning Sky]] the pillar was repaired by the will of [[The G
 
 __Pilgrims on Other Missions__
 
+<img align=right src="https://github.com/barrettrees/13thAgeSK/blob/master/sketch/bear_profile.png">
+
 'Alala, The Carrion Druid  
 Cleave, Power Attack (Fighter) / Ranger's Pet (Ranger)
 
