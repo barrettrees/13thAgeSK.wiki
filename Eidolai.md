@@ -9,7 +9,7 @@ Beholden,
 Desire,  
 Diligence,  
 Empathy,  
-Freedom,  
+Freedom (betrayal),  
 Humility,  
 Joyous sorrow,  
 Proselytization,  
@@ -30,7 +30,7 @@ Unconsidered-self-sacrifice;
 
 #### By (mortal) name given:
 
-Aster: unity of mind,  
+Aster: unity of purpose,  
 Azoth: to be poisoned by a cure-all,  
 Blore: mourning without regard for appearance,  
 Breedbate: instigation of quarrel,  
@@ -51,29 +51,28 @@ Woodness: energized insanity.
 
 ## By [[icon|Icons]]:
 
+[[The Archmage]]: Proving (_Jabr_), Craft (_Sedulous_), Litany (_Givel_)  
 
-[[The Archmage]]: Proving (_Jabr_), Craft (_Sedulous_), Greed (_Givel_)
+[[The Broken One]]: Anguish, Obscurity (_Oblivion_), Zeal (_Aster_)  
 
-[[The Broken One]]: Betrayal, Obscurity (_Oblivion_), Unity (_Aster_)
+[[The Crusader]]: Mourning (_Blore_), Resilience (_Cicatrix_), Judgement (_Druige_)  
 
-[[The Crusader]]: Mourning (_Blore_), Dominion (_Rixle_), Selection (_Cicatrix_)
+[[The Diabolist]]: Cruelty (_Cicatrix_), Flattery (_Fage_), Glory (_Azoth_)  
 
-[[The Diabolist]]: Selection (_Cicatrix_), Flattery (_Fage_), Panacea (_Azoth_)
+[[The Dwarf King]]: Persistence beyond all hope, "It's not paranoia if-" (_Carke_)
 
-[[The Dwarf King]]: Persistence beyond all hope, Nervousness (_Carke_)
+[[The Elf Queen]]: Dignity (_Chamfrain_), Chivalry (_Mally_), Freedom  
 
-[[The Elf Queen]]: Dignity (_Chamfrain_), Lovelorn (_Mally_), Freedom
+[[The Emperor]]: Unconsidered self-sacrifice, Ongoing brokenness  
 
-[[The Emperor]]: Unconsidered self-sacrifice, Ongoing brokenness
+[[The Great Gold Wyrm]]: Uncompromising honesty, Joyous sorrow  
 
-[[The Great Gold Wyrm]]: Uncompromising honesty, Joyous sorrow
+[[The Lich King]]: Clarity of perception, Obsession (_Sedulous_), Wonderment (_Woodness_)  
 
-[[The Lich King]]: Clarity of perception, Craft (_Sedulous_), Insanity (_Woodness_)
+[[The Orc Lord]]: Opening to industry (_Rixle_), Meeting lightness with darkness  
 
-[[The Orc Lord]]: Diligence, Proselytization, Meeting lightness with darkness
+[[The Priestess]]: Receiving hard truths (_Dochial_), Meeting darkness with lightness  
 
-[[The Priestess]]: Hospitality (_Dochial_), Meeting darkness with lightness
+[[The Prince of Shadows]]: Foolishness (_Fonkin_), Artistry (_Rixle_), Humility  
 
-[[The Prince of Shadows]]: Foolishness (_Fonkin_), Dominion (_Rixle_), Humility
-
-[[The Three]]: Instigation (_Breedbate_), Pausing hostilities based on commonalities
+[[The Three]]: Creating opportunities (_Breedbate_), Pausing hostilities based on commonalities  
