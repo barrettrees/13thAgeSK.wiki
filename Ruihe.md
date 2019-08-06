@@ -4,6 +4,8 @@ Ruihe was a city lost to the forest in an unknown age, overgrown by particularly
 
 __Ruihe (bad future)__
 
+<img align=right src="https://github.com/barrettrees/13thAgeSK/blob/master/sketch/locust_profile.png">
+
 'Locust Princess'  
 Building Frenzy (Barbarian) / Separate Existence, Whiff of Sorcery (Chaos Mage)
 
