@@ -5,6 +5,8 @@ A university administered by [[The Archmage]]. The university contains the __Hal
 'Exiled Guardian'  
 Double Melee Attack, Ranger ex Cathedral (Ranger) / Into the Fray (Commander)
 
+<img align=right src="https://github.com/barrettrees/13thAgeSK/blob/master/sketch/exile_profile.png">
+
 -2 Crusader / ~1 Archmage  
 Veteran of the Burning Sky (5), Forsaken Priest (3)  
 Sole present survivor of a gravitational rift during the battle which ended the [[last age|Age of the Burning Sky]], skipping her ahead in time and severely janking her divine magic.
