@@ -1,9 +1,11 @@
-The temple of the [[Priestess]], created with ancient techniques by repentant [[Imperial Architects]]. It houses ever-changing chambers and passageways that can adapt to meet the needs of the faithful and the divine. It is definitely not a [[Living Dungeon]].
+The temple of [[the Priestess]], created with ancient techniques by repentant [[Imperial Architects]]. It houses ever-changing chambers and passageways that can adapt to meet the needs of the faithful and the divine. It is definitely not one of the [[Living Dungeons]].
 
 __Reception Chamber__
 
 'Revenant Mage'  
 Jack of Spells, Loremaster (Bard) / Evocation (Wizard)  
+
+<img align=right width="250px" src="https://github.com/barrettrees/13thAgeSK/blob/master/sketch/fisher_spy.jpg">
 
 +2 [[The Lich King]] / ~2 [[The Diabolist]]  
 Hedge Witch (4), Loyal Companion (4)  
@@ -28,6 +30,8 @@ ____
 
 'Vampire Spy'  
 Diamond Focus, Leaf on Wind, Spinning Willow Style (Monk)
+
+<img align=right src="https://github.com/barrettrees/13thAgeSK/blob/master/paint/spy_profile.png">
 
 ~1 Lich King / -2 Prince of Shadows  
 Burglar (4), Brawler (4)  
