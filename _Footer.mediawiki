@@ -15,8 +15,8 @@
 [[Factions|<b>Factions<b>]]:
 Conspiracies: [[Ancient Ghosts]], [[Fishermen]], [[Imperial Cult]], [[Druids]], [[Sea Druids]] *
 Nations: [[Court of Stars]], [[Heart of Gold]], [[Q'Warum]], [[Undying Peerage]], [[Splinter Kingdom]] *
-Monsters: [[Living Dungeons]], [[Vatborn]] *
-Tieflings: [[Time Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins|Golden Order]]
+Monsters: [[Living Dungeons]], [[Vatborn]], [[Solar Demons]], [[Night Demons]] *
+Tieflings: [[Time Wizards]], [[Ghost Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins|Golden Order]]
 
 [[Icons|<b>Icons<b>]]:
 Present:
@@ -44,14 +44,14 @@ Possible:
 Underworld:
 [[Hell Keep]],
 [[The Stone Thief]] *
-Surface:
+Surface Cities:
 [[Imperial Capitol]],
 [[Splinter Kingdom]],
 [[Myriad Cathedral]],
-[[Instrumental University]]
+[[Instrumental University]] *
+Surface Wilds:
 [[The Frost Plain]],
 [[Ruihe|City Claimed by Forest]],
-[[Boneyard of the Vatborn|The Bones of Monsters]],
 [[Great Dark River]],
 [[Eastern River]] *
 Overworld:
