@@ -4,20 +4,11 @@ The frost plain is an icy expanse of moderate size which exists somewhere, but h
 
 Regardless of its inconsistent geography and potentially related temporal qualities, it is by all accounts a most inhospitable land. This is often cited as a usual property for a frozen waste. It has few inhabitants of note, with the possible exception of the [[Ice Lord]], who claims rule of what little life exists there. It is also home to the non-Sabian Vezeroffs, large furry creatures who wander about the plain on all fours and eat what things they encounter.
 
+By contrast, there is no secret prison for high-risk prisoners kept by the [[Zealot Inquisitors]] here. It seems like someone would have to either break their vow of silence under the faith of [[the Crusader]], or escape from a place that doesn't exist anywhere in particular, for that to become known.
+
 #### Frost Plain
 
-a little stray tiefling  
-Cunning, Shadow Walk (Rogue) / Tracker (Ranger)
+a stray tiefling  
+Very Mature, Very Brave, Pesky (One of the Youth)
 
-~2 Crusader / +1 Prince of Shadows  
-Tracker (5), Street Rat (4), Cartographer (4), Arcane Scripts (2)  
-
-Her maps still work when the land moves around. They're just a bit hard to read. You know, representing higher dimensions on flat paper isn't easy! She sees it plain, and moves through the world accordingly. The scriptorium might not even know she's gone.
-
-1st level encounter:
-
-melee, 1d8+DEX / Lvl damage at Lvl+DEX versus AC  
-ranged, 1d4+DEX / Lvl damage at Lvl+DEX versus AC  
-
-maneuvers, evasive strike | roll with it | tumbling strike  
-quick, curse of chaos 1/battle
+Her maps still work when the land moves around. They're just a bit hard to read. Representing higher dimensions on flat paper is a simple matter of projections, but certain choices have to be made. She moves through the world accordingly, though. She's friends with the Fishermen, you know. And the scriptorium probably hasn't noticed she's gone.
