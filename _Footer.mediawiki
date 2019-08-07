@@ -60,7 +60,7 @@ Overworld:
 [[Shattered Pillar]]
 
 [[Arcana|<b>Arcana<b>]]:
-[[Rites of the Fishermen]] *
+[[Rites of the Fishermen|Navigation Rite]] *
 [[Spell of Uplifting]] *
 [[Dwarven Zoos]] *
 [[Gods]] *
