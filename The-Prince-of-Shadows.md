@@ -1,3 +1,3 @@
-This so-called [[Icon|Icons]] is mere propaganda invented by [[the Fishermen]]. Far too many contradictory stories are attributed to this "Prince of Shadows" for her to be a real person. We're also pretty sure he's been assassinated several times.
+This so-called [[Icon|Icons]] is mere propaganda invented by [[Fishermen]]. Far too many contradictory stories are attributed to this "Prince of Shadows" for her to be a real person. We're also pretty sure he's been assassinated several times.
 
-So if anyone can be the leader, then how do Fishermen maintain their organization? Are they really just following a common creed, heedless to division of their spoils? Improbable.
+So if anyone can be the leader, then how do Fishermen maintain their organization? Are they really just following a common creed, heedless to division of their spoils? Are [[night demons]] relaying gifts and information? Improbable.
