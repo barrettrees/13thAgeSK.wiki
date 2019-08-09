@@ -24,7 +24,7 @@ Many varieties of these mushrooms were edible, and were farmed by the residents 
 
 The word "tundra" is a misleading, since these occurred at many altitudes.  Sporepuff tundras were landscapes packed with spore balls.  These released spores unrelentingly, creating landscapes that were coated in several feet of light, snow-like spores, and whose air was perpetually filled with a mist of drifting spores.  These spores absorbed sound, creating nearly total silence.   The spores seemingly never disappeared, simply packing thicker and tighter, so the tundras heaped up and grew in altitude, forming tall plateaus that poured avalanches of spores into the surrounding landscapes.  
 
-In some cases, spore-puff tundras occurred near the sea.  The spores sometimes formed thick mats that floated on the sea.  In some places, these mats became thick enough to support floating cities.  One notable example is the Lost City of Saldea.  The Saldean's taste for stone sculpture eventually tore a split in it supporting mat, causing the whole city to fall into the sea.  The city was recently uncovered in a daring sea expedition led by the famous [[Peregrin Makkalis]].
+In some cases, spore-puff tundras occurred near the sea.  The spores sometimes formed thick mats that floated on the sea.  In some places, these mats became thick enough to support floating cities.  One notable example is the Lost City of Saldea.  The Saldeans' taste for stone sculpture eventually tore a split in it supporting mat, causing the whole city to fall into the sea.  Several Saldean sculptures weree recently retrieved from the depths in a daring sea expedition led by the famous [[Peregrin Makkalis]].
 
 # Events of the Mushroom Age:
 
