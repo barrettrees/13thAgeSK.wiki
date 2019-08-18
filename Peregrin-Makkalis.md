@@ -1,4 +1,10 @@
+<img src="https://github.com/barrettrees/13thAgeSK/blob/master/Peregrine_Makkalis.png" width="400">
+
 Peregrin Makkalis is an eminent archeologist in the 13th age.  She serves as a Loremaster in the Low Council in the Hall of Loremasters, and is the first half-Halfling ever to have done so.
+
+
+### Career as a Loremaster of the Dwarven Kingdom
+Makkalis conducted her apprenticeship over Loremaster Kherdreak Alehelm.   Though studious and hardworking over the normal 17 year apprenticeship, Alehelm vetoed her descent to Loremaster several times, saying she was "selfish and mercurial," "tempermentally unfit for the discipline of archeology," and "prone to mishandling of history as a rock is prone to gravity."  After 4 attempts to descend, she took matters into her own hands and personally led her famous expedition to the Lost Archival Temple.   In the ensuing political realignment, several members of the Council of Loremasters were exiled, including Alehelm.  The remaining Council members unanimously voted to approve her descent.
 
 Makkalis's contributions to the field of archeology are vast.  Just a few of her notable contributions are described below:
 
