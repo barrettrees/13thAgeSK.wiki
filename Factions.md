@@ -1,7 +1,23 @@
-Merged with [[Icons]].
+
+| Factions                    | ✊ | 💎 | 🔮 | 🏰 | 👑 | 
+|----------------------------|-------|----------|-----------|-----------|-------------|
+|  | Might | Treasure | Influence | Territory | Sovereignty |
+| [[Splinter Kingdom]]       | 5     | 5        | 3         | 5         | 4           | Eradicate All Magic   |
+| <a href="../Myriad-Cathedral">Imperial Architects</a>    | 1     | 2        | 4         | 3         | 3           | Create Beauty         |
+| [[Imperial Cult]] | 3     | 2        | 3         | 2         | 5           | Restore the Empire    |
+| [[Q'Warum]]       | 5     | 3        | 2         | 1++       | 5           | Conquest, Apparently    |
+| [[Wyrm-Touched Paladins]] | 4     | 1        | 2         | 1         | 6           | Good for the Good God |
+| [[Living Dungeons]]        | 4     | 1        | 0         | 0         | 2           | Perpetuate Dungeons   |
+| [[Ancient Ghosts]]         | 3     | 3        | 5         | 2         | 4           | Share Memories        |
+| [[Fishermen]]              | 2     | 4        | 5         | 4         | 5           | Know Everyone         |
+| [[Undying Peerage]]        | 3(5)  | 4        | 4(6)      | 3         | 2           | Control Memories      |
+| [[Heart of Gold]]  | 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
+| [[Court of Stars]]      | 3     | 3        | 3         | 4--       | 6           | National Defense      |
+| [[The PCs]]                | 1++   | 0++      | 1         | 0         | 1         | Hunt the [[Stone Thief]]  |
+| [[Druids]]                 | 3     | 1        | 3         | 2         | 5           | Last Ones Standing    |
 
 ### Generate a polity:
-Roll 2d12 of different colors to determine which icons have an unusual connection to the given place.
+Roll 2d12 of different colors to determine which icons have an unusual connection to the given place. The Prince of Shadows can be substituted for any one icon, secretly.
 
 LIGHT: The polity has + relationship with this icon. If they are not its subjects (especially of a heroic icon), then perhaps a great favor was done at some point.  
 
@@ -26,4 +42,4 @@ Unlike towns, cities start at rank 2 in everything. And so on upwards.
 
 #### Examples
 
-[4][8] - This town was founded by retired members of the Imperial Legion. Their descendants have resisted worship of the true gods, citing the Lost Age as a time they were forsaken. Its stats are 0/2/2/1/1, because since the Age of Death Triumphant, their fighters have gone to serve undead masters.
++4, -8 - This town was founded by retired members of the Imperial Legion. Their descendants have resisted worship of the true gods, citing the Lost Age as a time they were forsaken. Its stats are 0/2/2/1/1, because since the Age of Death Triumphant, their fighters have gone to serve undead masters.
