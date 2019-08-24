@@ -1,4 +1,6 @@
-This is the most notable Dwarven faction, with a disproportionate number of masons and mycelium-sculptors. The [[Undermoot]] is their proudest governing tradition.
+"Heart of Gold" is a large cavern in the [[Dwarven Kingdom]] which is the home and offices of the lowest official functions of the kingdom.   This includes the residence and executive buildings of [[The Dwarf King]] and the Chamber of the [[Undermoot]].   The phrase usually refers to the citizens of the Dwarven Kingdom which directly serve the King or the Six Halls as a polity, similar to how the phrase "Washington" might refer to the government of the United States, in a hypothetical alternate universe where a city called Washington is the seat of power of a nation called the United States.
+
+Physically, the Heart of Gold is the remnant of a massive gold vein.  The dwarven miners have carefully left a thin shell of gold at the perimeter of the cavern, so it glitters with an eerie golden light.   The vein is also a prestigious residence, containing many of the kingdom's most notable masons and mycelium-sculptors. 
 
 #### Neighbors
 
