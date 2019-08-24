@@ -7,14 +7,13 @@
 | [[Imperial Cult]] | 3     | 2        | 3         | 2         | 5           | Restore the Empire    |
 | [[Q'Warum]]       | 5     | 3        | 2         | 1++       | 5           | Conquest, Apparently    |
 | [[Wyrm-Touched Paladins]] | 4     | 1        | 2         | 1         | 6           | Good for the Good God |
-| [[Living Dungeons]]        | 4     | 1        | 0         | 0         | 2           | Perpetuate Dungeons   |
 | [[Ancient Ghosts]]         | 3     | 3        | 5         | 2         | 4           | Share Memories        |
 | [[Fishermen]]              | 2     | 4        | 5         | 4         | 5           | Know Everyone         |
 | [[Undying Peerage]]        | 3(5)  | 4        | 4(6)      | 3         | 2           | Control Memories      |
 | [[Heart of Gold]]  | 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
 | [[Court of Stars]]      | 3     | 3        | 3         | 4--       | 6           | National Defense      |
 | [[The PCs]]                | 1++   | 0++      | 1         | 0         | 1         | Hunt the [[Stone Thief]]  |
-| [[Druids]]                 | 3     | 1        | 3         | 2         | 5           | Last Ones Standing    |
+
 
 ### Generate a polity:
 Roll 2d12 of different colors to determine which icons have an unusual connection to the given place. The Prince of Shadows can be substituted for any one icon, secretly.
