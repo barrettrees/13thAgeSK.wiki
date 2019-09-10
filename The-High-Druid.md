@@ -1,15 +1,15 @@
-Kind of a jerk. Also, kind of dead. [[Druids]] disagree vehemently on which contemporary icon succeeds her.
+Kind of a jerk. Also, kind of dead. [[Druids]] disagree vehemently on which contemporary icon succeeds her, who thus determines the relationship of the natural world and that which is built.
 
-She created the [[Vat-Born Creatures|Vatborn]] in the [[First Age of the World|Age of the Wizard King]], using the [[Spell of Uplifting]] stolen from the [[gods]]. But instead of teaching them empathy for the tasty mortals, she became distracted with securing exotic powers (up to and including a 'soul') for her future creations.
+She created the [[Vat-Born Creatures|Vatborn]] in the [[First Age of the World|Age of the Wizard King]], using the [[Spell of Uplifting]] stolen from the [[gods]]. Instead of teaching them empathy for the civilized races, sadly, she became distracted with securing exotic powers (up to and including a 'soul') for her future creations.
 
-[[The Alchemist]] stepped into this void, for [[the Wizard King]] had fallen, and created a new civilization from which the High Druid retreated.
+Meanwhile, [[the Wizard King]] had fallen into undeath, prompting the the High Druid to retreat entirely from the public. While [[the Alchemist]] stabilized matters for a few decades, preventing other Vatborn from wantonly eating the weakened and quarelling humanoids, the [[Second Age|The Lost Age]] would end in ruins.
 
 #### Centuries Later
 
-When the Vatborn rampaged at the end of the [[Second Age|The Lost Age]], the High Druid still could not be roused from her efforts to create a new race.
+The High Druid could not be roused to deal with the rampaging Vatborn, despite many entreaties from Fishermen and Elves. Her efforts to create a new race took precedence over assisting those mortals, who would rebuild and forget in relatively short order anyway.
 
-In doing so, many of her apprentices turned to infernal powers. One of these was [[the Diabolist]], who finally betrayed her master, slaughtering her to claim her dominion. Indeed, her creation of the Tieflings represents exactly what the High Druid desired; their betrayal, the inevitable coda.
+As the production schedule ramped up, many of her apprentices turned to infernal powers. One of these was [[the Diabolist]], who would ultimately betray her master, slaughtering her to claim her dominion. Indeed, her creation of Tieflings represents exactly what the High Druid desired; their betrayal in turn, the inevitable coda.
 
-But the High Druid's chosen successor was a fellow elf, who retained the support of her Courts and kinsfolk. This was helped by their reputation for not retaining demons, nor being a terrible person, which [[the Elf Queen]] cultivates to this day.
+But the Elves produced a will of the High Druid, whose impression upon the forests and stars pointed to a [[royal Elf|the Elf Queen]] as her successor. The Elves' candidate retained the support of her Courts and kinsfolk, as well as a less infernal reputation than the Diabolist and her cults of self-slaughter.
 
-As the [[Imperial Legion|Imperial Cult]] proceeded to slaughter the Vatborn (and those who willingly served their oppressors), rumors spread that the Alchemist had been stricken but not killed, and now lay beneath the ocean. Disdaining the selfishness of their fellows, many Druids followed [[into the depths|Sea Druids]].
+As the [[Imperial Legion|Imperial Cult]] proceeded to slaughter the Vatborn (and those who willingly served their oppressors), rumors spread that the Alchemist had been stricken but not killed, and lay dying beneath the ocean. Disdaining the selfishness of their fellows, certain Druids followed [[into the depths|Sea Druids]].
