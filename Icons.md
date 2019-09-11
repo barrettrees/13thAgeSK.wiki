@@ -15,12 +15,11 @@ The **first mortals**, incarnations of divine power:
 Various **Emperors**, the incarnations of mortal power to reshape reality:
 
 * [[The Emperor]], who inherits a divine mandate, various super-weapons to be used in its fulfillment, and a devoted cult to explain what went wrong with each one last time.
-    - clockwork magic: Sometimes we make things and forget what they're for.
-    - history magic: From every tragedy, every triumph, a site of great importance.
-    - **The First Emperor** was a great liberator from ancient times, whose successors did a big oppression and also broke the world.
+    - history magic: From every tragedy and every triumph, a site of great importance.
+    - clockwork magic: We're not sure what this one does, anymore.
 
 * [[The Orc Lord]], an seasoned leader selected by quorum. Their present consensus is a justified war, to uproot barbarism from the northern dragon-lands.
-    - disruption magic: Why fix what you can disrupt?
+    - annihilation magic: Why fix what you can disrupt?
     - encryption magic: Orcs aren't allowed to tell you anything. That's why they use corporate jargon.
 
 **Draconic** leaders, the raw incarnations of arcane power:
@@ -50,13 +49,12 @@ Incarnations of the **Archivist** (an obscure icon), who preserves what must not
     - theft magic: Doing things per the rules. In particular, it's not theft if that's legally yours.
 
 * [[The Prince of Shadows]], who notoriously redistributes things to the people who value them most highly.
-    - rage magic: Inducing rage, specifically. Trolling, if you will.
+    - rage magic: Inducing rage, specifically.
     - travel magic: If you want to go places, and you want to get there intact, you don't upset the Fishermen.
 
-* [[The Lich King]], whose malice is rarely productive. Exceptional historical moments aside. His lackeys are many and eager to please.
+* [[The Lich King]], whose inhuman malice is sometimes not counterproductive. Formerly [[the Wizard King]], whose death and subsequent decline ended the [[first age|Age of the Wizard King]], but not his reign.
     - identity magic: Many undead do not realize they are so.
     - junk magic: That which clings to existence past its usefulness, also has a knack for using each other.
-    - Formerly [[the Wizard King]], whose death and subsequent decline ended the [[first age|Age of the Wizard King]], but not his reign.
 
 Incarnations of the **Archon**, who reaps the harvest (sometimes known as [[the High Druid]]):
 
