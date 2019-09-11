@@ -16,8 +16,8 @@ Various **Emperors**, the incarnations of mortal power to reshape reality:
 
 * [[The Emperor]], who inherits a divine mandate, various super-weapons to be used in its fulfillment, and a devoted cult to explain what went wrong with each one last time.
     - clockwork magic: Sometimes we make things and forget what they're for.
-    - history magic: Some places are important too, mainly because they're important.
-        * The First Emperor was a great liberator from ancient times, whose successors did a big oppression and also broke the world.
+    - history magic: From every tragedy, every triumph, a site of great importance.
+    - The First Emperor was a great liberator from ancient times, whose successors did a big oppression and also broke the world.
 
 * [[The Orc Lord]], an seasoned leader selected by quorum. Their present consensus is a justified war, to uproot barbarism from the northern dragon-lands.
     - disruption magic: Why fix what you can build over?
@@ -25,7 +25,7 @@ Various **Emperors**, the incarnations of mortal power to reshape reality:
 
 **Draconic** leaders, the raw incarnations of arcane power:
 
-* There has only ever been one [[Great Gold Wyrm|The Great Gold Wyrm]].
+* There is only and always one [[Great Gold Wyrm|The Great Gold Wyrm]].
     - trope magic
     - dream magic
  
@@ -36,41 +36,42 @@ Various **Emperors**, the incarnations of mortal power to reshape reality:
 Incarnations of the **Archmage**, who invests in the future:
 
 * [[The Alchemist]], who ruled a world [[conquered by monsters|The Lost Age]], but was certainly dead by the end of it.
+
 * The [[Living Dungeons]], which represent one or more new forms of life.
 
-* [[The Archmage]] of the [[Instrumental University]], who is first amongst the tiefling [[Time Wizards]].
+* [[The Archmage]] of the [[Instrumental University]], first amongst the tiefling [[Time Wizards]]. Also styled The Chronomancer. Some of her younger timeframes are active adventurers. 
     - chaos magic: Don't make people do what you wouldn't risk yourself.
     - clean magic: Don't make a mess you can't clean up.
 
 Incarnations of the **Archivist** (an obscure icon), who preserves what must not be forgotten:
 
 * [[The Dwarf King]], thirteenth of his name, who continues to press the kingdom's claim to most surface artifacts, weapons, and further instances derived from their intellectual property.
-    - furniture magic: Every utility derives from a well-made specification, and the elaborate composition thereof.
-    - theft magic: It's not theft if it used to be yours.
+    - furniture magic: Well-made specifications, constraints, and their combination (sometimes contradictory).
+    - theft magic: Doing things per the rules. In particular, it's not theft if that's legally yours.
 
 * [[The Prince of Shadows]], who notoriously redistributes things to the people who value them most highly.
-    - rage magic: Inducing rage, that is.
+    - rage magic: Inducing rage, specifically. Trolling, if you will.
     - travel magic: If you want to go places, and you want to get there intact, you don't upset the Fishermen.
 
-* [[The Wizard King]], who did not survive the [[first age|Age of the Wizard King]], beginning a long and ongoing decline. As [[the Lich King]], his malice is rarely productive (exceptional historical moments are parenthesized), but his lackeys are many and eager to please.
-    - identity magic
-    - junk magic
+* [[The Wizard King]], who did not survive the [[first age|Age of the Wizard King]], beginning a long and ongoing decline. As [[the Lich King]], his malice is rarely productive (exceptional historical moments aside), but his lackeys are many and eager to please.
+    - identity magic: Many undead do not realize they are so.
+    - junk magic: That which clings to existence past its usefulness, also has a knack for using each other.
 
 * [[The Antearchivist]], who preserves what must be forgotten. Thought not to have survived to the [[first age|Age of the Wizard King]].
 
 Incarnations of the **Archon**, who reaps the harvest (sometimes known as [[the High Druid]]):
 
 * [[The Elf Queen]], a fair and just lady whose benevolence is simply unquestionable. Widely considered a greener alternative to the Priestess, with a smaller territory but more invested power base.
-    - domestication magic
-    - clothing magic
+    - domestication magic: Make life want to be useful.
+    - clothing magic: Nakedness is next to beastliness, and that would be weakness.
 
 * [[The Diabolist]], who truly enjoys the pride before a fall, and general lament.  Generally suffers an oversupply of cultists, ergo the whole idea of a promotion system based on murder.
-    - love magic: Make sure they adore you.
+    - love magic: Make them adore you.
     - snake magic: Never tell them what you're really planning.
 
 * [[The Broken One]], who arose from the memories of monsters, or the monsters of memory. Did your ancestors do bad things? It resents you for that.
-    - self-destruction magic
-    - transmutation magic
+    - potion magic: Fake it 'till you make it.
+    - endocrine magic: And if you're feeling down, give those neurotransmitters a twirl.
 
 Incarnations of the **Dreamer**, who creates [[truth what cannot be known]]:
 
