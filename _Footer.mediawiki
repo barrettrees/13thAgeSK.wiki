@@ -1,67 +1,21 @@
-[[Ages of the World|<b>Past Ages</b>]]:
+[[Icons|<b>Iconic Factions<b>]]
+
+<b>Heroic Era</b>:
 1st: [[Age of the Wizard King|The Wizard King]] *
 2nd: [[The Lost Age|Lost Age]] *
 3rd: [[Age of Vat Born Monsters|The Vatborn]] *
-4th: [[Age of the Sky Empire|The Sky Empire]] * 
+4th: [[Age of the Sky Empire|The Sky Empire]] 
+
+<b>Tragic Era</b>:
 5th: [[Age of the Ground Arising|Ground Arising]] *
 6th: [[Age of Cascading Hours|Cascading Hours]] *
 7th: [[Age of Imperial Hubris|Imperial Hubris]] *
-8th: [[Age of Screaming Ghosts|Screaming Ghosts]] *
+8th: [[Age of Screaming Ghosts|Screaming Ghosts]]
+
+<b>Troubled Era</b>:
 9th: [[Age of the Crusader|The Crusader]] *
 10th: [[Age of the Mushrooms|Mushroom]] *
 11th: [[Age of Death Triumphant|Death Triumphant]] *
 12th: [[Age of the Burning Sky|Burning Sky]]
 
-[[Factions|<b>Factions<b>]]:
-Conspiracies: [[Ancient Ghosts]], [[Fishermen]], [[Imperial Cult]], [[Druids]], [[Sea Druids]] *
-Nations: [[Court of Stars]], [[Heart of Gold]], [[Q'Warum]], [[Undying Peerage]], [[Splinter Kingdom]] *
-Monsters: [[Living Dungeons]], [[Vatborn]], [[Solar Demons]], [[Night Demons]] *
-Tieflings: [[Time Wizards]], [[Ghost Wizards]], [[Zealot Inquisitors]], [[Wyrm-Touched Paladins|Golden Order]]
-
-[[Icons|<b>Icons<b>]]:
-Present:
-[[The Archmage]],
-[[The Broken One]],
-[[The Crusader]],
-[[The Diabolist]],
-[[The Dwarf King]],
-[[The Elf Queen]],
-[[The Emperor]],
-[[The Great Gold Wyrm]],
-[[The Lich King]],
-[[The Orc Lord]],
-[[The Priestess]],
-[[The Prince of Shadows]],
-[[The Three]] *
-Past:
-[[The Alchemist]],
-[[The High Druid]],
-[[The Wizard King]] *
-Possible:
-[[O]]
-
-[[Sites of Power|<b>Locations<b>]]:
-Underworld:
-[[Hell Keep]],
-[[The Stone Thief]] *
-Surface Cities:
-[[Imperial Capitol]],
-[[Splinter Kingdom]],
-[[Myriad Cathedral]],
-[[Instrumental University]] *
-Surface Wilds:
-[[The Frost Plain]],
-[[Ruihe|City Claimed by Forest]],
-[[Great Dark River]],
-[[Eastern River]] *
-Overworld:
-[[Ghost Library]],
-[[Terrible Fortress]],
-[[Shattered Pillar]]
-
-[[Arcana|<b>Arcana<b>]]:
-[[Rites of the Fishermen|Navigation Rite]] *
-[[Spell of Uplifting]] *
-[[Dwarven Zoos]] *
-[[Gods]] *
-[[Eidolai]]
+[[Sites of Power|<b>Sites of Power<b>]]
