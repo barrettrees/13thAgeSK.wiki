@@ -1,4 +1,6 @@
-In a past age, [[The First Emperor]] lead a legion defending human settlements from monsters and living dungeons. Today, what was the empire is divided into dozens of small kingdoms, and those who wish for its return are seen as a foolish but relatively harmless cult.
+In a past age, [[The First Emperor]] was a great liberator from ancient times, whose successors did a big oppression and also broke the world.
+
+Her legion once defended human settlements from monsters and living dungeons. Today, their empire is divided into dozens of small kingdoms, and those who wish for its return are seen as a foolish but relatively harmless cult.
 
 Those who long for the glory days of the Empire exist in almost every city in the known world. Most sects are groups of harmless grousers who want an excuse to complain more than they really want anything to change. Watch out for those groups who exhibit a distressing combination of devotion, delusion, and desperation.
 
