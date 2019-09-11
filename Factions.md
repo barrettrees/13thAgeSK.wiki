@@ -1,3 +1,10 @@
+Conspiracies: [[Fishermen]], [[Imperial Cult]], [[Imperial Architects|Myriad Cathedral]], [[Druids]], [[Sea Druids]] *
+
+Nations: [[Court of Stars]], [[Heart of Gold]], [[Q'Warum]], [[Undying Peerage]], [[Splinter Kingdom]] *
+
+Monsters: [[Ancient Ghosts]], [[Living Dungeons]], [[Vatborn]], [[Solar Demons]], [[Night Demons]] *
+
+Tieflings: [[Time Wizards]], [[Ghost Wizards]], [[Order of Begonia|Zealot Inquisitors]], [[Golden Order|Wyrm-Touched Paladins]]
 
 | Factions                    | ✊ | 💎 | 🔮 | 🏰 | 👑 | 
 |----------------------------|-------|----------|-----------|-----------|-------------|
