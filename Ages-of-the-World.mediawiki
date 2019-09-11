@@ -1,27 +1,41 @@
-Sages generally divide the history the history of the known world into the following ages, each bookended by some manner of apocalypse:
+Sages generally divide the history the history of the known world into the following ages, each bookended by some manner of apocalypse.
 
-1st: [[Age of the Wizard King]]
+---
 
-2nd: [[The Lost Age]]
+1st: [[Age of the Wizard King]], ended when the Wizard King fell into undeath.
 
-3rd: [[Age of Vat Born Monsters]]
+2nd: [[The Lost Age]], ended when the Alchemist's hordes invaded the surface world.
 
-4th: [[Age of the Sky Empire]]
+3rd: [[Age of Vat Born Monsters]], ended when volcanic ash enshrouded the world in darkness.
 
-5th: [[Age of the Ground Arising]]
+4th: [[Age of the Sky Empire]], ended when the colonized sky islands stopped floating.
 
-6th: [[Age of Cascading Hours]]
+When the Empire rejoined the ocean, the Heroic Era was at an end, although many of their greatest works were not yet made.
 
-7th: [[Age of Imperial Hubris]]
+---
 
-8th: [[Age of Screaming Ghosts]]
+5th: [[Age of the Ground Arising]], ended when the Archmage broke time.
 
-9th: [[Age of the Crusader]]
+6th: [[Age of Cascading Hours]], ended when the Chronomancer fixed time.
 
-10th: [[Age of the Mushrooms]]
+7th: [[Age of Imperial Hubris]], ended when the continent was shattered by war between architects and mountain giants.
 
-11th: [[Age of Death Triumphant]]
+8th: [[Age of Screaming Ghosts]], ended when a psychic plague wiped out half of everyone.
 
-12th: [[Age of the Burning Sky]]
+At the end of the Tragic Era, the ascendant power in the world was the Splinter Kingdom, which would promptly re-evaluate the place of arcane magic in the world.
 
-13th: The Current Age
+---
+
+9th: [[Age of the Crusader]], ended when the silences surrounding the Crusader's inquisitors were broken through by demons.
+
+10th: [[Age of the Mushrooms]], ended when the Undying Peerage taught the people to harvest rampant fungal overgrowth.
+
+11th: [[Age of Death Triumphant]], ended when the Great Gold Wyrm's shiny new paladins drove back the mad Lich King's vassals.
+
+12th: [[Age of the Burning Sky]], ended when dragonflights of the Wyrm and of the Three raked the land with fire.
+
+Thus ends the Troubled Era, which according to a cyclical theory of history, surely gives way to a new time of heroism.
+
+---
+
+13th: The Current Age, in which the Orcs arrived and Living Dungeons returned.
