@@ -35,6 +35,8 @@ The free lands to the north-east are the traditional lands of Fishermen and drag
 
 The hundred kingdoms of the plains, once part of the Empire, and mostly recently liberated from undead dominion.
 
+* The [[Eastern River]] flows where it wants to.
+
 * To the east of the Imperial Capitol is a lawful trading city, whose flag is half a unit of currency.
 
 * Inlet-of-the-River, whose flag winds like a river through the spine of a mountain giant.
@@ -42,6 +44,8 @@ The hundred kingdoms of the plains, once part of the Empire, and mostly recently
 * Necromancy cults are an ongoing problem, as are well-armed undead tax-collectors.
 
 The southern plains, sundered by magical disasters.
+
+* The [[Great Dark River]] flows as high and as low as it wants to, but is otherwise well-behaved.
 
 * The [[Instrumental University]], site of chapterhalls pertaining to Time Experimentation, the Universality Sodality, and other strange non-cult group activities. [[The Archmage]] personally mentors some of their most promising students. Their symbol is a sun splitting the horizon, with fire above and water beneath.
 <img align=right height="100px" src="https://github.com/barrettrees/13thAgeSK/blob/master/map/academy.png">
