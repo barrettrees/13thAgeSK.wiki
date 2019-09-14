@@ -8,6 +8,8 @@ The Black hoards secrets, and all secrets flow through them. It's best not to th
 
 #### The Three, Formerly Five
 
-The White was murdered. This freed its hoard of entropy, which was magically captured, and members of the [[Undying Peerage]] are thought to deposit their own deaths and decay into it to this day. Of course, entropy is ubiquitous, so perhaps the White thought it was being cheap.
+The White was murdered by [[the Lich King]]. This freed its hoard of entropy, which was magically captured, and members of the [[Undying Peerage]] are thought to deposit their own deaths and decay into it to this day. Of course, entropy is ubiquitous, so perhaps the White thought it was being cheap.
 
-The Green was imprisoned. This freed its hoard of 'pattern', meaning self-similarity, i.e. the property of living things that makes chickens produce eggs which produce chickens, rather than e.g. basilisks. Things that grew around the Green tended not to grow into what they ought to be, and it is thought that [[Druids]] tap into this same power with their magic.
+The Green was imprisoned by [[the Elf Queen]]. This freed its hoard of 'pattern', meaning self-similarity, i.e. the property of living things that makes chickens produce eggs which produce chickens, rather than e.g. basilisks. Things that grew around the Green tended not to grow into what they ought to be, and it is thought that [[Druids]] tap into this same power with their magic.
+
+Thus the hoards of the White and the Green were seized by the undead and fey, respectively. It has been posited that these modes of existence were not viable prior to the ancient dragons' subjugation. Yet this would be inconsistent with the contemporaneous existence of warriors and the Red, mages and the Blue, rogues and the Black.
