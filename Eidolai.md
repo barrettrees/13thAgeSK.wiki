@@ -48,31 +48,3 @@ Oblivion: being forgotten,
 Rixle: demonstration of dominion,  
 Sedulous: meticulous creation,  
 Woodness: energized insanity.
-
-## By [[icon|Icons]]:
-
-[[The Archmage]]: Proving (_Jabr_), Craft (_Sedulous_), Litany (_Givel_)  
-
-[[The Broken One]]: Anguish, Obscurity (_Oblivion_), Zeal (_Aster_)  
-
-[[The Crusader]]: Mourning (_Blore_), Resilience (_Cicatrix_), Judgement (_Druige_)  
-
-[[The Diabolist]]: Cruelty (_Cicatrix_), Flattery (_Fage_), Glory (_Azoth_)  
-
-[[The Dwarf King]]: Persistence beyond all hope, "It's not paranoia if-" (_Carke_)
-
-[[The Elf Queen]]: Dignity (_Chamfrain_), Chivalry (_Mally_), Freedom  
-
-[[The Emperor]]: Unconsidered self-sacrifice, Ongoing brokenness  
-
-[[The Great Gold Wyrm]]: Uncompromising honesty, Joyous sorrow  
-
-[[The Lich King]]: Clarity of perception, Obsession (_Sedulous_), Wonderment (_Woodness_)  
-
-[[The Orc Lord]]: Opening to industry (_Rixle_), Meeting lightness with darkness  
-
-[[The Priestess]]: Receiving hard truths (_Dochial_), Meeting darkness with lightness  
-
-[[The Prince of Shadows]]: Foolishness (_Fonkin_), Artistry (_Rixle_), Humility  
-
-[[The Three]]: Creating opportunities (_Breedbate_), Pausing hostilities based on commonalities  
