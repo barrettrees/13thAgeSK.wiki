@@ -7,3 +7,10 @@ The few [[fishermen]] who survived to reach the sky islands struggled to find a 
 Mountains are said to be the bodies of [[giants|Mountain Giants]] that the Imperial Legion tossed off the sky islands to make room for Imperial refugees.
 
 This Age ended when natural world turned on the Empire and the sea rose up, or perhaps the majority of sky islands finally tumbled into the oceans below.
+
+* Sky Empire Triptych
+One of the most crucial historical records of this age is the Sky Empire Triptych, pictured below:
+
+<img src="https://github.com/barrettrees/13thAgeSK/blob/master/sky_empire_triptych.png" width="400">
+
+This set of three panels is thought to be a recreation of key events in the third age by a summit of esteemed scholars in a later age, although some modern scholars note that there is evidence of revelry depicted in the triptych, and perhaps its depiction of history should therefore be taken lightly.
