@@ -17,45 +17,45 @@ Incarnations of the **Archmage** (including the _first mortals_), who invests in
 Incarnations of the **Archivist**, who preserves what must not be forgotten:
 
 * [[The Dwarf King]]: Persistence beyond all hope, Justifiable paranoia (_Carke_)
-    - furniture magic: Crafting needs only a set of specifications, constraints, and the leeway of their resulting conflicts.
-    - theft magic: Dwarves do things by the book. It's not theft if that's legally yours.
+    - furniture magic: The combined specifications may need to overrule certain physical constraints.
+    - theft magic: Well, the ledger says it's mine.
 
 * [[The Prince of Shadows]]: Foolishness (_Fonkin_), Artistry (_Rixle_), Humility  
-    - rage magic: Inducing their rage is the best way to get one over on them.
-    - travel magic: You don't upset the Fishermen. Not if you're going places, and want to arrive in one piece.
+    - rage magic: Make an upset, score a win.
+    - travel magic: Do you want to arrive in one piece? Well, be nice to us.
 
 * [[The Lich King]]: Clarity of perception, Obsession (_Sedulous_), Wonderment (_Woodness_)  
-    - identity magic: Many undead do not realize they are so.
-    - junk magic: That which clings to existence past its usefulness, clings together.
+    - identity magic: Many undead do not realize, nor admit they are so.
+    - junk magic: Clinging together to pointless existence.
 
 Incarnations of the **High Druid**, who reaps the harvest:
 
 * [[The Elf Queen]]: Dignity (_Chamfrain_), Chivalry (_Mally_), Freedom  
-    - domestication magic: Make life want to be useful.
+    - domestication magic: We simply make life want to be useful.
     - clothing magic: Nakedness is akin to beastliness.
 
 * [[The Diabolist]]: Cruelty (_Cicatrix_), Flattery (_Fage_), Glory (_Azoth_)  
     - love magic: Make them adore you.
-    - snake magic: Never tell them what you're really planning.
+    - snake magic: You can't tell them your real plans. You've lied to yourself too.
 
 * [[The Broken One]]: Anguish, Obscurity (_Oblivion_), Zeal (_Aster_)  
-    - potion magic: Fake it 'till you make it.
-    - endocrine magic: Always optimize your biology.
+    - potion magic: Draughts of confidence are exactly as good as the real thing.
+    - alchemical magic: Your biology is under-performing, but we can fix that, okay?
 
 **Emperors** (including the _ancient dragons_), who shape reality into its final form:
 
 * [[The Great Gold Wyrm]]: Uncompromising honesty, Joyous sorrow  
-    - trope magic: I keep getting the feeling that you're the villain, and I'm the fated hero.
-    - dream magic: Paladins have the fastest communications network in the world. Not the most reliable.
+    - trope magic: I feel like you're the villain, and I'm the hero.
+    - dream magic: It just feels right, like fate told me so, last night.
  
 * [[The Three]]: Creating opportunities (_Breedbate_), Pausing hostilities based on commonalities  
-    - anarchy magic: There's a thriving dragon civilization in a far-off land. The Three aren't allowed back.
-    - consumption magic: Dragons love gold. Their guts love gold, specifically
+    - anarchy magic: Dragons love civilization, apparently because they love winning arguments.
+    - consumption magic: Dragons love gold. It's good for their digestive health.
 
 * [[The Emperor]]: Unconsidered self-sacrifice, Ongoing brokenness  
-    - history magic: From every tragedy and every triumph, a site of great importance.
-    - clockwork magic: We're not sure what this device was for. We've forgotten a lot about the great works, except what they still do.
+    - history magic: Oh, this was the site of a great tragedy!
+    - clockwork magic: We have no idea why these weapons were built, so it all seems to have done its job.
 
 * [[The Orc Lord]]: Opening to industry (_Rixle_), Meeting lightness with darkness  
-    - annihilation magic: Move fast and break things. That's our engineering mantra.
-    - encryption magic: Orcs aren't allowed to tell you anything you don't already know. Ergo, corporate jargon.
+    - annihilation magic: The mantra is 'move fast and break things'.
+    - encryption magic: Somehow this entire hour-long statement summed up to 'we are sorry that you feel upset'.
