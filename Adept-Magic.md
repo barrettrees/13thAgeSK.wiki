@@ -1,61 +1,63 @@
-Each Icon possesses two distinctive arcana that enable and shape their actions. Each arcana is fueled by a certain set of actions, and negated by certain taboos. Possibly, these details are negotiated with the [[respective eidolon|Eidolai]] who anchors each formula (a set of which comprises an arcana) in reality.
+Each Icon possesses two distinctive arcana that enable and shape their actions. Each arcana is fueled by a certain set of actions, and negated by certain taboos.
 
-Concentric:
+Possibly, these details are negotiated with the [[respective eidolon|Eidolai]] who anchors each formula in reality. The recombination of formulae by future icons may yield new arcana.
+
+Eight to envision the future. Five to reenact the past. In cycles they go.
+
+Allocentric:
 
 * [[The Chronomancer|The Archmage]]: Proving (_Jabr_), Craft (_Sedulous_), Litany (_Givel_)  
-    - chaos magic: Don't make people do what you wouldn't risk yourself.
+    - chaos magic: Don't make people do what you wouldn't risk.
     - pristine magic: Don't make a mess that you can't clean up.
+
+* [[The Elf Queen]]: Dignity (_Chamfrain_), Chivalry (_Mally_), Freedom  
+    - domestication magic: We merely make life want to be useful.
+    - clothing magic: For nakedness is akin to beastliness, and we are not.
+
+* [[The Great Gold Wyrm]]: Uncompromising honesty, Joyous sorrow  
+    - trope magic: I feel like you're the villain, and I'm the hero.
+    - dream magic: It just feels right, just like fate told me last night.
+
+* [[The Priestess]]: Receiving hard truths (_Dochial_), Meeting darkness with lightness  
+    - clique magic: Every faith has an egregore, and every priest of hers can find their place in it.
+    - city magic: Architecture is sacred; society is symbiotic with its genius loci.
+
+Concentric:
 
 * [[The Crusader]]: Mourning (_Blore_), Resilience (_Cicatrix_), Judgement (_Druige_)  
     - wand magic: The purpose of the iron is the law, and the iron is the last resort of the law.
     - skin magic: Cut away what ails thee. Pain is weakness leaving the body.
 
 * [[The Diabolist]]: Cruelty (_Cicatrix_), Flattery (_Fage_), Glory (_Azoth_)  
-    - love magic: Make them adore you.
-    - snake magic: You can't tell them your real plans. You've even fooled yourself.
-
-* [[The Great Gold Wyrm]]: Uncompromising honesty, Joyous sorrow  
-    - trope magic: I feel like you're the villain, and I'm the hero.
-    - dream magic: It just feels right, like fate told me so, last night.
-
-Allocentric:
-
-* [[The Priestess]]: Receiving hard truths (_Dochial_), Meeting darkness with lightness  
-    - clique magic: Every faith has an egregore, and every priest of hers can find their place in it.
-    - city magic: Architecture is sacred; society is symbiotic with its genius loci.
-
-* [[The Dwarf King]]: Persistence beyond all hope, Justifiable paranoia (_Carke_)
-    - furniture magic: The combined specifications may need to overrule certain physical constraints.
-    - theft magic: Well, the ledger says it's mine.
+    - love magic: Make them adore you, and give them nothing.
+    - snake magic: Fool yourself to fool them all. Never give away your intent.
 
 * [[The Prince of Shadows]]: Foolishness (_Fonkin_), Artistry (_Rixle_), Humility  
     - rage magic: Make an upset, score a win.
-    - travel magic: Do you want to arrive in one piece? Well, be nice to us.
+    - travel magic: Would you arrive in one piece? Then be nice.
 
-* [[The Elf Queen]]: Dignity (_Chamfrain_), Chivalry (_Mally_), Freedom  
-    - domestication magic: We simply make life want to be useful.
-    - clothing magic: Nakedness is akin to beastliness.
+* [[The Three]]: Creating opportunities (_Breedbate_), Pausing hostilities based on commonalities  
+    - anarchy magic: Arguments are delightful, and civilization always makes more!
+    - consumption magic: Eating is delightful, and gold tastes best of all!
 
 Historic:
 
-* [[The Lich King]]: Clarity of perception, Obsession (_Sedulous_), Wonderment (_Woodness_)  
-    - identity magic: Many undead do not realize, nor admit they are so.
-    - junk magic: Clinging together to pointless existence.
+* [[The Broken One]]: Anguish, Obscurity (_Oblivion_), Zeal (_Aster_)  
+    - potion magic: Take a sip, take a quaff, take a draught. Whatever makes this easier.
+    - alchemical magic: Optimize your biology. Consequences can be erased.
+
+* [[The Dwarf King]]: Persistence beyond all hope, Justifiable paranoia (_Carke_)
+    - furniture magic: Legal specifications may override physical constraints.
+    - theft magic: This ledger says it's mine.
 
 * [[The Emperor]]: Unconsidered self-sacrifice, Ongoing brokenness  
-    - history magic: Oh, this was the site of a great tragedy!
-    - clockwork magic: We have no idea why these weapons were built, so it all seems to have done its job.
+    - history magic: Oh, this was the site of a great tragedy.
+    - clockwork magic: Why were these weapons were built? What did they abolish?
 
-* [[The Broken One]]: Anguish, Obscurity (_Oblivion_), Zeal (_Aster_)  
-    - potion magic: Draughts of confidence are exactly as good as the real thing.
-    - alchemical magic: Your biology is under-performing, but we can fix that, okay?
+* [[The Lich King]]: Clarity of perception, Obsession (_Sedulous_), Wonderment (_Woodness_)  
+    - identity magic: Many undead do not realize, nor admit they are so.
+    - junk magic: We cling together to pointless existence.
 
 * [[The Orc Lord]]: Opening to industry (_Rixle_), Meeting lightness with darkness  
-    - annihilation magic: The mantra is 'move fast and break things'.
-    - encryption magic: Somehow this hour-long statement summed up to 'we are sorry that you feel upset'.
-
-Parasitic:
-
-* [[The Three]]: Creating opportunities (_Breedbate_), Pausing hostilities based on commonalities  
-    - anarchy magic: Dragons love civilization. Because they love winning arguments, and making up arguments.
-    - consumption magic: Dragons love gold. It's solid power over people, which is good for their digestive health.
+    - annihilation magic: Move fast, break things.
+    - encryption magic: We're very sorry that you feel upset.
