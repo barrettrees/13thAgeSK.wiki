@@ -1,7 +1,8 @@
-Yearning, burning.
+Enlightenment awaits! Divest thyself of the coarse mundane.  
+Your enemies' blackened bones are snapped betwixt our teeth.
 
-Enlightenment awaits! Blind thyself to the coarse mundane. Whitened cornea and blackened bones.
+Yearning, we gladly share this burning light with all you know.  
+True glory is ne'er to be snuffed out.
 
-Glory awaits! Share this light with all you know. Twisted wick, ne'er to be snuffed out.
-
-And you will know the Sun's embrace.
+Yea, we will embrace you.  
+Yea, you will move beyond all suffering.
