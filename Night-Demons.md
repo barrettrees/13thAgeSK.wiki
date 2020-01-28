@@ -4,11 +4,13 @@
 > _You're almost not there at all_  
 > _A pity, you must agree_  
 
-Night demons are helpful servants who can guide you to achieve your true potential. We promise. 
+Night demons are helpful servants  
+guiding you toward your true potential.
 
-> _No other being should be permitted to usurp your right_  
-> _To destroy yourself_
+> _No-one should usurp your right_  
+> _To determine your fate_
 
 We all want the same thing in the end.  
-At the very end.  
+At the very end, we promise.   
+
 You'll see.
