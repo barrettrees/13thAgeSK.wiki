@@ -10,7 +10,7 @@ Sages generally divide the history the history of the known world into the follo
 
 4th: [[Age of the Sky Empire]], when the Imperial dragons were tamed, and the land rejoined the ocean.
 
-Although many of the greatest Imperial works were not yet made, the Heroic Era was then at an end.
+Although many of the greatest Imperial works were not yet made, the **Heroic Era** was then at an end.
 
 ---
 
@@ -22,7 +22,7 @@ Although many of the greatest Imperial works were not yet made, the Heroic Era w
 
 8th: [[Age of Screaming Ghosts]], which ended when a psychic plague wiped out half of everyone.
 
-Thus, the ascendant power in the world after the Tragic Era was the [[Splinter Kingdom]], whose newfound [[Crusader|the Crusader]] re-evaluated the role of arcane magic in the world.
+The ascendant power in the world after the **Tragic Era** was the [[Splinter Kingdom]], whose newfound [[Crusader|the Crusader]] re-evaluated the role of arcane magic in the world.
 
 ---
 
@@ -34,7 +34,7 @@ Thus, the ascendant power in the world after the Tragic Era was the [[Splinter K
 
 12th: [[Age of the Burning Sky]], ended when dragonflights of the Wyrm and of [[the Three]] scoured the land with fire.
 
-Thus ends the Troubled Era, which according to a cyclical theory of history, surely gives way to a new time of heroism.
+Thus ended the **Troubled Era**, which according to a cyclical theory of history, surely gives way to a new time of heroism.
 
 ---
 
