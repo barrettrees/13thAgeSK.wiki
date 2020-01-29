@@ -14,10 +14,10 @@ Meanwhile, [[the Wizard King]] had fallen into undeath, prompting the the High D
 
 #### Centuries Later
 
-The High Druid could not be roused to deal with the rampaging Vatborn, despite many entreaties from Fishermen and Elves. Her efforts to create a new race took precedence over assisting those mortals, who would rebuild and forget in relatively short order anyway.
+The High Druid could not be roused to deal with the rampaging Vatborn, despite entreaties from the folk and their petty lords. Her efforts to create a new race took precedence over assisting mortals who would die in their droves, and then rebuild, and then forget.
 
-As the production schedule ramped up, many of her apprentices turned to infernal powers. One of these was [[the Diabolist]], who would ultimately betray her master, slaughtering her to claim her dominion. Indeed, her creation of Tieflings represents exactly what the High Druid desired; their betrayal in turn, the inevitable coda.
+As the production schedule ramped up, many of her apprentices turned to powers of the underworld. One of these was [[the Diabolist]], whose creation of tieflings would represent exactly what the High Druid had desired. In order to accomplish this feat, the Diabolist slaughtered their own master and claimed her dominion.
 
-But the Elves produced a will of the High Druid, whose impression upon the forests and stars pointed to a [[royal Elf|the Elf Queen]] as her successor. The Elves' candidate retained the support of her Courts and kinsfolk, as well as a less infernal reputation than the Diabolist and her cults of self-slaughter.
+However, the elves produced a correspondence with the stars in which the High Druid indicated a [[royal elf|the Elf Queen]] as her favored successor. The elves' candidate had taken a dragon's shapeshifting powers and shared these with her fey court. She established the Diabolist's reputation as a peddler of self-slaughter.
 
-As the [[Imperial Legion|Imperial Cult]] proceeded to slaughter the Vatborn (and those who willingly served their oppressors), rumors spread that the Alchemist had been stricken but not killed, and lay dying beneath the ocean. Disdaining the selfishness of their fellows, certain Druids followed [[into the depths|Sea Druids]].
+As the newly-minted [[Imperial Legion|Imperial Cult]] proceeded to slaughter the Vatborn, rumors spread that the Alchemist had been stricken but not killed, and lay dying beneath the ocean. Druids who disdained the Imperials and the elves alike - particularly allies of the Beast Kingdom, or dwarves - followed [[into the depths|Sea Druids]].
