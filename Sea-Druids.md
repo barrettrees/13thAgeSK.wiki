@@ -1,6 +1,6 @@
 A faction of former [[Fishermen]] who drowned and returned with a newfound devotion to the depths, passed on to their descendants and disciples. As a group, they have a terrifying combination of fishermen skills and [[druidic|Druids]] sea magic. Perhaps worst of all, they have an ethos that combines pragmatism and ruthlessness with an unpredictable streak of zealotry. 
 
-The lingering druidic superstitions of commonfolk are sometimes tainted by this Abyss-worship, particularly in the north-eastern deltas and along coastlines.
+The lingering druidic superstitions of commonfolk are sometimes tainted by this Abyss-worship, particularly in the north-eastern deltas and along coastlines. Dwarven scholars have noted similarities between the biology of the [[Vatborn]] and that of deceased Sea Druids.
 
 #### Treatment
 
