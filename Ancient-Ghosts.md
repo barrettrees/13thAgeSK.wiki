@@ -1,1 +1,1 @@
-A memory but with a loud voice. And sometimes hobbies, like being lent out at the [[library|Ghost Library]].
+A memory but with a loud voice. And sometimes hobbies, like being lent out at the [[library|Ghost Library]], or accompanying a [[wizard|Ghost Wizards]].
