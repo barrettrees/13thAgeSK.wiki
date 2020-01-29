@@ -1,1 +1,7 @@
-Tiefling Time Wizards, led by [[The Archmage|The Archmage]] saved the world from time distortions and rule by [[Living Dungeons]] in the [[Age of Cascading Hours]]. 
+Tiefling Time Wizards led by [[the Chronomancer|The Archmage]] saved the world from time distortions and rule by [[Living Dungeons]] in the [[Age of Cascading Hours]]. 
+
+Contemporary Time Wizards are very important around the [[Instrumental University]], which is important for you to know, even though the [[Undying Peerage]] doesn't actually fund the majority of experiments that they propose.
+
+#### Individuals
+
+[[Eswin Zighe|Chronomancer and or Chronologer]], the Royal Chronologer, was the rare sort of time wizard whom you may have heard of. His public life in the Splinter Kingdom is remarkable for the degree of scrutiny it created and was performed under, although controversial because its fruitful work was primarily self-aggrandizement. He was executed on his own terms, and continues to visit the University regularly, drawing large amounts of student engagement each time.
