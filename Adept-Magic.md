@@ -11,16 +11,16 @@ Allocentric:
     - pristine magic: Don't make a mess that you can't clean up.
 
 * [[The Elf Queen]]: Dignity (_Chamfrain_), Chivalry (_Mally_), Freedom  
-    - domestication magic: We merely make life want to be useful.
-    - clothing magic: For nakedness is akin to beastliness, and we are not.
+    - domestication magic: All life wants to be useful.
+    - clothing magic: Nakedness is akin to beastliness.
 
 * [[The Great Gold Wyrm]]: Uncompromising honesty, Joyous sorrow  
-    - trope magic: I feel like you're the villain, and I'm the hero.
-    - dream magic: It just feels right, just like fate told me last night.
+    - trope magic: What if you're the villain and I'm the hero?
+    - dream magic: Fate told me so last night.
 
 * [[The Priestess]]: Receiving hard truths (_Dochial_), Meeting darkness with lightness  
-    - clique magic: Every faith has an egregore, and every priest of hers can find their place in it.
-    - city magic: Architecture is sacred; society is symbiotic with its genius loci.
+    - clique magic: Every faith has an egregore, and every priest of hers is in it.
+    - city magic: Society is symbiotic with its sacred architecture.
 
 Concentric:
 
@@ -29,25 +29,25 @@ Concentric:
     - skin magic: Cut away what ails thee. Pain is weakness leaving the body.
 
 * [[The Diabolist]]: Cruelty (_Cicatrix_), Flattery (_Fage_), Glory (_Azoth_)  
-    - love magic: Make them adore you, and give them nothing.
-    - snake magic: Fool yourself to fool them all. Never give away your intent.
+    - love magic: Make them adore you. Give them nothing.
+    - snake magic: Fool yourself to fool them all!
 
 * [[The Prince of Shadows]]: Foolishness (_Fonkin_), Artistry (_Rixle_), Humility  
-    - rage magic: Make an upset, score a win.
-    - travel magic: Would you arrive in one piece? Then be nice.
+    - travel magic: Oh, they want to get there in one piece?
+    - rage magic: Make mad, score points.
 
 * [[The Three]]: Creating opportunities (_Breedbate_), Pausing hostilities based on commonalities  
     - anarchy magic: Arguments are delightful, and civilization always makes more!
-    - consumption magic: Eating is delightful, and gold tastes best of all!
+    - consumption magic: Eating is delightful, and gold tastes the best!
 
 Historic:
 
 * [[The Broken One]]: Anguish, Obscurity (_Oblivion_), Zeal (_Aster_)  
-    - potion magic: Take a sip, take a quaff, take a draught. Whatever makes this easier.
-    - alchemical magic: Optimize your biology. Consequences can be erased.
+    - potion magic: Draughts to ease thy pains.
+    - alchemical magic: Bodies will be optimized.
 
 * [[The Dwarf King]]: Persistence beyond all hope, Justifiable paranoia (_Carke_)
-    - furniture magic: Legal specifications may override physical constraints.
+    - furniture magic: Situational utility is secondary to legal functions.
     - theft magic: This ledger says it's mine.
 
 * [[The Emperor]]: Unconsidered self-sacrifice, Ongoing brokenness  
@@ -56,8 +56,8 @@ Historic:
 
 * [[The Lich King]]: Clarity of perception, Obsession (_Sedulous_), Wonderment (_Woodness_)  
     - identity magic: Many undead do not realize, nor admit they are so.
-    - junk magic: We cling together to pointless existence.
+    - junk magic: We cling together to existence beyond our use.
 
 * [[The Orc Lord]]: Opening to industry (_Rixle_), Meeting lightness with darkness  
-    - annihilation magic: Move fast, break things.
-    - encryption magic: We're very sorry that you feel upset.
+    - annihilation magic: Move fast and break things.
+    - encryption magic: Of course we're very sorry that you seem to feel upset.
