@@ -32,7 +32,7 @@ The Alchemist proudly presented his Vatborn scholars and poets. The High Druid a
 
 The Archivist was next, and she presented her tiefling knights with no little pride. The High Druid complained that half-devils were nothing new. The Archivist tried to explain that hers were not contracted to infernal lords, as first-generation progeny always were. In their stead she had offered up the infernally ensouled vatborn, her first and failed attempt. The High Druid was enraged by her student's folly, and banished her to the coldest hell.
 
-The Ranger was last to present their work. They brought forth the sunlight and the moonlight, from which they had stolen part of their original form. In its absence, these people mirrored the form of their (human) interlocutor, and were called elves. The High Druid was impressed, and subsequently realized The Green had taken for its own the form of her student, who then struck her down.
+The Ranger was last to present their work. They brought forth the sunlight and the moonlight, from which they had stolen part of their original form. In its absence, these people mirrored the form of their (human) interlocutor, and were called elves. The High Druid was impressed, and saw then that The Green had adopted the form of her student, who promptly struck her down.
 
 ### Schism
 
