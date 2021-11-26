@@ -10,7 +10,7 @@ guiding you toward your true potential.
 > _No-one should usurp your right_  
 > _To determine your fate_
 
-We all want the same thing in the end.  
+[[We all|Solar demons]] want the same thing in the end.  
 At the very end, we promise.   
 
 You'll see.
