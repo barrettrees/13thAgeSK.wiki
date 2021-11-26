@@ -1,8 +1,8 @@
-The Priestess serves the [[Gods]], who have laid down a just and right way for people to live their lives. She commissions great works from the [[Imperial Architects]], of stone rising to honor the Sun and the Sky.
+**The Priestess'** [[Myriad Cathedral]] is a home to every faith, except the [[Druids]], who hate civilization.
 
-One day those spires shall each fall, and so Death is likewise honored.
+The Priestess serves the [[Gods]], who have laid down a just and right way for people to live their lives. She commissions great works from the [[Imperial Architects]], of stone rising to honor the Sun and the Sky. One day those spires shall each fall, and so Death is likewise honored.
 
-#### Investiture
+### Investiture
 
 The original Priestess and [[Crusader|The Crusader]] were the first mortals created.
 
