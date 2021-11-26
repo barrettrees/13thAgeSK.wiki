@@ -1,12 +1,16 @@
+The [[Icons]] can't do everything themselves. That's where you come in.
+
 |Conspiracies|Nations|Enemies|Tiefling Sodalities|
 |-|-|-|-|
 |[[Fishermen]]|[[Court of Stars]]|[[Ancient Ghosts]]|[[Time Wizards]]|
-|[[Imperial Cult]]|[[Heart of Gold]]|[[Q'Warum]]|[[Ghost Wizards]]|
+|[[Imperial Cult]]|[[Heart of Gold]]|[[Vatborn]]|[[Ghost Wizards]]|
 |[[Myriad Cathedral]]|[[Splinter Kingdom]]|[[Living Dungeons]]|[[Zealot Inquisitors]]|
-|[[Druids]]|[[Undying Peerage]]|[[Vatborn]]|[[Wyrm-Touched Paladins]]|
+|[[Instrumental University]]|[[Undying Peerage]]|[[Druids]]|[[Wyrm-Touched Paladins]]|
+||[[Q'Warum]]|||
 
+### Stats
 
-| Stats                    | ✊ | 💎 | 🔮 | 🏰 | 👑 | 
+| Rank                    | ✊ | 💎 | 🔮 | 🏰 | 👑 | 
 |----------------------------|-------|----------|-----------|-----------|-------------|
 |  | Might | Treasure | Influence | Territory | Sovereignty |
 | [[Splinter Kingdom]]       | 5     | 5        | 3         | 5         | 4           | Eradicate All Magic   |
