@@ -1,12 +1,12 @@
-Conspiracies: [[Fishermen]], [[Imperial Cult]], [[Imperial Architects|Myriad Cathedral]], [[Druids]], [[Sea Druids]] *
+|Conspiracies|Nations|Enemies|Tiefling Sodalities|
+|-|-|-|-|
+|[[Fishermen]]|[[Court of Stars]]|[[Ancient Ghosts]]|[[Time Wizards]]|
+|[[Imperial Cult]]|[[Heart of Gold]]|[[Q'Warum]]|[[Ghost Wizards]]|
+|[[Myriad Cathedral]]|[[Splinter Kingdom]]|[[Living Dungeons]]|[[Zealot Inquisitors]]|
+|[[Druids]]|[[Undying Peerage]]|[[Vatborn]]|[[Wyrm-Touched Paladins]]|
 
-Nations: [[Court of Stars]], [[Heart of Gold]], [[Q'Warum]], [[Undying Peerage]], [[Splinter Kingdom]] *
 
-Monsters: [[Ancient Ghosts]], [[Living Dungeons]], [[Vatborn]], [[Solar Demons]], [[Night Demons]] *
-
-Tieflings: [[Time Wizards]], [[Ghost Wizards]], [[Order of Begonia|Zealot Inquisitors]], [[Golden Order|Wyrm-Touched Paladins]]
-
-| Factions                    | ✊ | 💎 | 🔮 | 🏰 | 👑 | 
+| Stats                    | ✊ | 💎 | 🔮 | 🏰 | 👑 | 
 |----------------------------|-------|----------|-----------|-----------|-------------|
 |  | Might | Treasure | Influence | Territory | Sovereignty |
 | [[Splinter Kingdom]]       | 5     | 5        | 3         | 5         | 4           | Eradicate All Magic   |
