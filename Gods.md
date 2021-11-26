@@ -2,17 +2,41 @@
 
 For the purposes of this scholarship, we base the bounds of divinity on the Fishermen's proverb "Gods live in the god place." Such a [[God Place|Eloquent Plane]], a home to all divine, is an ubiquitous concept among mortal cultures of the realm. This place is called various names by various groups, but we will here refer to it as The God Place, The Albued Almantique, or the [[Eloquent Plane]]. The gods here described are those beings who both reside in the Eloquent Plane and who concern themselves with the events of our world.
 
-## Major Gods
+## Universal Powers
 
-There are three deities worshiped everywhere. One God of the sun and beginnings, one God of death and endings, and the Balance. The god of death went mad millennia ago, and has since then vacillated between "keeper of the departed" and "devourer of all."
+There are three deities worshiped everywhere. One God of life and beginnings, one God of death and endings, and the Balance. The god of death went mad in the [[First Age|Age of the Wizard King]], and has since then vacillated between "keeper of the departed" and "devourer of all."
 
 The Balance wants to destroy Death so a new one can be raised, but Life refuses to allow that (they would need to concur). Life is in love with death. Life sends death presents in the form of mortals, and death keeps them forever.
 
-The Rain/Sky god appears to have power comparable to the three listed above, but is seldom venerated on par with them.
+## Major Gods
 
-## Minor Gods
+#### The Gods of Light
+• Savras (Knowledge, Arcana) god of divination and fate  
+• Groth-Golka (Tempest, Blood, Twilight) the Demon Bird god, and sometimes the universal power of sky and rain  
+• Trithereon (War, Zeal) god of liberty and retribution  
+• Shinare (Any) goddess of wealth and trade  
+• Sif (War, Unity) goddess of the well-protected home   
+• Ralishaz (City, Solidarity) god of ill-luck and and insanity  
+• [[The Great Gold Wyrm]] (Light, Grave), an ancient dragon who holds back the Abyss  
 
-Discord, Fertility...
+#### The Dark Gods
+• Ptar-Axtlan (Beast, Night) the god of zoomorphic shapechangers, the leopard that stalk the night   
+• Toth (REDACTED) the god who is inscrutable   
+• Aphrodite (Love, Beauty) the god of operatic decisions and doing it to be legends   
+• Scathac (Tournaments, Strength, Skill) the warrior mentor god   
+• Gruumsh (War, Civilization) the benevolent oni god of progress   
+• Ut'Ulls-Hr'Her  (Family, Life) the salpic god of bodies  
+• [[Tiamat|The Three]]  (Tyranny, Darkness) the fivefold dragon god  
+
+#### I want to roll on a table
+
+||Lawful|Neutral|Chaotic|
+|-|------|-------|-------|
+|1|Savras|Tritherion|Groth-Golka|
+|2|Shinare|Toth|Ralishaz|
+|3|Sif|Aphrodite|Ptar-Axtlan|
+|4|Great Gold Wyrm|Scathac|Ut'Ulls-Hr'Her|
+|5|Gruumsh|(an old faith)|Tiamat|
 
 ## Demigods
 
