@@ -2,6 +2,12 @@ Icons are powerful figures who reshaped the world, whether today or in [[ages pa
 
 Many icons have been different people at different times, or depending who you ask. The continuity of the [[technology of thought|Adept Magic]] is what counts.
 
+|first mortals|emperors|dragons|archmages|archivists|archons|dreamers|
+|-------------|--------|-------|---------|----------|-------|--------|
+|[[The Priestess]]|[[The Emperor]]|[[The Great Gold Wyrm]]|[[The Archmage]]|[[The Dwarf King]]|[[The Elf Queen]]|Nothing
+|[[The Crusader]]|[[The Orc Lord]]|[[The Three]]|[[The Antearchivist]]|[[The Prince of Shadows]]|[[The Diabolist]]|Everything
+||||The [[Living Dungeons]]|[[The Lich King]]|[[The Broken One]]|[[O]]
+
 The **first mortals**, incarnations of divine power:
 
 * [[The Priestess]], whose [[Myriad Cathedral]] is home to every faith non-inimical to civilization.
