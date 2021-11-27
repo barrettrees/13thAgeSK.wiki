@@ -1,19 +1,31 @@
-The [[Icon|Icons]] known as the Diabolist - mother of Tieflings, murderer of [[the High Druid]], and archenemy of the Splinter Kingdom's [[Inquisitors|Zealot Inquisitors]] - commands the loyalty of a small army of [[solar demons]], and a perpetually rotating cast of ambitious cults.
+**The Diabolist** is the adversary. They exist to remind the world that heroes fall.
 
-The Diabolist will make lavish promises to sufficiently promising cult leaders, to be granted in exchange for key milestones and deliverables, mainly damned souls. They invariably find some horrific way to fulfill this bargain in the end. Petard-hoists, violent tragedy, and slapstick with burning irons are all a matter of historical record.
+The first Diabolist brought the tieflings into the world, and murdered [[the High Druid]]. The contemporary Diabolist commands a rotating cast of demon-summoning cults, which are all quite doomed to die by infighting or [[Zealot Inquisitors]]. And yet, the supply of cultists does not diminish. Because all of them wanted to be heroes.
 
-Their demons respond well to this treatment, considering the whole affair an amusement. Other servants of the cult fare poorly. Some scholars posit that cults are luck sinks, allowing the Diabolist to experiment freely with high risk, high reward plans.
+The Diabolist makes lavish promises, to be sure, - it's all in the wording, - and will always fulfill this bargain, in the end. The cultist who wanted power becomes a mindless monster. The cultist who wanted courtly influence instigates a war in which their family dies. The cultist who wanted eternal life gets it, and burning irons.
 
-Given their mercurial temperament, it is difficult to know if the Diabolist has any grand schemes beyond their own perpetuity in memory. From their most elaborate setups, come purely symbolic gains. Who is impressed by this?
+It is difficult to know if the mercurial Diabolist has any grand schemes beyond their own infamy. Their most elaborate schemes seem to end in ruin, and hard-won lessons, and who's even watching? Are they trying to impress someone with a hoard of damned souls? Are the cults a luck sink, allowing other risky plans to succeed? Scholars have argued these cases at length.
 
-#### Investiture
+#### Succession
 
-Scions of the Diabolist have been known to surface at times - charismatic, powerful, notorious. Many a Tiefling has been persecuted on this basis. The Diabolist appears to care for their own, favoring them as special agents and cult leaders.
+Scions of the Diabolist have been known to surface at times - charismatic, powerful, and notorious. Many tiefling leaders have been persecuted on this basis.
 
-Whichever one _survives_ their inevitable rebellion will then adopt the same mantle. This Diabolist's loyalty to former allies is exactly as reliable as their other commitments.
+The Diabolist favors their scions as cult leaders and as double agents. It is impossible to know which of their schemes are the independent actions of scions, and which are feints played in a longer game. Whichever one survives their inevitable rebellion, through cleverness and sheer ruthlessness, becomes **the Diabolist**.
 
-It is impossible to know which of the Diabolist's schemes are carried out by their scions, and which are feints played in a longer game.
+So it has been in every Age.
 
 #### History
 
-Propaganda of [[The Three]] suggests the ascension of Sky Emperor [[Regemasterion]] was part of a Diabolist's scheme to enslave dragonkind. And yet, dragons have been friends of [[the Emperor]] ever since! Indeed, for any insurrection that might destroy their accumulated wealth, they have largely been given free reign to stamp it out.
+Propaganda of [[The Three]] suggests the ascension of [[Sky Emperor|Age of the Sky Empire]] [[Regemasterion]] was part of a Diabolist's scheme to enslave dragonkind. And yet, dragons have been friends of [[the Emperor]] ever since! For any insurrection that might destroy their accumulated wealth, they have been enabled to stamp it out.
+
+The Diabolist hates [[the Great Gold Wyrm]], because they can't both win the same battle. And they wage it over and over again in the hearts of adventures who are just a little too easily tempted, and just a little too attached to certain beliefs about themselves. They love the same people, and share in the same triumphs.
+
+#### Apocrypha
+
+In the icy borderlands of the [[Splinter Kingdom]], the Diabolist's daughter once courted a witch, and gave her a promise that her loved ones would suffer their due. An inquisitor soon appeared to fulfill the bargain, who killed the remainder of the coven for their crimes. The traitorous witch came to travel with the drunkard inquisitor, who had been sent by the Great Gold Wyrm in secret.
+
+The witch believed that her new friends were protected by the inquisitor, who had been a promising successor to [[the Crusader]] before her exile, and that her affair would go unnoticed. The Diabolist's daughter had told the witch how the Wyrm made people suffer, out of his desire to cultivate their their strength. And that the Wyrm's most veteran paladin hated him for this, and became poisoned with bitterness. For her crimes, her daughter sought revenge against her god.
+
+The inquisitor and her friends arrived at the ruined Synod, and easily installed their new Crusader. The witch brought her lover a new offer, as the new king's advisor. She would abolish the [[Golden Order|Wyrm touched paladins]], and remove its Wyrm-servant paladins from the Splinter Kingdom, those who would not become inquisitors. In exchange, the scion of the Diabolist would provide spies who could defend the crown, and root out its enemies.
+
+*[Is that how that went? I remember a third Crusader was in there.]*
