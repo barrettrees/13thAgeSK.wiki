@@ -14,18 +14,20 @@ The Diabolist favors their scions as cult leaders and as double agents. It is im
 
 So it has been in every Age.
 
-#### History
+#### Relationships
 
 Propaganda of [[The Three]] suggests the ascension of [[Sky Emperor|Age of the Sky Empire]] [[Regemasterion]] was part of a Diabolist's scheme to enslave dragonkind. And yet, dragons have been friends of [[the Emperor]] ever since! For any insurrection that might destroy their accumulated wealth, they have been enabled to stamp it out.
 
 The Diabolist hates [[the Great Gold Wyrm]], because they can't both win the same battle. And they wage it over and over again in the hearts of adventures who are just a little too easily tempted, and just a little too attached to certain beliefs about themselves. They love the same people, and share in the same triumphs.
 
+---
+
 #### Apocrypha
 
 In the icy borderlands of the [[Splinter Kingdom]], the Diabolist's daughter once courted a witch, and gave her a promise that her loved ones would suffer their due. An inquisitor soon appeared to fulfill the bargain, who killed the remainder of the coven for their crimes. The traitorous witch came to travel with the drunkard inquisitor, who had been sent by the Great Gold Wyrm in secret.
 
-The witch believed that her new friends were protected by the inquisitor, who had been a promising successor to [[the Crusader]] before her exile, and that her affair would go unnoticed. The Diabolist's daughter had told the witch how the Wyrm made people suffer, out of his desire to cultivate their their strength. She claimed that the Wyrm's favored paladin in an earlier Age understood this well, and became poisoned with bitterness. The paladin fell, and for her crimes, her daughter sought revenge against her god.
+The witch believed that her new friends were protected by the inquisitor, who had been a promising successor to [[the Crusader]] before her exile, and that her affair would go unnoticed. The Diabolist's daughter had told the witch how the Wyrm made people suffer, out of his desire to cultivate their their strength. She had claimed that the Wyrm's favored paladin in an earlier Age understood this well, and became poisoned with bitterness. The paladin fell, and for her crimes, her daughter sought revenge against her god.
 
-The inquisitor and her friends arrived at the ruined Synod, and easily installed their new Crusader. The witch brought her lover a new deal, as the new king's advisor. She would abolish the [[Golden Order|Wyrm touched paladins]], and remove its Wyrm-servant paladins from the Splinter Kingdom, those who would not become inquisitors. In exchange, the scion of the Diabolist would provide spies who could defend the crown, and root out its enemies.
+The inquisitor and her friends meanwhile arrived at the ruined Synod, and easily installed their new Crusader. The witch brought her lover a new deal, as the new king's advisor. She would abolish the [[Golden Order|Wyrm touched paladins]], and remove its Wyrm-servant paladins from the Splinter Kingdom, those who would not become inquisitors. In exchange, her new spies and alchemists would be loyal to the crown, empowered to ruin its rising enemies.
 
-*[Well, that's a heretical story of [[Krievan]] [[the Redeemer|The Crusader]] if I've ever heard one.]*
+*[Well, that's a heretical story of [[Krievan the Redeemer|Krievan]] if I've ever heard one.]*
