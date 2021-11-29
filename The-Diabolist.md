@@ -18,7 +18,11 @@ So it has been in every Age.
 
 Propaganda of [[The Three]] suggests the ascension of [[Sky Emperor|Age of the Sky Empire]] [[Regemasterion]] was part of a Diabolist's scheme to enslave dragonkind. And yet, dragons have been friends of [[the Emperor]] ever since! For any insurrection that might destroy their accumulated wealth, they have been enabled to stamp it out.
 
-The Diabolist hates [[the Great Gold Wyrm]], because they can't both win the same battle. And they wage it over and over again in the hearts of adventures who are just a little too easily tempted, and just a little too attached to certain beliefs about themselves. They love the same people, and share in the same triumphs.
+The Diabolist loves [[the Great Gold Wyrm]], because they love the same people. They share in every triumph, and every failure. "Am I using my power well?," the winner asks. "Am I who I thought I was?," the loser asks. The Wyrm wants to answer, "Yes." But it can't, always. And the Diabolist says, "No."
+
+The Diabolist despises [[the Elf Queen]], another Icon who takes more than she gives, and has the nerve to be self-righteous about it.
+
+The Diabolist feels pity for [[the Broken One]], because a world in which that abomination survives is one in which it suffers.
 
 ---
 
