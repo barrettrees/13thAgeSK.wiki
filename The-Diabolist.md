@@ -1,10 +1,10 @@
-**The Diabolist** is the adversary. They exist to remind the world that heroes fall.
+**The Diabolist** is the enemy of heroes, and the patron of fools. Beware their love, for it is akin to hate, and do not trust their words. Of all the [[Icons]], they are most cruel.
 
 The first Diabolist brought the tieflings into the world, and murdered [[the High Druid]]. The contemporary Diabolist commands a rotating cast of demon-summoning cults, which are all quite doomed to die by infighting or [[Zealot Inquisitors]]. And yet, the supply of cultists does not diminish. Because all of them wanted to be heroes.
 
 The Diabolist makes lavish promises, to be sure, - it's all in the wording, - and will always fulfill this bargain, in the end. The cultist who wanted power becomes a mindless monster. The cultist who wanted courtly influence instigates a war in which their family dies. The cultist who wanted eternal life gets it, and burning irons.
 
-It is difficult to know if the mercurial Diabolist has any grand schemes beyond their own infamy. Their most elaborate schemes seem to end in ruin, and hard-won lessons, and who's even watching? Are they trying to impress someone with a hoard of damned souls? Are the cults a luck sink, allowing other risky plans to succeed? Scholars have argued these cases at length.
+It is difficult to know if the mercurial Diabolist has any grand schemes beyond their own infamy. Their most elaborate schemes seem to end in ruin, and hard-won lessons, and who's even watching? Are they trying to impress someone with a hoard of damned souls? Are the cults a luck sink, allowing other risky plans to succeed? Scholars have argued and argued.
 
 #### Succession
 
