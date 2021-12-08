@@ -10,22 +10,26 @@ The Balance wants to destroy Death so a new one can be raised, but Life refuses 
 
 ## Major Gods
 
+These gods are attested by well-developed complexes and ranks of clergy in the [[Myriad Cathedral]]. Their correspondence(s) with the [[Icons]] and other political figures (excepting the two dragon gods) are a complex subject.
+
+[[The Priestess]] is omitted from our arrangement below, as she shows no favoritism. The missing Icon would represent the legendary Beast Kingdom, of an Age before the Dragon Empire.
+
 #### The Gods of Light
-• Savras (Knowledge, Arcana) god of divination and fate  
-• Groth-Golka (Tempest, Blood, Twilight) the Demon Bird god, and sometimes the universal power of sky and rain  
-• Trithereon (War, Zeal) god of liberty and retribution  
-• Shinare (Any) goddess of wealth and trade  
-• Sif (War, Unity) goddess of the well-protected home   
-• Ralishaz (City, Solidarity) god of ill-luck and and insanity  
+• [[Savras|The Archmage]] (Knowledge, Arcana) god of divination and fate  
+• [[Groth-Golka|The Emperor]] (Tempest, Blood, Twilight) the Demon Bird god, or the universal power of sky and rain  
+• [[Trithereon|The Crusader]] (War, Zeal) god of liberty and retribution  
+• [[Shinare|The Dwarf King]] (Any) goddess of wealth and trade  
+• [[Sif|The Elf Queen]] (War, Unity) goddess of the well-protected home   
+• [[Ralishaz|The Lich King]] (City, Solidarity) god of ill-luck and and insanity  
 • [[The Great Gold Wyrm]] (Light, Grave), an ancient dragon who holds back the Abyss  
 
 #### The Dark Gods
-• Ptar-Axtlan (Beast, Night) the god of zoomorphic shapechangers, the leopard that stalk the night   
-• Toth (REDACTED) the god who is inscrutable   
-• Aphrodite (Love, Beauty) the god of operatic decisions and doing it to be legends   
-• Scathac (Tournaments, Strength, Skill) the warrior mentor god   
-• Gruumsh (War, Civilization) the benevolent oni god of progress   
-• Ut'Ulls-Hr'Her  (Family, Life) the salpic god of bodies  
+• Ptar-Axtlan (Beast, Night) the god of zoomorphic shapechangers, the leopard that stalks the night   
+• [[Toth|O]] (REDACTED) the inscrutable   
+• [[Aphrodite|The Diabolist]] (Love, Beauty) the god of operatic decisions and doing it to be legends   
+• [[Scathac|The Prince of Shadows]] (Tournaments, Strength, Skill) the warrior mentor god   
+• [[Gruumsh|The Orc Lord]] (War, Civilization) the benevolent oni god of progress   
+• [[Ut'Ulls-Hr'Her|The Broken One]]  (Family, Life) the salpic god of bodies  
 • [[Tiamat|The Three]]  (Tyranny, Darkness) the fivefold dragon god  
 
 #### I want to roll on a table
