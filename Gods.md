@@ -12,7 +12,7 @@ The Balance wants to destroy Death so a new one can be raised, but Life refuses 
 
 These gods are attested by well-developed complexes and ranks of clergy in the [[Myriad Cathedral]]. Their correspondence(s) with the [[Icons]] and other political figures (excepting the two dragon gods) are a complex subject.
 
-[[The Priestess]] is omitted from our arrangement below, as she shows no favoritism. The missing Icon would represent the legendary Beast Kingdom, of an Age before the Dragon Empire.
+[[The Priestess]] is omitted from our arrangement below, as she shows no favoritism. Besides her, [[the Orc Lord]] is the newest Icon, presaged by Gruumsh and displacing the worship of Ptar-Axtlan.
 
 #### The Gods of Light
 • [[Savras|The Archmage]] (Knowledge, Arcana) god of divination and fate  
