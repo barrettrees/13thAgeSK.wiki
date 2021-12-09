@@ -1,10 +1,10 @@
-**The Diabolist** is the enemy of heroes, and the patron of fools. Beware their love, for it is akin to hate, and do not trust their words. Of all the [[Icons]], they are most cruel.
+**The Diabolist** is the enemy of heroes, and the patron of fools. Beware their love, for it is akin to hate, and do not trust their words.
 
-The first Diabolist brought the tieflings into the world, and murdered [[the High Druid]]. The contemporary Diabolist commands a rotating cast of demon-summoning cults, which are all quite doomed to die by infighting or [[Zealot Inquisitors]]. And yet, the supply of cultists does not diminish. Because all of them wanted to be heroes.
+The Diabolist commands a rotating cast of demon-summoning cults, which are all quite doomed to die by infighting or [[Zealot Inquisitors]]. And yet, the supply of cultists does not diminish, for the Diabolist makes lavish promises to these would-be heroes. Every bargain is fulfilled in the end. The one who wanted power becomes a mindless monster. The one who wanted courtly influence instigates a war in which their family dies. The one who wanted eternal life gets it, and burning irons.
 
-The Diabolist makes lavish promises, to be sure, - it's all in the wording, - and will always fulfill this bargain, in the end. The cultist who wanted power becomes a mindless monster. The cultist who wanted courtly influence instigates a war in which their family dies. The cultist who wanted eternal life gets it, and burning irons.
+Does the Diabolist have any grand schemes, beyond their own infamy? Their mercurial temperament so often brings their favorites to ruin. Are they hoarding those damned souls? Are their cults a kind of luck sink? 
 
-It is difficult to know if the mercurial Diabolist has any grand schemes beyond their own infamy. Their most elaborate schemes seem to end in ruin, and hard-won lessons, and who's even watching? Are they trying to impress someone with a hoard of damned souls? Are the cults a luck sink, allowing other risky plans to succeed? Scholars have argued and argued.
+The first Diabolist brought the tieflings into the world, and murdered [[the High Druid]] to gain her station. When [[the Emperor]] ruled over the known world, the Diabolist was their great friend, and the weapons of the [[Imperial Architects|Imperial Cult]] survive to this day. What greater infamy can one aspire to?
 
 #### Succession
 
@@ -16,7 +16,7 @@ So it has been in every Age.
 
 #### Relationships
 
-Propaganda of [[The Three]] suggests the ascension of [[Sky Emperor|Age of the Sky Empire]] [[Regemasterion]] was part of a Diabolist's scheme to enslave dragonkind. And yet, dragons have been friends of [[the Emperor]] ever since! For any insurrection that might destroy their accumulated wealth, they have been enabled to stamp it out.
+Propaganda of [[The Three]] suggests the ascension of [[Sky Emperor|Age of the Sky Empire]] [[Regemasterion]] was part of a Diabolist's scheme to enslave dragonkind. And yet, dragons have been friends of the Emperor ever since - for any insurrection that might destroy their accumulated wealth, they have been enabled to stamp it out.
 
 The Diabolist loves [[the Great Gold Wyrm]], because they love the same people. They share in every triumph, and every failure. "Am I using my power well?," the winner asks. "Am I who I thought I was?," the loser asks. The Wyrm wants to answer, "Yes." But it can't, always. And the Diabolist says, "No."
 
