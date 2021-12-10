@@ -9,22 +9,18 @@ The [[Icons]] can't do everything themselves. That's where you come in.
 ||[[Q'Warum]]|||
 
 ### Stats
+Might ✊, Treasure 💎, Influence 🔮, Territory 🏰, Sovereignty 👑.
 
-| Rank                    | ✊ | 💎 | 🔮 | 🏰 | 👑 | 
-|----------------------------|-------|----------|-----------|-----------|-------------|
-|  | Might | Treasure | Influence | Territory | Sovereignty |
-| [[Splinter Kingdom]]       | 5     | 5        | 3         | 5         | 4           | Eradicate All Magic   |
-| <a href="../Myriad-Cathedral">Imperial Architects</a>    | 1     | 2        | 4         | 3         | 3           | Create Beauty         |
-| [[Imperial Cult]] | 3     | 2        | 3         | 2         | 5           | Restore the Empire    |
-| [[Q'Warum]]       | 5     | 3        | 2         | 1++       | 5           | Conquest, Apparently    |
-| [[Wyrm-Touched Paladins]] | 4     | 1        | 2         | 1         | 6           | Good for the Good God |
-| [[Ancient Ghosts]]         | 3     | 3        | 5         | 2         | 4           | Share Memories        |
-| [[Fishermen]]              | 2     | 4        | 5         | 4         | 5           | Know Everyone         |
-| [[Undying Peerage]]        | 3(5)  | 4        | 4(6)      | 3         | 2           | Control Memories      |
-| [[Heart of Gold]]  | 2     | 6        | 1         | 5         | 4           | Be Left Alone         |
-| [[Court of Stars]]      | 3     | 3        | 3         | 4--       | 6           | National Defense      |
-| [[The PCs]]                | 1++   | 0++      | 1         | 0         | 1         | Hunt the [[Stone Thief]]  |
-
+Splinter Kingdom: 5 ✊, 5 💎, 3 🔮, 5 🏰, 4 👑. Eradicate the evils of magic.  
+Imperial Architects: 1 ✊, 2 💎, 4 🔮, 3 🏰, 3 👑. Create wondrous beauty.  
+Imperial Cult: 3 ✊, 2 💎, 3 🔮, 2 🏰, 5 👑. Restore the dragon empire.  
+Orcish Q'Warum: 5 ✊, 3 💎, 2 🔮, 1++ 🏰, 5 👑. Spread the gains of civilization.  
+Golden Order: 4 ✊, 1 💎, 2 🔮, 1 🏰, **6** 👑. Do good and honor god.  
+Ancient Ghosts: 3 ✊, 3 💎, 5 🔮, 2 🏰, 3 👑. Share the ancient memories.  
+Guild of Fishermen: 2 ✊, 4 💎, 5 🔮, 4 🏰, 2 👑. Know everything about everyone.  
+Undying Peerage: 3+ ✊, 4 💎, 4+ 🔮, 3 🏰, 4 👑. Control the world's memory.  
+Heart of Gold: 2 ✊, **6** 💎, 1 🔮, 5 🏰, 4 👑. Be left alone to our industry.  
+Court of Stars: 3 ✊, 3 💎, 3 🔮, 4 🏰, 2 👑. Defend our nation.  
 
 ### Generate a polity:
 Roll 2d4 of different colors to determine which icon influences the polity.  
