@@ -4,6 +4,10 @@ The thirteen Icons yield twenty-six arcana at any given time. The recombination 
 
 ### Allocentric Arcana
 
+* [[The Priestess]]: Receiving hard truths (_Dochial_), Meeting darkness with lightness  
+    - clique magic: Every faith has an egregore, and every priest of hers is in it.
+    - city magic: Society is symbiotic with its sacred architecture.
+
 * [[The Chronomancer|The Archmage]]: Proving (_Jabr_), Craft (_Sedulous_), Litany (_Givel_)  
     - chaos magic: Don't make people do what you wouldn't risk.
     - pristine magic: Don't make a mess that you can't clean up.
@@ -11,14 +15,6 @@ The thirteen Icons yield twenty-six arcana at any given time. The recombination 
 * [[The Elf Queen]]: Dignity (_Chamfrain_), Chivalry (_Mally_), Freedom  
     - domestication magic: All life wants to be useful.
     - clothing magic: Nakedness is akin to beastliness.
-
-* [[The Great Gold Wyrm]]: Uncompromising honesty, Joyous sorrow  
-    - trope magic: What if you're the villain and I'm the hero?
-    - dream magic: Fate told me so last night.
-
-* [[The Priestess]]: Receiving hard truths (_Dochial_), Meeting darkness with lightness  
-    - clique magic: Every faith has an egregore, and every priest of hers is in it.
-    - city magic: Society is symbiotic with its sacred architecture.
 
 ### Egocentric Arcana
 
@@ -34,11 +30,15 @@ The thirteen Icons yield twenty-six arcana at any given time. The recombination 
     - furniture magic: Situational utility is secondary to legal functions.
     - theft magic: This ledger says it's mine.
 
+### Imperial Arcana
+
+* [[The Great Gold Wyrm]]: Uncompromising honesty, Joyous sorrow  
+    - trope magic: What if you're the villain and I'm the hero?
+    - dream magic: Fate told me so last night.
+
 * [[The Three]]: Creating opportunities (_Breedbate_), Pausing hostilities based on commonalities  
     - anarchy magic: Arguments are delightful, and civilization always makes more!
     - _pica_ magic: Gold tastes best of all, but you are crunchy and go well with ketchup.
-
-### Imperial Arcana
 
 * [[The Emperor]]: Unconsidered self-sacrifice, Ongoing brokenness  
     - history magic: Oh, this was the site of a great tragedy.
