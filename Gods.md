@@ -32,15 +32,28 @@ These gods are attested by well-developed complexes and ranks of clergy in the [
 • [[Ut'Ulls-Hr'Her|The Broken One]]  (Family, Life) the salpic god of bodies  
 • [[Tiamat|The Three]]  (Tyranny, Darkness) the fivefold dragon god  
 
-#### I want to roll on a table
+### I want to roll on a table
 
-||Lawful|Neutral|Chaotic|
-|-|------|-------|-------|
-|1|Savras|Tritherion|Groth-Golka|
-|2|Shinare|Toth|Ralishaz|
-|3|Sif|Aphrodite|Ptar-Axtlan|
-|4|Great Gold Wyrm|Scathac|Ut'Ulls-Hr'Her|
-|5|Gruumsh|(an old faith)|Tiamat|
+Okay, get a 1d4 (this is your alignment) and a 1d6 (this is your aspiration). Consult the table.
+
+If you rolled a 1, your character's faith is underdetermined or nonspecific. Maybe it's less important to them, or more idiosyncratic.  
+If you rolled two 1s, your character is conflicted. Roll their previous faith, and their newfound, more accepting faith.
+
+||4: Lawful|3: Neutral|2: Chaotic|1: Universal Domain|
+|-|------|-------|-------|-------|
+|1|(secular)|(an old faith)|(a new faith)|*conflict: reroll twice*|
+|2|Savras|Toth|Ralishaz|to keep knowledge|
+|3|Gruumsh|Tritherion|Ptar-Axtlan|to serve justice|
+|4|Great-Gold|Aphrodite|Tiamat|desire and dragons|
+|5|Sif|Scathac|Ut'Ulls-Hr'Her|the home and rest|
+|6|Shinare|(agnostic)|Groth-Golka|travel and the sky|
+
+##### Examples
+
+cleric, 1/4: 'Desire and dragons.' Scholar of the White and its purported necromantic powers.  
+warrior, 3/5: 'The warrior mentor god.' Trained gladiators for the arena.  
+thief, 4/2: 'God of divination and fate.' A superstitious person with a risky trade.  
+wizard, 3/6: Wants to hear all about their companions' beliefs. Doesn't talk about theirs.
 
 ## Demigods
 
