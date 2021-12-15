@@ -1,7 +1,7 @@
 [[Home]]
 
+[[News]]
+
 [[Ages of the World]]
 
-[[Sites of Power]]
-
-[[Iconic Factions|Icons]]
+[[Iconic Persons and Powers|Icons]]
