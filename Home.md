@@ -2,13 +2,8 @@ Welcome to the authoritative Imperial archive for the thirteen [[Ages of the Wor
 
 As a scholar permitted access to this definitive representation of our collective knowledge, which is entirely unbiased, you are duly invited to add additional facts. But not opinions! You should opine only in 'Talk' pages clearly demarcated from the authoritative written record.
 
-Please find below, a comprehensive map of the known world.
+[Ed - Please observe the moratorium on adding new 'Talk' pages until we can update the backlinks janitor.]
 
-[[https://github.com/barrettrees/13thAgeSK/blob/master/13thAgeSK_map_best.png| The Best Map!]]
+> [...] full of beginnings without ends, of initiations, of losses, of transformations and translations, and far more tricks than conflicts, far fewer triumphs than snares and delusions; full of space ships that get stuck, missions that fail, and people who don’t understand.
 
-Recent Events:
-
-* [[Elf Queen Vanished! Court of Stars Fallen to Orc Hordes, Decry Fleeing Dignitaries]]
-* [[Elf Queen Seizes Orcish Technology, Promises Imminent Nullification or Usurpation]]
-* [[Living Library of the Ancient Ghosts Tumbles From Sky|Living Library of the Ancient Ghosts Tumbles Under Orcish Aerial Assault]]
-* [[Survivors of the Siege of Harrowdell Report City Devoured From Below]]
+-- The Carrier Bag Theory of Fiction, Ursula K. Le Guin
