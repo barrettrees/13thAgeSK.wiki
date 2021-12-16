@@ -1,6 +1,6 @@
-The Fifth Age was marked by a general prevalence of screaming ghosts throughout the world.  Though incredibly annoying, both ghosts and screams were fairly benign for most of this age.   
+The Eighth Age was marked by a general prevalence of screaming ghosts throughout the world.  Though incredibly annoying, both ghosts and screams were fairly benign for most of this age.   
 
-The age's end is marked by the spread of a psychic plague induced by a runaway surplus of demonic energy.  The ghosts multiplied, became vicious, and developed madness-inducing timbres in their screams. Many of the survivors came to dwell in [[Living Dungeons]], and the [[Age of Cascading Hours]] ensued.
+This Age ended as a psychic plague of screaming ghosts drew upon demonic power, and in this madness, killed off more than half of all sentient life. In this terrible silence, the [[Age of the Crusader]] began.
 
 # Life Histories
 
@@ -32,4 +32,4 @@ A small sect of Fishermen broke away from [[the Prince of Shadows]] to tend the 
 
 Dwarven armoires commemorate conflicts of the surface world, recording the forms and desires of men, lest they go extinct. Illegal contributions to these conflicts back Dwarven claims to all surface treasure.
 
-This Age ended as a psychic plague of screaming ghosts drew upon demonic power, and in this madness, killed off more than half of all sentient life.
+The age's end is marked by the spread of a psychic plague induced by a runaway surplus of demonic energy.  The ghosts multiplied, became vicious, and developed madness-inducing timbres in their screams. 
