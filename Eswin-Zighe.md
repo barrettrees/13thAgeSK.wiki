@@ -9,3 +9,5 @@ During the life of the Chronologer, there appeared a second man who by many acco
 In an effort to quell growing uncertainty about this man or men, the [[Zealot Inquisitors]] declared that all time-related work was magic and therefore forbidden. An Eswin Zighe was tried, convicted, and executed. In the trial, he was asked if he was the Chronologer or the Chronomancer, but he claimed he was neither. He recanted all prior claims about time, art, and science. He was asked about his relationship to Tieflings, and replied that he had offered some instruction. This led to speculation that this Zighe was [[The Archmage]], for which he was convicted and sentenced. At the execution, he was offered the chance to speak final words. His recorded statement is, "This should prove interesting. V-19. S040-M07-T5."
 
 Scattered reports of Eswin Zighe sightings persist to this day.
+
+**Archivist:** @AdamRausch
