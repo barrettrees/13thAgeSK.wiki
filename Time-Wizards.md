@@ -4,4 +4,6 @@ Contemporary Time Wizards are very important around the [[Instrumental Universit
 
 #### Individuals
 
-[[Eswin Zighe|Chronomancer and or Chronologer]], the Royal Chronologer, was the rare sort of time wizard whom you may have heard of. His public life in the Splinter Kingdom is remarkable for the degree of scrutiny it created and was performed under, although controversial because its fruitful work was primarily self-aggrandizement. He was executed on his own terms, and continues to visit the University regularly, drawing large amounts of student engagement each time.
+[[The Archmage]] styled as the Chronomancer, who has been active since the founding of the order. She may herself, through her overlapping iterations, comprise the majority of active time wizards at certain points in time.
+
+[[Eswin Zighe]], the Royal Chronologer, was the rare sort of time wizard whom you may have heard of. His public life in the Splinter Kingdom is remarkable for the degree of scrutiny it created and was performed under, although controversial because its fruitful work was primarily self-aggrandizement. He was executed on his own terms, and continues to visit the University regularly, drawing large amounts of student engagement each time.
