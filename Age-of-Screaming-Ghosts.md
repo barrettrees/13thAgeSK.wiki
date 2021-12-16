@@ -1,6 +1,6 @@
-The age of screaming ghosts was marked by a general prevalence of screaming ghosts throughout the world.  Though incredibly annoying, both ghosts and screams were fairly benign for most of this age.   
+The Fifth Age was marked by a general prevalence of screaming ghosts throughout the world.  Though incredibly annoying, both ghosts and screams were fairly benign for most of this age.   
 
-The age's end is marked by the spread of a psychic plague induced by a runaway surplus of demonic energy.  The ghosts multiplied, became vicious, and developed madness-inducing timbres in their screams.  
+The age's end is marked by the spread of a psychic plague induced by a runaway surplus of demonic energy.  The ghosts multiplied, became vicious, and developed madness-inducing timbres in their screams. Many of the survivors came to dwell in [[Living Dungeons]], and the [[Age of Cascading Hours]] ensued.
 
 # Life Histories
 
