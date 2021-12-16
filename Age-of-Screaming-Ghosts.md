@@ -2,20 +2,19 @@ The age of screaming ghosts was marked by a general prevalence of screaming ghos
 
 The age's end is marked by the spread of a psychic plague induced by a runaway surplus of demonic energy.  The ghosts multiplied, became vicious, and developed madness-inducing timbres in their screams.  
 
-# Background 
+# Life Histories
 
-The [[Ancient Ghosts]] began to fade from memory because they had lost sight of their mission, dispersing memories from the catastrophes that had gone by. They dispersed these memories largely via screaming. This was adopted as a obnoxious trend by contemporary ghosts, and eventually became the foundation of a "memetic scream" culture. 
+In this age, the [[Ancient Ghosts]] began to fade along with the memories of the catastrophes that had gone by. The surviving ghosts dispersed these memories largely via screaming. This was adopted as a obnoxious trend by contemporary ghosts, and eventually became the foundation of a "memetic scream" culture. 
 
-# life in the age
-
-Screaming ghosts tended to live in the same communities where other people lived. 
-At the time, very few methods were known by which ghosts could be exorcized, banished, or induced to follow living etiquette.  The result was that for most people of this age, ghostly screaming was simply a fact of life. 
+Screaming ghosts tended to live in the same communities where other people lived. At the time, very few methods were known by which ghosts could be exorcized, banished, or induced to follow living etiquette.  The result was that for most people of this age, ghostly screaming was simply a fact of life. 
 
 For most, the wails seemed to fade into the background. The headache-prone often sought hermitage in remote wastelands or aboard floating maritime cities, which ghosts sometimes dispreferred. Many children raised in cities were surprised to learn that screaming was not a ubiquitous feature of nature.  As one contemporary poet noted, "SCREEEEEAMIIIIIING TO A CIVILIZED CHILD IS AS WATER TO AN EEEEEEL.   OH THAT EELS COULD DIE TO SCREAM.  WHAT THEN WOULD SCREAMING BEEEEEE TO A YOUNG EEEEEEEL?   AAAAAAAAAAAAA." The poet poet, Phineas Dwight, reportedly recited this poem at least once in every conversation.
 
 The screaming was not without utility. A complex ritual of filling an urn with wax could capture a screaming ghost.  Since some ghosts screamed at regular intervals, these were commonly used as timepieces.   In a similar way, screaming ghosts could also be deployed as sentries, fog horns, or clerks at carriage registration departments. 
 
-# Notable events of the age
+**Archivist:** @mlichtenstein 
+
+# Notable Events
 
 [[She Who Remembers Ash-Dark Skies|volcanoes]], [[Giants That Live in the Earth|mountain giants]], [[Dwarves That Chained Monsters|dwarven zoos]], and other lingering memories of past Ages simply disintegrated.
 
