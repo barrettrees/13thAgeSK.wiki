@@ -1,59 +1,60 @@
-Icons are powerful figures who reshaped the world, whether today or in [[ages past|Ages of the World]]. Most are associated with [[Factions]] that carry out their will (typically).
+Icons are powerful figures who reshaped the world, whether today or in [[ages past|Ages of the World]]. Most are associated with [[Factions]] that generally carry out their will.
 
-Many icons have been different people at different times, or depending who you ask. The continuity of the [[technology of thought|Adept Magic]] is what counts.
+Many icons have been different people at different times, according to different tellings. Arguably, the continuity of the [[technology of thought|Adept Magic]] is what counts. Or was it the linear and well-defined arc of history? Uh, one of those.
 
-|first mortals|emperors|dragons|archmages|archivists|archons|dreamers|
-|-------------|--------|-------|---------|----------|-------|--------|
-|[[The Priestess]]|[[The Emperor]]|[[The Great Gold Wyrm]]|[[The Archmage]]|[[The Dwarf King]]|[[The Elf Queen]]|Nothing
-|[[The Crusader]]|[[The Orc Lord]]|[[The Three]]|[[The Antearchivist]]|[[The Prince of Shadows]]|[[The Diabolist]]|Everything
-||||The [[Living Dungeons]]|[[The Lich King]]|[[The Broken One]]|[[O]]
+|first mortals|emperors|dragons|archmages|archivists|archons|
+|-------------|--------|-------|---------|----------|-------|
+|[[The Priestess]]|[[The Emperor]]|[[The Great Gold Wyrm]]|[[The Archmage]]|[[The Dwarf King]]|[[The Elf Queen]]|
+|[[The Crusader]]|[[The Orc Lord]]|[[The Three]]|[[O]], The Dreamer|[[The Prince of Shadows]]|[[The Diabolist]]|
+||||The [[Living Dungeons]]|[[The Lich King]]|[[The Broken One]]|
 
-The **first mortals**, incarnations of divine power:
+The first ~~five~~ six icons are living divinities. Theirs is the power to define reality through law, and the collective actions of ten thousand mortals.
 
-* [[The Priestess]], whose [[Myriad Cathedral]] is home to every faith non-inimical to civilization.
+The **first mortals**:
 
-* [[The Crusader]], who may be the present or previous king of the [[Splinter Kingdom]], depending on whom you ask.
+* [[The Priestess]]' [[Myriad Cathedral]] is home to every civilized faith.
 
-Various **Emperors**, the incarnations of mortal power to reshape reality:
+* [[The Crusader]] is the king of the [[Splinter Kingdom]], which resists all arcane power.
 
-* [[The Emperor]], who inherits a divine mandate, various super-weapons to be used in its fulfillment, and a devoted cult to explain what went wrong with each one last time.
+The **emperors** of nations:
 
-* [[The Orc Lord]], an seasoned leader selected by quorum. Their present consensus is a justified war, to uproot barbarism from the northern dragon-lands.
+* [[The Emperor]] is an exile with a personal cult that maintains their super-weapons.
 
-**Draconic** leaders, the raw incarnations of arcane power:
+* [[The Orc Lord]] represents the Orcish quorum in the South, whose consensus is to wage war on us.
 
-* There is only and always one [[Great Gold Wyrm|The Great Gold Wyrm]], a stalwart draconic ally to all champions of the innocent.
+The ancient **dragons**:
+
+* [[The Great Gold Wyrm]] is a stalwart ally to all champions of the innocent.
  
-* [[The Three]] were once the Five, ancient dragons inimical to mortal existence and organization, who hoarded fundamental facets of reality.
+* [[The Three]] are ancient dragons who hoard fundamental facets of reality.
 
-Incarnations of the **Archmage**, who invests in the future:
+---
 
-* The [[Living Dungeons]], which represent one or more new forms of life.
+The last nine icons are set against each other in a balancing triptych: the archmage who sows the world, the archivist who tends it, and the archon who reaps it.
 
-* [[The Archmage]] of the [[Instrumental University]], first amongst the tiefling [[Time Wizards]]. Also styled The Chronomancer. Some of her younger timeframes are active adventurers. 
+The **archmages**:
 
-* [[The Antearchivist]], who preserves what must be forgotten. Thought not to have survived to the [[first age|Age of the Wizard King]].
+* [[The Chronomancer|The Archmage]] of the [[Instrumental University]], first amongst the tiefling [[Time Wizards]].
 
-Incarnations of the **Archivist** (an obscure icon), who preserves what must not be forgotten:
+* [[O]], who sleeps undisturbed in the [[Quincunx]], enabling the continued existence of unknowable truths.
 
-* [[The Dwarf King]], thirteenth of his name, who continues to press the kingdom's claim to most surface artifacts, weapons, and further instances derived from their intellectual property.
+* The [[Living Dungeons]], which are attracted from deep within the earth by significant architecture.
 
-* [[The Prince of Shadows]], who notoriously redistributes things to the people who value them most highly.
+The **archivists**:
 
-* [[The Lich King]], whose inhuman malice is sometimes not counterproductive. Formerly [[the Wizard King]], whose death and subsequent decline ended the [[first age|Age of the Wizard King]], but not his reign.
+* [[The Dwarf King]], whose kingdom lays claim to all surface artifacts derived from their intellectual property.
 
-Incarnations of the **Archon**, who reaps the harvest (sometimes known as [[the High Druid]]):
+* [[The Prince of Shadows]], who redistributes things to the people who value them most highly.
 
-* [[The Elf Queen]], a fair and just lady whose benevolence is simply unquestionable. Widely considered a greener alternative to the Priestess, with a smaller territory but more invested power base.
+* [[The Lich King]], whose death ended the eponymous [[Age of the Wizard King]], but not his reign.
 
-* [[The Diabolist]], who truly enjoys the pride before a fall, and general lament.  Generally suffers an oversupply of cultists, ergo the whole idea of a promotion system based on murder.
+The **archons**:
 
-* [[The Broken One]], who arose from the memories of monsters, or the monsters of memory. Did your ancestors do bad things? It resents you for that.
+* [[The Elf Queen]], who is fair indeed. Let no one say otherwise.
 
-Incarnations of the **Dreamer**, who creates [[truth what cannot be known]]:
+* [[The Diabolist]], who teaches the arts of murder, demon-summoning, and being hoisted by one's own petard.
 
-* Nothing, as there are no known incarnations of the Dreamer, who is defined by her creation of the unknowable.
-* Everything, as there are aspects of each thing that cannot be known, which are each manifestations of the Dreamer.
-* [[O]], who lives in solitude in the [[Quincunx]], whose undisturbed sleep allows for the continued existence of unknowable truths.
+* [[The Broken One]], who arose from the [[monsters of memory|Vatborn]], or from the memories of monsters.
 
-[[https://github.com/barrettrees/13thAgeSK/blob/master/13AgeSK_faction_board.jpg]]
+
+[[https://github.com/barrettrees/13thAgeSK/blob/master/13AgeSK_faction_board.jpg | width=400px]]
