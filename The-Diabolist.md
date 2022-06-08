@@ -30,10 +30,10 @@ The Diabolist feels pity for [[the Broken One]], because a world in which that a
 
 In the icy borderlands of the [[Splinter Kingdom]], the Diabolist's daughter once courted a witch, and gave her a promise that her loved ones would suffer their due. An inquisitor soon appeared to fulfill the bargain, who killed the remainder of the coven for their crimes. The traitorous witch came to travel with the drunkard inquisitor, who had been sent by the Great Gold Wyrm in secret.
 
-The witch believed that her new friends were protected by the inquisitor, who had been a promising successor to [[the Crusader]] before her exile. The daughter of the Diabolist told the witch how the Wyrm made people suffer, desiring to cultivate their their strength. She claimed that in an earlier Age, the Wyrm's favored paladin became poisoned with bitterness by understanding this precept, and fell. For her crimes, her daughter sought revenge against her god.
+The witch believed that her new friends were protected by the inquisitor, who had been a promising successor to [[the Crusader]] before her exile. Her lover told her that in an earlier Age, the Wyrm's favored paladin became poisoned with bitterness by understanding his precepts, and fell: for the Wyrm made people suffer, desiring to cultivate their their strength. For her crimes, her daughter sought revenge against her god.
 
-The inquisitor and her friends meanwhile arrived at the ruined Synod, and easily installed their new Crusader. The witch brought her lover a new deal, as the bulwark king's advisor. She would abolish the [[Golden Order|Wyrm touched paladins]], and remove its Wyrm-servant paladins from the Splinter Kingdom, those who would not become inquisitors. In exchange, her new spies and alchemists would be loyal to the crown, empowered to ruin its rising enemies.
+In time, the inquisitor and her friends came to a ruined Synod - part of the Diabolist's design, for they came to defeat her, - and installed their new Crusader. The witch, now the Crusader's presumptive spymaster, brought her lover a new deal. She would abolish the [[Golden Order|Wyrm touched paladins]], and remove its Wyrm-servant paladins from the Splinter Kingdom, those who would not become inquisitors. In exchange, the Diabolist's daughter would supply covens loyal to the crown, able to discern its true enemies.
 
-Although the promise was made, a terrible thing stole the king, and the witch chose to join her in this fate. Thus the witch's lover suffered greatly.
+Although the promise was made, a terrible thing stole the Crusader away. The witch chose to join her king in this fate. Thus, her lover suffered greatly.
 
 *[Well, that's a heretical story of [[Krievan the Redeemer|Krievan]] if I've ever heard one.]*
