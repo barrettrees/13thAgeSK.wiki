@@ -68,7 +68,7 @@ The Balance wishes to destroy Death so a new god may be raised. As the desire of
 
 If you want to roll a faith, get a 1d4 and a 1d6. Consult the table for your alignment and aspiration, respectively.
 
-If you rolled a 1, your character's faith is underdetermined or nonspecific. Maybe it's less important to them, or more idiosyncratic. If you rolled two 1s, your character is [[an adept|Adept Magic]] possessing the invocation of an eidolon, as most of the icons once were.
+If you rolled a 1, your character's faith is underdetermined or nonspecific. Maybe it's less important to them, or more idiosyncratic. If you rolled two 1s, your character is [[an adept|Adept Magic]] possessing the identity-concept of an eidolon, as most of the icons once were. This can make them a target for icons who don't want the competition.
 
 ||4: Lawful|3: Neutral|2: Chaotic|1: Universal Domain|
 |-|------|-------|-------|-------|
