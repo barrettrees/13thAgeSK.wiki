@@ -2,12 +2,6 @@
 
 For the purposes of this scholarship, we base the bounds of divinity on the Fishermen's proverb "Gods live in the god place." Such a [[God Place|Eloquent Plane]], a home to all divine, is an ubiquitous concept among mortal cultures of the realm. This place is called various names by various groups, but we will here refer to it as The God Place, The Albued Almantique, or the [[Eloquent Plane]]. The gods here described are those beings who both reside in the Eloquent Plane and who concern themselves with the events of our world.
 
-## Universal Powers
-
-There are three deities worshiped everywhere. One God of life and beginnings, one God of death and endings, and the Balance. The god of death went mad in the [[First Age|Age of the Wizard King]], and has since then vacillated between "keeper of the departed" and "devourer of all."
-
-The Balance wants to destroy Death so a new one can be raised, but Life refuses to allow that (they would need to concur). Life is in love with death. Life sends death presents in the form of mortals, and death keeps them forever.
-
 ## Major Gods
 
 These gods are attested by well-developed complexes and ranks of clergy in the [[Myriad Cathedral]]. Their correspondence(s) with the [[Icons]] are a complex and deeply political subject, with the exception of the Wyrm. If you literally believe your faction leader is a divinity incarnate, you're a fanatic.
@@ -42,24 +36,33 @@ The canonical gloss given by the Synod of the Splinter Kingdom follows. In the M
 • [[Ut'Ulls-Hr'Her|The Broken One]]  (Family, Life) the salpic god of bodies  
 • [[Tiamat|The Three]]  (Tyranny, Darkness) the fivefold dragon god  
 
-## Demigods
+## Aspect Gods
 
 While they may not be the most powerful, the [[Eidolai]] certainly provide direct interference in mortal events. Each Eidolai is associated with a concept, and they intervene in support of actions coherent with these identity-concepts. With rare exceptions, they must usually be invoked, and the invocations appear to be secrets granted to--and rescinded from--the minds of mortals they favor. 
 
 ## Household Gods
 
-There appear to be dieties with powers limited to a specific familial group (band, clan, tribe, family, etc.). These beings often serve protective roles, but are highly varied. According to scholars familiar with divinely-inspired accounts of the [[God Place|Eloquent Plane]], such beings have an existence there and draw their limited powers from that place. This is not inconsistent with the accounts of [[Jenoh Riess]] and [[Sirah]]. As such, they have been included as gods until more conclusive evidence to the contrary becomes available.
+There appear to be deities with powers limited to a specific familial group (band, clan, tribe, family, etc.). These beings often serve protective roles, but are highly varied. According to scholars familiar with divinely-inspired accounts of the [[God Place|Eloquent Plane]], such beings have an existence there and draw their limited powers from that place. This is not inconsistent with the accounts of [[Jenoh Riess]] and [[Sirah]]. As such, they have been included as gods until more conclusive evidence to the contrary becomes available.
 
 There also exist many cultures in the known world that venerate or worship their ancestors. The [[Nikim Farmers]] are a notable example. The ancestors' role is usually protective and limited to their own family. They are only true gods, however, if mortals experience an afterlife in the [[God Place|Eloquent Plane]], a proposition with little support.
 
 ## Local Gods
 
-Gods of place are acknowledged or revered by many cultures, most notably the [[Fishermen]], the [[Druids]], and the [[Nikim Farmers]]. The [[Living Dungeons]] also appear to accept this paradigm, though it is unclear if they are being self-referential. Some groups identify gods only for a few exceptional locations; other groups hold that every locale has one or more such gods. There is also much variety in the power ascribed to such beings, ranging from harmless prankster spirits to near-omnipotent prankster dieties. The fall of [[Ruihe]] may have been such a prank. Given the variety of beliefs, it is impossible to make blanket statements about whether these are true gods (having a presence in the [[God Place|Eloquent Plane]]). 
+Gods of place are acknowledged or revered by many cultures, most notably the [[Fishermen]], the [[Druids]], and the [[Nikim Farmers]]. The [[Living Dungeons]] also appear to accept this paradigm, though it is unclear if they are being self-referential.
+
+Some groups identify gods only for a few exceptional locations; other groups hold that every locale has one or more such gods. There is also much variety in the power ascribed to such beings, ranging from harmless prankster spirits to near-omnipotent prankster deities. The fall of [[Ruihe]] may have been such a prank.
 
 The barbarians also worship animal spirits, but these are not true gods. They make themselves manifest to the tribes that follow them, and have guided those tribes for centuries. These spirits are probably not long-lost [[Vat-Born Monsters|Vatborn]], nor indeed their restless ghosts.
 
 Far to the west, it is said people worship great spirits of the elements. Nobody knows if they are true gods; they claim to be, and the gods haven't explicitly refuted that.
 
+Given the variety of beliefs, it is impossible to make blanket statements about whether these are true gods (having a presence in the [[God Place|Eloquent Plane]]). 
+
+## Universal Powers
+
+There were three gods worshiped in the time of the Empire: Life, Death, and the Balance. Death went mad in the [[First Age|Age of the Wizard King]], because there were no endings, and he now vacillates between "keeper of the departed" and "devourer of all." Life is still in love with Death, and she created mortals as a gift, a labor which rent her asunder.
+
+The Balance wishes to destroy Death so a new god may be raised. As the desire of the Balance is an [[unknowable truth|truth what cannot be known]], however, this request cannot be communicated to Life in her present state.
 
 ## Personal Faiths
 
@@ -70,12 +73,12 @@ If you rolled two 1s, your character is conflicted. Roll their previous faith, a
 
 ||4: Lawful|3: Neutral|2: Chaotic|1: Universal Domain|
 |-|------|-------|-------|-------|
-|1|(secular)|(an old faith)|(a new faith)|*conflict: reroll twice*|
-|2|Savras|Toth|Ralishaz|to keep knowledge|
-|3|Gruumsh|Tritherion|Ptar-Axtlan|to serve justice|
-|4|Great-Gold|Aphrodite|Tiamat|desire and dragons|
-|5|Sif|Scathac|Ut'Ulls-Hr'Her|the home and rest|
-|6|Shinare|(agnostic)|Groth-Golka|travel and the sky|
+|1|(a household god)|(a quiescent god)|(an upstart god)|(an eidolon)|
+|2|Savras|Ut'Ulls-Hr'Her|Ralishaz|to know and remember|
+|3|Gruumsh|Tritherion|Ptar-Axtlan|justice; to begin|
+|4|The Wyrm|Aphrodite|Tiamat|desire; to end|
+|5|Sif|Scathac|Toth|the home and rest|
+|6|Shinare|(a foreign god)|Groth-Golka|travel and the sky|
 
 ##### Examples
 
