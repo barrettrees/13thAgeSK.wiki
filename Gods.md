@@ -10,21 +10,31 @@ The Balance wants to destroy Death so a new one can be raised, but Life refuses 
 
 ## Major Gods
 
-These gods are attested by well-developed complexes and ranks of clergy in the [[Myriad Cathedral]]. Their correspondence(s) with the [[Icons]] and other political figures (excepting the two dragon gods) are a complex subject.
+These gods are attested by well-developed complexes and ranks of clergy in the [[Myriad Cathedral]]. Their correspondence(s) with the [[Icons]] are a complex and deeply political subject, with the exception of the Wyrm. If you literally believe your faction leader is a divinity incarnate, you're a fanatic.
 
-[[The Priestess]] is omitted from our arrangement below, as she shows no favoritism. Besides her, [[the Orc Lord]] is the newest Icon, presaged by Gruumsh and displacing the worship of Ptar-Axtlan.
+The canonical gloss given by the Synod of the Splinter Kingdom follows. In the Myriad Cathedral, you can find any number of priests who will take up a vigorous debate about it.
 
 #### The Gods of Light
+
+|Savras|Groth-Golka|Trithereon|Shinare|Sif|Ralishaz|Great Gold|
+|-|-|-|-|-|-|-|
+|Archmage|Emperor|Crusader|Dwarf King|Priestess|Lich King|(itself)|
+
 • [[Savras|The Archmage]] (Knowledge, Arcana) god of divination and fate  
 • [[Groth-Golka|The Emperor]] (Tempest, Blood, Twilight) the Demon Bird god, or the universal power of sky and rain  
 • [[Trithereon|The Crusader]] (War, Zeal) god of liberty and retribution  
 • [[Shinare|The Dwarf King]] (Any) goddess of wealth and trade  
-• [[Sif|The Elf Queen]] (War, Unity) goddess of the well-protected home   
+• [[Sif|The Priestess]] (War, Unity) goddess of the well-protected home   
 • [[Ralishaz|The Lich King]] (City, Solidarity) god of ill-luck and and insanity  
 • [[The Great Gold Wyrm]] (Light, Grave), an ancient dragon who holds back the Abyss  
 
 #### The Dark Gods
-• Ptar-Axtlan (Beast, Night) the god of zoomorphic shapechangers, the leopard that stalks the night   
+
+|Ptar-Axtlan|Toth|Aphrodite|Scathac|Gruumsh|Ut'Ulls-Hr'Her|Tiamat|
+|-|-|-|-|-|-|-|
+|Elf Queen|O|Diabolist|Prince of Shadows|Orc Lord|Broken One|Three
+
+• [[Ptar-Axtlan|The Elf Queen]] (Beast, Night) the god of zoomorphic shapechangers, the leopard that stalks the night   
 • [[Toth|O]] (REDACTED) the inscrutable   
 • [[Aphrodite|The Diabolist]] (Love, Beauty) the god of operatic decisions and doing it to be legends   
 • [[Scathac|The Prince of Shadows]] (Tournaments, Strength, Skill) the warrior mentor god   
@@ -34,7 +44,7 @@ These gods are attested by well-developed complexes and ranks of clergy in the [
 
 ### I want to roll on a table
 
-Okay, get a 1d4 (this is your alignment) and a 1d6 (this is your aspiration). Consult the table.
+In order to roll your alignment, get a 1d4 and a 1d6. Consult the table for your alignment and aspiration, respectively.
 
 If you rolled a 1, your character's faith is underdetermined or nonspecific. Maybe it's less important to them, or more idiosyncratic.  
 If you rolled two 1s, your character is conflicted. Roll their previous faith, and their newfound, more accepting faith.
