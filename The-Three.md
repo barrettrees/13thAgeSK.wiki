@@ -1,12 +1,12 @@
-Three powerful evil dragons that have decided to work together to achieve their common aims. They are of course constantly plotting against each other.
+The Three are powerful evil dragons that have decided to work together to achieve their common aims. They are of course constantly plotting against each other, because what's the point of strength if not to sharpen itself?
 
 The Red hoards destruction, and all destruction flows through him. He watches [[the Emperor]]'s moves with great interest, these days. It is posited that the Red has hidden his own destruction within his hoard, to make himself invulnerable.
 
-The Blue hoards magic, and all magic flows through her. She'd very much like to claim the [[Instrumental University]] for herself - er, the Department of Mysticism and Metamagic, that is, - but [[its headmaster|the Archmage]] is holding out on her appointment.
+The Blue hoards magic, and all magic flows through her. She'd very much like to claim power over the [[Instrumental University]] for herself - the Department of Mysticism and Metamagic has a vacancy for this very reason, - but [[its headmaster|the Archmage]] is holding out on her appointment.
 
 The Black hoards secrets, and all secrets flow through them. The [[Fishermen]] dance to their tune.
 
-#### The Three, Formerly Five
+#### The Three, Once Five
 
 The White was murdered by [[the Lich King]]. This freed its hoard of entropy, which was magically captured, and members of the [[Undying Peerage]] are thought to deposit their own deaths and decay into it to this day.
 
