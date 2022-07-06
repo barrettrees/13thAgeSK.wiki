@@ -42,9 +42,28 @@ The canonical gloss given by the Synod of the Splinter Kingdom follows. In the M
 • [[Ut'Ulls-Hr'Her|The Broken One]]  (Family, Life) the salpic god of bodies  
 • [[Tiamat|The Three]]  (Tyranny, Darkness) the fivefold dragon god  
 
-### I want to roll on a table
+## Demigods
 
-In order to roll your alignment, get a 1d4 and a 1d6. Consult the table for your alignment and aspiration, respectively.
+While they may not be the most powerful, the [[Eidolai]] certainly provide direct interference in mortal events. Each Eidolai is associated with a concept, and they intervene in support of actions coherent with these identity-concepts. With rare exceptions, they must usually be invoked, and the invocations appear to be secrets granted to--and rescinded from--the minds of mortals they favor. 
+
+## Household Gods
+
+There appear to be dieties with powers limited to a specific familial group (band, clan, tribe, family, etc.). These beings often serve protective roles, but are highly varied. According to scholars familiar with divinely-inspired accounts of the [[God Place|Eloquent Plane]], such beings have an existence there and draw their limited powers from that place. This is not inconsistent with the accounts of [[Jenoh Riess]] and [[Sirah]]. As such, they have been included as gods until more conclusive evidence to the contrary becomes available.
+
+There also exist many cultures in the known world that venerate or worship their ancestors. The [[Nikim Farmers]] are a notable example. The ancestors' role is usually protective and limited to their own family. They are only true gods, however, if mortals experience an afterlife in the [[God Place|Eloquent Plane]], a proposition with little support.
+
+## Local Gods
+
+Gods of place are acknowledged or revered by many cultures, most notably the [[Fishermen]], the [[Druids]], and the [[Nikim Farmers]]. The [[Living Dungeons]] also appear to accept this paradigm, though it is unclear if they are being self-referential. Some groups identify gods only for a few exceptional locations; other groups hold that every locale has one or more such gods. There is also much variety in the power ascribed to such beings, ranging from harmless prankster spirits to near-omnipotent prankster dieties. The fall of [[Ruihe]] may have been such a prank. Given the variety of beliefs, it is impossible to make blanket statements about whether these are true gods (having a presence in the [[God Place|Eloquent Plane]]). 
+
+The barbarians also worship animal spirits, but these are not true gods. They make themselves manifest to the tribes that follow them, and have guided those tribes for centuries. These spirits are probably not long-lost [[Vat-Born Monsters|Vatborn]], nor indeed their restless ghosts.
+
+Far to the west, it is said people worship great spirits of the elements. Nobody knows if they are true gods; they claim to be, and the gods haven't explicitly refuted that.
+
+
+## Personal Faiths
+
+If you want to roll a faith, get a 1d4 and a 1d6. Consult the table for your alignment and aspiration, respectively.
 
 If you rolled a 1, your character's faith is underdetermined or nonspecific. Maybe it's less important to them, or more idiosyncratic.  
 If you rolled two 1s, your character is conflicted. Roll their previous faith, and their newfound, more accepting faith.
@@ -64,22 +83,3 @@ cleric, 1/4: 'Desire and dragons.' Scholar of the White and its purported necrom
 warrior, 3/5: 'The warrior mentor god.' Trained gladiators for the arena.  
 thief, 4/2: 'God of divination and fate.' A superstitious person with a risky trade.  
 wizard, 3/6: Wants to hear all about their companions' beliefs. Doesn't talk about theirs.
-
-## Demigods
-
-While they may not be the most powerful, the [[Eidolai]] certainly provide direct interference in mortal events. Each Eidolai is associated with a concept, and they intervene in support of actions coherent with these identity-concepts. With rare exceptions, they must usually be invoked, and the invocations appear to be secrets granted to--and rescinded from--the minds of mortals they favor. 
-
-## Household Gods
-
-There appear to be dieties with powers limited to a specific familial group (band, clan, tribe, family, etc.). These beings often serve protective roles, but are highly varied. According to scholars familiar with divinely-inspired accounts of the [[God Place|Eloquent Plane]], such beings have an existence there and draw their limited powers from that place. This is not inconsistent with the accounts of [[Jenoh Riess]] and [[Sirah]]. As such, they have been included as gods until more conclusive evidence to the contrary becomes available.
-
-There also exist many cultures in the known world that venerate or worship their ancestors. The [[Nikim Farmers]] are a notable example. The ancestors' role is usually protective and limited to their own family. They are only true gods, however, if mortals experience an afterlife in the [[God Place|Eloquent Plane]], a proposition with little support.
-
-## Local Gods
-
-Gods of place are acknowledged or revered by many cultures, most notably the [[Fishermen]], the [[Druids]], and the [[Nikim Farmers]]. The [[Living Dungeons]] also appear to accept this paradigm, though it is unclear if they are being self-referential. Some groups identify gods only for a few exceptional locations; other groups hold that every locale has one or more such gods. There is also much variety in the power ascribed to such beings, ranging from harmless prankster spirits to near-omnipotent prankster dieties. The fall of [[Ruihe]] may have been such a prank. Given the variety of beliefs, it is impossible to make blanket statements about whether these are true gods (having a presence in the [[God Place|Eloquent Plane]]). 
-
-The barbarians also worship animal spirits, but these are not true gods. They make themselves manifest to the tribes that follow them, and have guided those tribes for centuries. These spirits are probably not long-lost [[Vat-Born Monsters|Vatborn]], nor indeed their restless ghosts.
-
-Far to the west, it is said people worship great spirits of the elements. Nobody knows if they are true gods; they claim to be, and the gods haven't explicitly refuted that.
-
