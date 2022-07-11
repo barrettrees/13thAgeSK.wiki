@@ -1,16 +1,6 @@
 In the [[First Age of the World|Age of the Wizard King]], **the High Druid** stole the [[Spell of Uplifting]] from the [[gods|Eloquent Plane]] in order to people [[The Wizard King]]'s demesne. Her firstborn were the various [[Vat-Born Monsters|Vatborn]], whom she despised for lacking an immortal soul.
 
-She was killed by her apprentices in the [[Age of Vat Born Monsters]], leading to the long-standing [[druidic|Druids]] schism.
-
-### The Three Crowns
-
-Three of the contemporary icons hold claim to the title of High Druid in the present Age. 
-
-The [[Oak-Crowned Archon|the Elf Queen]], ruler of the elves, espouses cultivation, domestication, and the enrichment of man by nature.
-
-The [[Iron-Crowned Archon|the Diabolist]], mother of the tieflings, espouses self-sufficiency, rule by merit, and the equivalence of man and nature.
-
-The [[Pearl-Crowned Archon|the Broken One]], who dwells below, espouses the destruction of all that has been stolen from nature.
+The [[Age of Vat Born Monsters]] began in the wake of the Wizard King’s transformation into the tyrant Lich King. The High Druid was killed by her apprentices in this age, leading to the long-standing [[druidic|Druids]] schism.
 
 # History
 
