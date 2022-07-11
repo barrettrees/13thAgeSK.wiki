@@ -1,5 +1,15 @@
 Druids predate the [[Age of the Wizard King]], when they created the forbidden [[Spell of Uplifting]]. They are a ruthless and fractious sect of magic-using zealots, forbidden from ministry in the [[Myriad Cathedral]].
 
+### The Three Crowns
+
+Three of the contemporary icons hold claim to be [[the High Druid]] in the present Age. 
+
+The [[Oak-Crowned|the Elf Queen]] ruler of the elves, espouses cultivation, domestication, and the enrichment of man by nature.
+
+The [[Iron-Crowned|the Diabolist]] mother of the tieflings, espouses self-sufficiency, rule by merit, and the equivalence of man and nature.
+
+The [[Pearl-Crowned|the Broken One]] who dwells below, espouses the destruction of all that has been stolen from nature.
+
 ### Organization
 
 When two druids meet they must establish dominance, one way or another. As a result, most druids are fiercely intimidating. Indeed, some druids are so wealthy that they wear silks and finery instead of furs and bones.
