@@ -1,34 +1,40 @@
-**The Diabolist** is the enemy of heroes, and the patron of fools. Beware their love, for it is akin to hate, and do not trust their words.
+**The Diabolist** is the mother of tieflings and the patron of fools. They operate through a decentralized network of cultists, each chained to the Diabolist by their petty desires - riches, health, power over themselves and others, - or perhaps, by something deeper.
 
-The Diabolist commands a rotating cast of demon-summoning cults, which are all quite doomed to die by infighting or [[Zealot Inquisitors]]. And yet, the supply of cultists does not diminish, for the Diabolist makes lavish promises to these would-be heroes. Every bargain is fulfilled in the end. The one who wanted power becomes a mindless monster. The one who wanted courtly influence instigates a war in which their family dies. The one who wanted eternal life gets it, and burning irons.
+Over the ages, petitioners have sought to make the [[Splinter Kingdom]] the most glorious and enlightened of empires. They have sought the birthplace of [[the Archmage]], and the path to the [[Quincunx]] in order to free [[the Dreamer|O]]. They have summoned terrible demons in order to walk secret paths, destroy hateful institutions, and take control of their enemies.
 
-Does the Diabolist have any grand schemes, beyond their own infamy? Their mercurial temperament so often brings their favorites to ruin. Are they hoarding those damned souls? Are their cults a kind of luck sink? 
+The [[Kingdom's Inquisitors|Zealot Inquisitors]] do not look kindly upon local leaders and their rebellious ambitions. They have seen too many cults that one day fell into decline, and panickedly tore themselves apart. The [[Old Empire|Imperial Cult]] was one of these, too; only more ancient and more cruel than most.
 
-The first Diabolist brought the tieflings into the world, and murdered [[the High Druid]] to gain her station. When [[the Emperor]] ruled over the known world, the Diabolist was their great friend, and the weapons of the [[Imperial Architects|Imperial Cult]] survive to this day. What greater infamy can one aspire to?
+The Diabolist's faithful are rewarded, always, with terrible success. Those who wish for strength are twisted into monsters. Those who serve themselves, bring their loved ones to great suffering. And those who pridefully think they act upon the world for the sake of those they love?
+
+The safety of one's beloved. The power to see justice through. The truth of a past tragedy. The mercurial Diabolist loves these heroes, best of all.
 
 #### Succession
 
-Scions of the Diabolist have been known to surface at times - charismatic, powerful, and notorious. Many tiefling leaders have been persecuted on this basis.
+More or less every rising leader, at one point or another, is liable to be accused as a scion of the Diabolist. Charisma and power lead rivals to cry that devilry is involved, especially when the leader is a tiefling.
 
-The Diabolist favors their scions as cult leaders and as double agents. It is impossible to know which of their schemes are the independent actions of scions, and which are feints played in a longer game. Whichever one survives their inevitable rebellion, through cleverness and sheer ruthlessness, becomes **the Diabolist**.
+Actual demon-summoners do exist, of course. They vie against each other and secret themselves into legitimate institutions. It is impossible to know which of the Diabolist's schemes are the independent actions of their warlocks, and which are feints played in a longer game. Whichever one survives their inevitable rebellion, through cleverness and sheer ruthlessness, becomes **the Diabolist**.
 
-So it has been in every Age.
+So it has been in every Age, since the first Diabolist claimed the murder of [[the High Druid]].
 
 #### Relationships
 
-Propaganda of [[The Three]] suggests the ascension of [[Sky Emperor|Age of the Sky Empire]] [[Regemasterion]] was part of a Diabolist's scheme to enslave dragonkind. And yet, dragons have been friends of the Emperor ever since - for any insurrection that might destroy their accumulated wealth, they have been enabled to stamp it out.
+The Diabolist loves [[the Great Gold Wyrm]], because they love the same people. They share in every triumph, and every failure. At the end of a contest, the loser asks, "Am I really strong enough?" And the winner asks, "Am I really good enough?" The Wyrm wants to answer, "Yes." But it can't, always. And the Diabolist whispers, "No."
 
-The Diabolist loves [[the Great Gold Wyrm]], because they love the same people. They share in every triumph, and every failure. "Am I using my power well?," the winner asks. "Am I who I thought I was?," the loser asks. The Wyrm wants to answer, "Yes." But it can't, always. And the Diabolist says, "No."
+[[The unsanctioned dragons|The Three]], who have bred sedition ever since, insist the ascension of [[Sky Emperor|Age of the Sky Empire]] [[Regemasterion]] was part of a Diabolist's scheme to enslave dragonkind.
 
-The Diabolist despises [[the Elf Queen]], another Icon who takes more than she gives, and has the nerve to be self-righteous about it.
+The imperial dragons, for their part, complain that the Diabolist plays both sides. Surely, they would not have had to stamp out so many dangerous rebellions if the secrets of demon-summoning were somewhat better kept.
 
-The Diabolist feels pity for [[the Broken One]], because a world in which that abomination survives is one in which it suffers.
+Many a [[cult of druids|Druids]] serves the Diabolist, whom they call the Iron-Crowned. They spend most of their time vying to install their own, more vicious candidate as the Diabolist. Most of these pretenders land in Hell, becoming devils of modest rank.
+
+The Diabolist does not adore [[the Elf Queen]], another Icon who takes more than she gives.
+
+The Diabolist pities [[the Broken One]], because a world in which that abomination survives is one in which it suffers.
 
 ---
 
 #### Apocrypha
 
-In the icy borderlands of the [[Splinter Kingdom]], the Diabolist's daughter once courted a witch, and gave her a promise that her loved ones would suffer their due. An inquisitor soon appeared to fulfill the bargain, who killed the remainder of the coven for their crimes. The traitorous witch came to travel with the drunkard inquisitor, who had been sent by the Great Gold Wyrm in secret.
+In the icy borderlands of the Splinter Kingdom, the Diabolist's daughter once courted a witch, and gave her a promise that her loved ones would suffer their due. An inquisitor soon appeared to fulfill the bargain, who killed the remainder of the coven for their crimes. The traitorous witch came to travel with the drunkard inquisitor, who had been sent by the Great Gold Wyrm in secret.
 
 The witch believed that her new friends were protected by the inquisitor, who had been a promising successor to [[the Crusader]] before her exile. Her lover told her that in an earlier Age, the Wyrm's favored paladin became poisoned with bitterness by understanding his precepts, and fell: for the Wyrm made people suffer, desiring to cultivate their their strength. For her crimes, her daughter sought revenge against her god.
 
