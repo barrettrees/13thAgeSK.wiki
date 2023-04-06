@@ -1,7 +1,7 @@
 There are three principles that underpin the universe:
-* _fecundity_
-* _causality_
-* an unknown third principle - sometimes glossed as _tragicomedy_, or the _clinamen_
+* _fecundity_ - growth, recombination, change
+* _causality_ - law, consistency, recurrence
+* an unknown third principle - sometimes glossed as _[[tragicomedy|The Great Gold Wyrm]]_, or the _clinamen_.
 
 From these arose the Eidolai, each associated with a way of being or acting. Each encourages acts consistent with its own co-extensive concept.
 
